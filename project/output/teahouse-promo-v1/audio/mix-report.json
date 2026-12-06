@@ -1,0 +1,155 @@
+{
+  "sample_rate": 48000,
+  "seconds": 60,
+  "peak_dbfs": -2.920670317112614,
+  "voice_rms_dbfs": -21.658068555609233,
+  "music_rms_dbfs": -31.04630038536306,
+  "voices": [
+    {
+      "id": "01",
+      "text": "第一次来广东饮早茶。",
+      "start": 0.15,
+      "end": 1.59,
+      "atempo": 1,
+      "duration": 1.44
+    },
+    {
+      "id": "02",
+      "text": "今天，体验一下本地人的生活。",
+      "start": 3.15,
+      "end": 5.688625,
+      "atempo": 1,
+      "duration": 2.538625
+    },
+    {
+      "id": "04",
+      "text": "这笼，来一份！",
+      "start": 8.15,
+      "end": 9.100458333333334,
+      "atempo": 1,
+      "duration": 0.9504583333333333
+    },
+    {
+      "id": "05",
+      "text": "那个，也要！",
+      "start": 11.15,
+      "end": 12.672416666666667,
+      "atempo": 1,
+      "duration": 1.5224166666666668
+    },
+    {
+      "id": "06",
+      "text": "等等，推车来了？",
+      "start": 14.15,
+      "end": 15.67,
+      "atempo": 1,
+      "duration": 1.52
+    },
+    {
+      "id": "07",
+      "text": "直接拿？点心纸又怎么填？",
+      "start": 17.15,
+      "end": 18.6593125,
+      "atempo": 1,
+      "duration": 1.5093333333333334
+    },
+    {
+      "id": "09",
+      "text": "别慌，我把茶楼搬进了游戏里。",
+      "start": 22.15,
+      "end": 24.71,
+      "atempo": 1,
+      "duration": 2.56
+    },
+    {
+      "id": "10",
+      "text": "第一桌，翻菜单，选好就上桌。",
+      "start": 25.15,
+      "end": 28.028291666666668,
+      "atempo": 1,
+      "duration": 2.8782916666666667
+    },
+    {
+      "id": "11",
+      "text": "第二桌，等推车，挑喜欢的。",
+      "start": 29.15,
+      "end": 31.839125,
+      "atempo": 1,
+      "duration": 2.689125
+    },
+    {
+      "id": "12",
+      "text": "第三桌，填份数，再交单。",
+      "start": 33.15,
+      "end": 36.093895833333335,
+      "atempo": 1,
+      "duration": 2.9438958333333334
+    },
+    {
+      "id": "13",
+      "text": "三种点法，这次终于会了！",
+      "start": 37.15,
+      "end": 39.33233333333333,
+      "atempo": 1,
+      "duration": 2.1823333333333332
+    },
+    {
+      "id": "14",
+      "text": "一笼点心，原来有这么多讲究。",
+      "start": 40.15,
+      "end": 42.92,
+      "atempo": 1.0517138364779874,
+      "duration": 2.77
+    },
+    {
+      "id": "15",
+      "text": "老茶楼的窗，又有什么来头？",
+      "start": 43.15,
+      "end": 45.296729166666665,
+      "atempo": 1,
+      "duration": 2.146729166666667
+    },
+    {
+      "id": "16",
+      "text": "不知道？上知乎找找。",
+      "start": 46.15,
+      "end": 48.1280625,
+      "atempo": 1,
+      "duration": 1.9780625
+    },
+    {
+      "id": "17",
+      "text": "还想聊？留给下一位茶客。",
+      "start": 49.15,
+      "end": 51.639,
+      "atempo": 1,
+      "duration": 2.489
+    },
+    {
+      "id": "18",
+      "text": "一盅两件里，原来都是故事。",
+      "start": 52.15,
+      "end": 54.386229166666666,
+      "atempo": 1,
+      "duration": 2.2362291666666665
+    },
+    {
+      "id": "19",
+      "text": "胡闹茶楼。",
+      "start": 55.15,
+      "end": 55.97327083333333,
+      "atempo": 1,
+      "duration": 0.8232708333333333
+    },
+    {
+      "id": "20",
+      "text": "一盅两件，慢慢发现。",
+      "start": 57.15,
+      "end": 59.0665,
+      "atempo": 1,
+      "duration": 1.9165
+    }
+  ],
+  "music_source": "Original local numerical synthesis: major-pentatonic plucked harmonics, airy flute-like sine harmonics, wood percussion; not a sampled guzheng recording.",
+  "sfx_source": "Original synthesized ceramic/wood/comic cues; source video has no audio."
+}

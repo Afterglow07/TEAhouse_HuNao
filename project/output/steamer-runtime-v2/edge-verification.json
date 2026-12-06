@@ -1,0 +1,14 @@
+{
+  "cancelDuringLiftRestoresSameBasket": true,
+  "emptyStackDisablesSelection": true,
+  "otherStacksUnchanged": true,
+  "counts": [
+    0,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "errors": ""
+}

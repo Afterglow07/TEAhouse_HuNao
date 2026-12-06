@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "scope": "胡闹茶楼独立物件生成，先圆桌样件",
+  "status": "blocked_by_fal_balance_exhausted",
+  "generation_submitted": false,
+  "request_id": null,
+  "decision_id": "40242a3f-a4a4-43e3-b474-73b23f0aa531",
+  "endpoint_id": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+  "model_choice_status": "assistant_selected_trial_not_user_confirmed_preference",
+  "asset": "round-table-v1",
+  "original_reference": "output/modular-assets/batch-2026-11-29/02-圆桌/01-完整斜视图.png",
+  "prepared_reference": "output/3d-assets/round-table-v1/input-reference.jpg",
+  "prepared_reference_bytes": 42063,
+  "prepared_reference_dimensions": [768, 512],
+  "prepared_reference_jpeg_quality": 85,
+  "input_after_upload": {
+    "input_image_url": null,
+    "generate_type": "Normal",
+    "enable_pbr": true,
+    "face_count": 40000
+  },
+  "output_format": "glb",
+  "validation": [
+    "Read GLB successfully and inspect materials and actual face count",
+    "Render front, rear, side and underside for visual inspection",
+    "Check table legs and cross braces remain separate from background and preserve intended design",
+    "Keep a separate object suitable for later positioning and moving in the scene"
+  ],
+  "resume": "Wait for the user to report credits added. Call fal check_account_status before upload. Reuse prepared reference. No submitted job currently exists; only then upload and submit one round-table trial. Inspect result before further assets.",
+  "other_assets": ["藤椅", "鸟笼", "独立门扇", "茶具和点心，具体清单待定"],
+  "building": "Do not use rejected inconsistent storefront views as final generation input. Architectural reference remains a separate unresolved design task."
+}

@@ -1,0 +1,22 @@
+{
+  "ready": true,
+  "status": "大空间茶楼已加载",
+  "stats": "美术修复版 · 约 7.1 × 8.9 m · 渲染网格 511 · 视高 1.62 m",
+  "cameraBefore": [
+    -0.8199999928474426,
+    1.6200000047683716,
+    1.8300000429153442
+  ],
+  "cameraAfter": [
+    -0.6874672770500183,
+    1.6200000047683716,
+    1.4658693075180054
+  ],
+  "moved": true,
+  "hotspotVisible": true,
+  "panelShown": true,
+  "panelClosed": true,
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "exceptions": []
+}

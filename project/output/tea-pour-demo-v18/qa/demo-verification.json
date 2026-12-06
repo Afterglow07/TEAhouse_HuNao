@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "independent demo starts with existing room and tea assets",
+    "pause freezes the shot",
+    "pour has tilted pot and visible liquid stream",
+    "cup liquid level rises",
+    "steam uses soft transparent billboards",
+    "mist transition ends on full room",
+    "end offers replay and entry",
+    "film never adds knowledge or orders",
+    "replay reuses the demo cleanly",
+    "skip removes staged table and restores experience",
+    "walking works after demo cleanup",
+    "single window marker remains",
+    "phone controls fit",
+    "phone skip returns to scene",
+    "reduced motion shows still final view",
+    "no browser script errors"
+  ],
+  "errors": []
+}

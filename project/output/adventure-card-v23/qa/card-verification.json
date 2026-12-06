@@ -1,0 +1,92 @@
+{
+  "checks": [
+    "empty round sends no AI request and invents no orders",
+    "only actual current-round reading enters card",
+    "unsubmitted draft is not a delivered order",
+    "completed order trace contains exact foods and method",
+    "live Zhihu API generated card reflection",
+    "egg tart is classified as baked, not fried",
+    "reflection stays away from personality claims",
+    "two curated source recommendations",
+    "only actual completed two portions in visible record",
+    "card saved into existing personal discoveries",
+    "export includes record and source links",
+    "mobile card fits viewport",
+    "recommended topic opens actual knowledge in game",
+    "AI failure keeps facts without claiming AI output",
+    "new round does not reuse old delivered or reading trace",
+    "saved card persists separately across refresh",
+    "no runtime script errors"
+  ],
+  "errors": [],
+  "card": {
+    "title": "酥皮蛋挞与咸水角：饮茶小冒险",
+    "orders": [
+      {
+        "id": "egg-tart",
+        "name": "酥皮蛋挞",
+        "count": 1,
+        "cooking": "烘焙点心"
+      },
+      {
+        "id": "ham-sui-gok",
+        "name": "咸水角",
+        "count": 1,
+        "cooking": "煎炸点心"
+      }
+    ],
+    "methods": [
+      "点心纸"
+    ],
+    "read": [
+      {
+        "id": "teapot",
+        "name": "青花瓷茶壶"
+      }
+    ],
+    "cooking": {
+      "烘焙点心": 1,
+      "煎炸点心": 1
+    },
+    "recommendations": [
+      {
+        "id": "dish-egg-tart",
+        "name": "酥皮蛋挞",
+        "question": "港式、葡式、酥皮、牛油皮，怎么分？",
+        "reason": "这一轮点过酥皮蛋挞，还可以看看它背后的故事。",
+        "sources": [
+          {
+            "title": "香酥松脆的蛋挞,了解它的前世今生吗? - 知乎",
+            "url": "https://zhuanlan.zhihu.com/p/63257674",
+            "author": "郑小塔"
+          },
+          {
+            "title": "有什么相见恨晚的零食推荐? - 知乎",
+            "url": "https://www.zhihu.com/question/34490046/answer/436228498",
+            "author": "郑小塔"
+          }
+        ]
+      },
+      {
+        "id": "teacup",
+        "name": "青花茶盅·盖碗",
+        "question": "盖、碗、托，为什么要分成三件？",
+        "reason": "这一轮还没展开青花茶盅·盖碗，可以把视线从点心移到茶楼陈设。",
+        "sources": [
+          {
+            "title": "关于功夫茶具，这可能是最全的讲解",
+            "url": "https://zhuanlan.zhihu.com/p/542695861",
+            "author": "巳和堂"
+          },
+          {
+            "title": "茶器知识｜走进茶文化的器皿世界",
+            "url": "https://zhuanlan.zhihu.com/p/19101379927",
+            "author": "酸奶"
+          }
+        ]
+      }
+    ],
+    "reflection": "今天的点心纸上，酥皮蛋挞与咸水角各一：前者是烘焙点心，后者是煎炸点心，两样做法不同。读到的是一只青花瓷茶壶。若你也在茶楼，不妨对照点心纸，看看每一件的做法，顺手记下自己的饮茶发现。",
+    "generated": true
+  }
+}

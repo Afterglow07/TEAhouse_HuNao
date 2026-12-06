@@ -1,0 +1,1167 @@
+{
+  "items": [
+    {
+      "id": "window",
+      "name": "Explore_window_0",
+      "position": [
+        -1.25,
+        0.9399999976158142,
+        1.2000000476837158
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "window",
+      "name": "Explore_window_1",
+      "position": [
+        -1.25,
+        0.9399999976158142,
+        -0.15000000596046448
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "window",
+      "name": "Explore_window_2",
+      "position": [
+        -1.25,
+        0.9399999976158142,
+        -1.5
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "window",
+      "name": "Explore_window_3",
+      "position": [
+        -1.25,
+        0.9399999976158142,
+        -2.8499999046325684
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "window",
+      "name": "Explore_window_4",
+      "position": [
+        -1.25,
+        0.9399999976158142,
+        -4.199999809265137
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "window",
+      "name": "Explore_window_5",
+      "position": [
+        -1.25,
+        0.9399999976158142,
+        -5.550000190734863
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "gate",
+      "name": "Explore_gate_6",
+      "position": [
+        1.7999999523162842,
+        0,
+        2.1500000953674316
+      ],
+      "triangles": 20000
+    },
+    {
+      "id": "fan",
+      "name": "Explore_fan_7",
+      "position": [
+        1.2999999523162842,
+        2.609999895095825,
+        -1.149999976158142
+      ],
+      "triangles": 15999
+    },
+    {
+      "id": "fan",
+      "name": "Explore_fan_8",
+      "position": [
+        1.2999999523162842,
+        2.609999895095825,
+        -4.349999904632568
+      ],
+      "triangles": 15999
+    },
+    {
+      "id": "cabinet",
+      "name": "Explore_cabinet_9",
+      "position": [
+        1.75,
+        0,
+        -6.269999980926514
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_10",
+      "position": [
+        0.12999999523162842,
+        0.7769970893859863,
+        0.15000000596046448
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_11",
+      "position": [
+        0.3799999952316284,
+        0.7769970893859863,
+        0.1599999964237213
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_12",
+      "position": [
+        0.5099999904632568,
+        0.7769970893859863,
+        0.1599999964237213
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_13",
+      "position": [
+        3.2899999618530273,
+        0.7769970893859863,
+        0.15000000596046448
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_14",
+      "position": [
+        3.5399999618530273,
+        0.7769970893859863,
+        0.1599999964237213
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_15",
+      "position": [
+        3.6700000762939453,
+        0.7769970893859863,
+        0.1599999964237213
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_16",
+      "position": [
+        0.12999999523162842,
+        0.7769970893859863,
+        -2.549999952316284
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_17",
+      "position": [
+        0.3799999952316284,
+        0.7769970893859863,
+        -2.5399999618530273
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_18",
+      "position": [
+        0.5099999904632568,
+        0.7769970893859863,
+        -2.5399999618530273
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_19",
+      "position": [
+        3.2899999618530273,
+        0.7769970893859863,
+        -2.549999952316284
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_20",
+      "position": [
+        3.5399999618530273,
+        0.7769970893859863,
+        -2.5399999618530273
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_21",
+      "position": [
+        3.6700000762939453,
+        0.7769970893859863,
+        -2.5399999618530273
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_22",
+      "position": [
+        0.12999999523162842,
+        0.7769970893859863,
+        -5.300000190734863
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_23",
+      "position": [
+        0.3799999952316284,
+        0.7769970893859863,
+        -5.289999961853027
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_24",
+      "position": [
+        0.5099999904632568,
+        0.7769970893859863,
+        -5.289999961853027
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_25",
+      "position": [
+        3.2899999618530273,
+        0.7769970893859863,
+        -5.300000190734863
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_26",
+      "position": [
+        3.5399999618530273,
+        0.7769970893859863,
+        -5.289999961853027
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_27",
+      "position": [
+        3.6700000762939453,
+        0.7769970893859863,
+        -5.289999961853027
+      ],
+      "triangles": 7999
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_28",
+      "position": [
+        1.0299999713897705,
+        1.0078599452972412,
+        -6.179999828338623
+      ],
+      "triangles": 6999
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_29",
+      "position": [
+        1.7300000190734863,
+        1.007889986038208,
+        -6.179999828338623
+      ],
+      "triangles": 6999
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_30",
+      "position": [
+        2.4200000762939453,
+        1.0078699588775635,
+        -6.179999828338623
+      ],
+      "triangles": 6999
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_31",
+      "position": [
+        1.0299999713897705,
+        1.4025399684906006,
+        -6.179999828338623
+      ],
+      "triangles": 6999
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_32",
+      "position": [
+        2.4200000762939453,
+        1.7512999773025513,
+        -6.179999828338623
+      ],
+      "triangles": 6999
+    },
+    {
+      "id": "bonsai",
+      "name": "Explore_bonsai_33",
+      "position": [
+        4.480000019073486,
+        0.3199999928474426,
+        1.4700000286102295
+      ],
+      "triangles": 22000
+    },
+    {
+      "id": "bonsai",
+      "name": "Explore_bonsai_34",
+      "position": [
+        -0.8999999761581421,
+        0.3199999928474426,
+        -5.900000095367432
+      ],
+      "triangles": 22000
+    },
+    {
+      "id": "tablets",
+      "name": "Explore_tablets_35",
+      "position": [
+        4.869999885559082,
+        1.3200000524520874,
+        0.6800000071525574
+      ],
+      "triangles": 15999
+    },
+    {
+      "id": "plaque",
+      "name": "Explore_plaque_36",
+      "position": [
+        1.75,
+        2.619999885559082,
+        -6.429999828338623
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "screen",
+      "name": "Explore_screen_37",
+      "position": [
+        4.21999979019165,
+        0,
+        -5.800000190734863
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "scroll",
+      "name": "Explore_scroll_38",
+      "position": [
+        4.860000133514404,
+        1.2400000095367432,
+        -0.8500000238418579
+      ],
+      "triangles": 12000
+    },
+    {
+      "id": "relief",
+      "name": "Explore_relief_39",
+      "position": [
+        4.860000133514404,
+        1.4199999570846558,
+        -3.6500000953674316
+      ],
+      "triangles": 20000
+    },
+    {
+      "id": "tile",
+      "name": "architecture_floor",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "triangles": 2
+    },
+    {
+      "id": "chair",
+      "name": "chair.001_set_1",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -0.3499999940395355
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.001_set_2",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -0.3499999940395355
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.001_set_3",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -3.049999952316284
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.001_set_4",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -3.049999952316284
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.001_set_5",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -5.800000190734863
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.001_set_6",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -5.800000190734863
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.002_set_1",
+      "position": [
+        -0.5600000023841858,
+        0.014000000432133675,
+        0.45000001788139343
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.002_set_2",
+      "position": [
+        2.6000001430511475,
+        0.014000000432133675,
+        0.45000001788139343
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.002_set_3",
+      "position": [
+        -0.5600000023841858,
+        0.014000000432133675,
+        -2.25
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.002_set_4",
+      "position": [
+        2.6000001430511475,
+        0.014000000432133675,
+        -2.25
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.002_set_5",
+      "position": [
+        -0.5600000023841858,
+        0.014000000432133675,
+        -5
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.002_set_6",
+      "position": [
+        2.6000001430511475,
+        0.014000000432133675,
+        -5
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.003_set_1",
+      "position": [
+        1.0399999618530273,
+        0.014000000432133675,
+        0.45000001788139343
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.003_set_2",
+      "position": [
+        4.200000286102295,
+        0.014000000432133675,
+        0.45000001788139343
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.003_set_3",
+      "position": [
+        1.0399999618530273,
+        0.014000000432133675,
+        -2.25
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.003_set_4",
+      "position": [
+        4.200000286102295,
+        0.014000000432133675,
+        -2.25
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.003_set_5",
+      "position": [
+        1.0399999618530273,
+        0.014000000432133675,
+        -5
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair.003_set_6",
+      "position": [
+        4.200000286102295,
+        0.014000000432133675,
+        -5
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair_set_1",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        1.25
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair_set_2",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        1.25
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair_set_3",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -1.4500000476837158
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair_set_4",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -1.4500000476837158
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair_set_5",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -4.199999809265137
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "chair",
+      "name": "chair_set_6",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -4.199999809265137
+      ],
+      "triangles": 16000
+    },
+    {
+      "id": "table",
+      "name": "table_set_1",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        0.45000001788139343
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "table",
+      "name": "table_set_2",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        0.45000001788139343
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "table",
+      "name": "table_set_3",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -2.25
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "table",
+      "name": "table_set_4",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -2.25
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "table",
+      "name": "table_set_5",
+      "position": [
+        0.23999999463558197,
+        0.014000000432133675,
+        -5
+      ],
+      "triangles": 24000
+    },
+    {
+      "id": "table",
+      "name": "table_set_6",
+      "position": [
+        3.4000000953674316,
+        0.014000000432133675,
+        -5
+      ],
+      "triangles": 24000
+    }
+  ],
+  "newProps": [
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_10",
+      "box": [
+        {
+          "min": "[-0.010040044784545898, 0.7770431150747754, 0.054923929274082184]",
+          "max": "[0.2704106271266937, 0.9580815881490707, 0.24513159692287445]",
+          "meshId": 547,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_11",
+      "box": [
+        {
+          "min": "[0.3144783758573704, 0.7770150904410433, 0.09431208825003701]",
+          "max": "[0.44566942024784373, 0.8760749571323871, 0.2256632453766909]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_12",
+      "box": [
+        {
+          "min": "[0.4476071000240489, 0.7770150904410433, 0.0974165540759806]",
+          "max": "[0.5725233388230053, 0.8760749571323871, 0.22250971417858323]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_13",
+      "box": [
+        {
+          "min": "[3.149959921836853, 0.7770431150747754, 0.054923929274082184]",
+          "max": "[3.4304105937480927, 0.9580815881490707, 0.24513159692287445]",
+          "meshId": 547,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_14",
+      "box": [
+        {
+          "min": "[3.4744783424787693, 0.7770150904410433, 0.09431208825003701]",
+          "max": "[3.605669386869243, 0.8760749571323871, 0.2256632453766909]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_15",
+      "box": [
+        {
+          "min": "[3.6076071858547376, 0.7770150904410433, 0.0974165540759806]",
+          "max": "[3.732523424653694, 0.8760749571323871, 0.22250971417858323]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_16",
+      "box": [
+        {
+          "min": "[-0.010040044784545898, 0.7770431150747754, -2.6450760290026665]",
+          "max": "[0.2704106271266937, 0.9580815881490707, -2.454868361353874]",
+          "meshId": 547,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_17",
+      "box": [
+        {
+          "min": "[0.3144783758573704, 0.7770150904410433, -2.6056878700267116]",
+          "max": "[0.44566942024784373, 0.8760749571323871, -2.4743367129000573]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_18",
+      "box": [
+        {
+          "min": "[0.4476071000240489, 0.7770150904410433, -2.602583404200768]",
+          "max": "[0.5725233388230053, 0.8760749571323871, -2.477490244098165]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_19",
+      "box": [
+        {
+          "min": "[3.149959921836853, 0.7770431150747754, -2.6450760290026665]",
+          "max": "[3.4304105937480927, 0.9580815881490707, -2.454868361353874]",
+          "meshId": 547,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_20",
+      "box": [
+        {
+          "min": "[3.4744783424787693, 0.7770150904410433, -2.6056878700267116]",
+          "max": "[3.605669386869243, 0.8760749571323871, -2.4743367129000573]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_21",
+      "box": [
+        {
+          "min": "[3.6076071858547376, 0.7770150904410433, -2.602583404200768]",
+          "max": "[3.732523424653694, 0.8760749571323871, -2.477490244098165]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_22",
+      "box": [
+        {
+          "min": "[-0.010040044784545898, 0.7770431150747754, -5.395076267421246]",
+          "max": "[0.2704106271266937, 0.9580815881490707, -5.204868599772453]",
+          "meshId": 547,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_23",
+      "box": [
+        {
+          "min": "[0.3144783758573704, 0.7770150904410433, -5.355687870026711]",
+          "max": "[0.44566942024784373, 0.8760749571323871, -5.224336712900057]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_24",
+      "box": [
+        {
+          "min": "[0.4476071000240489, 0.7770150904410433, -5.352583404200768]",
+          "max": "[0.5725233388230053, 0.8760749571323871, -5.227490244098165]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teapot",
+      "name": "Explore_teapot_25",
+      "box": [
+        {
+          "min": "[3.149959921836853, 0.7770431150747754, -5.395076267421246]",
+          "max": "[3.4304105937480927, 0.9580815881490707, -5.204868599772453]",
+          "meshId": 547,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_26",
+      "box": [
+        {
+          "min": "[3.4744783424787693, 0.7770150904410433, -5.355687870026711]",
+          "max": "[3.605669386869243, 0.8760749571323871, -5.224336712900057]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "teacup",
+      "name": "Explore_teacup_27",
+      "box": [
+        {
+          "min": "[3.6076071858547376, 0.7770150904410433, -5.352583404200768]",
+          "max": "[3.732523424653694, 0.8760749571323871, -5.227490244098165]",
+          "meshId": 541,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_28",
+      "box": [
+        {
+          "min": "[0.9199987500905991, 1.0078477902061422, -6.28944818675518]",
+          "max": "[1.140056073665619, 1.2278642356395721, -6.070435091853142]",
+          "meshId": 542,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_29",
+      "box": [
+        {
+          "min": "[1.6309989225268655, 1.0078790464565088, -6.278503348304072]",
+          "max": "[1.829050508497808, 1.2058938421009948, -6.081391568113917]",
+          "meshId": 542,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_30",
+      "box": [
+        {
+          "min": "[2.3044987991750823, 1.0078571960324894, -6.294920599457104]",
+          "max": "[2.535558978435702, 1.238874453246389, -6.0649568602533215]",
+          "meshId": 542,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_31",
+      "box": [
+        {
+          "min": "[0.9331988971710263, 1.4025292720104914, -6.276314383223303]",
+          "max": "[1.1268493408677287, 1.5961437429427896, -6.083582860753845]",
+          "meshId": 542,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "canister",
+      "name": "Explore_canister_32",
+      "box": [
+        {
+          "min": "[2.309998854994774, 1.7512878222114523, -6.28944818675518]",
+          "max": "[2.5300561785697937, 1.9713042676448822, -6.070435091853142]",
+          "meshId": 542,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "bonsai",
+      "name": "Explore_bonsai_33",
+      "box": [
+        {
+          "min": "[4.046456754207611, 0.3193600765080191, 1.1561274230480194]",
+          "max": "[4.912737190723419, 1.1401344537734985, 1.7824760675430298]",
+          "meshId": 553,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    },
+    {
+      "id": "bonsai",
+      "name": "Explore_bonsai_34",
+      "box": [
+        {
+          "min": "[-1.3335432410240173, 0.3193600765080191, -6.213872700929642]",
+          "max": "[-0.46726280450820923, 1.1401344537734985, -5.587524056434631]",
+          "meshId": 553,
+          "material": "pbr_material",
+          "texture": true
+        }
+      ]
+    }
+  ],
+  "uniqueBaseGeometry": [
+    {
+      "name": "menu_interactive_set_1",
+      "tri": 45000
+    },
+    {
+      "name": "heritage_front_entry",
+      "tri": 28953
+    },
+    {
+      "name": "table_set_1",
+      "tri": 24000
+    },
+    {
+      "name": "chair.001_set_1",
+      "tri": 16000
+    },
+    {
+      "name": "pendant_diffuser_0",
+      "tri": 960
+    },
+    {
+      "name": "pendant_diffuser_1",
+      "tri": 960
+    },
+    {
+      "name": "pendant_diffuser_2",
+      "tri": 960
+    },
+    {
+      "name": "pendant_rim_0",
+      "tri": 960
+    },
+    {
+      "name": "pendant_rim_1",
+      "tri": 960
+    },
+    {
+      "name": "pendant_rim_2",
+      "tri": 960
+    },
+    {
+      "name": "pendant_shade_0",
+      "tri": 384
+    },
+    {
+      "name": "pendant_shade_1",
+      "tri": 384
+    },
+    {
+      "name": "pendant_shade_2",
+      "tri": 384
+    },
+    {
+      "name": "pendant_cord_0",
+      "tri": 76
+    },
+    {
+      "name": "pendant_cord_1",
+      "tri": 76
+    }
+  ],
+  "oldVisible": [],
+  "performance": {
+    "onDemand": true,
+    "renderedFrames": 39,
+    "resolution": [
+      1200,
+      750
+    ],
+    "pixelBudget": 900000,
+    "movementFrames": [],
+    "drawCalls": 0,
+    "triangles": null,
+    "foodGeometry": [
+      {
+        "id": "har-gow",
+        "triangles": 48000
+      },
+      {
+        "id": "siu-mai",
+        "triangles": 47999
+      },
+      {
+        "id": "char-siu-bao",
+        "triangles": 48000
+      },
+      {
+        "id": "cheung-fun",
+        "triangles": 48000
+      },
+      {
+        "id": "spare-ribs",
+        "triangles": 48000
+      },
+      {
+        "id": "lo-mai-gai",
+        "triangles": 47999
+      },
+      {
+        "id": "turnip-cake",
+        "triangles": 50048
+      },
+      {
+        "id": "egg-tart",
+        "triangles": 48000
+      },
+      {
+        "id": "spring-roll",
+        "triangles": 48000
+      },
+      {
+        "id": "ham-sui-gok",
+        "triangles": 47999
+      },
+      {
+        "id": "taro-puff",
+        "triangles": 48000
+      },
+      {
+        "id": "sesame-ball",
+        "triangles": 48000
+      }
+    ]
+  },
+  "errors": []
+}

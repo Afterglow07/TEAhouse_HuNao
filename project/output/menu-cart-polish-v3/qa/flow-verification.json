@@ -1,0 +1,15 @@
+{
+  "pickupLocksEarlyFlip": true,
+  "forwardAndBack": true,
+  "minDepth": 0.8931293774508681,
+  "fitsViewportAllPhases": true,
+  "zoomAndTiltChecked": true,
+  "mobileChecked": true,
+  "twoMenuOrders": true,
+  "twoCartOrders": true,
+  "noAutoAdvance": true,
+  "inFlightAdvanceDisabled": true,
+  "previousDishesRetained": true,
+  "summaryUsesActualCounts": true,
+  "errors": []
+}

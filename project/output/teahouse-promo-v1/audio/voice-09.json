@@ -1,0 +1,21 @@
+{
+  "model": "Qwen3-TTS-12Hz-0.6B-Base",
+  "kind": "clone",
+  "text": "别慌，我把茶楼搬进了游戏里。",
+  "instruct": null,
+  "reference_audio": "D:\\交大\\传播 大一\\知乎黑客松\\output\\teahouse-promo-v1\\audio\\voice-reference.wav",
+  "reference_text": "第一次来广东饮早茶。今天，体验一下本地人的生活。",
+  "seed": 20261206,
+  "max_new_tokens": 450,
+  "audio_path": "D:\\交大\\传播 大一\\知乎黑客松\\output\\teahouse-promo-v1\\audio\\voice-09.wav",
+  "sample_rate": 24000,
+  "duration_seconds": 2.56,
+  "elapsed_seconds_including_load": 10.59,
+  "peak": 0.4765625,
+  "rms": 0.07691501080989838,
+  "gpu_peak_allocated_mib": 4161.5,
+  "device": "cuda:0",
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "quality_status": "generated_for_listening; not human-approved or ASR-verified"
+}

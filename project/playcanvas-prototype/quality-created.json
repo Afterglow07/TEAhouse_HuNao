@@ -1,0 +1,69 @@
+{
+  "entities": {
+    "data": [
+      {
+        "resource_id": "5b6f52c5-57e4-43bd-9c73-dd60478732e2",
+        "name": "Hi3D茶楼_整体参考_不能单独移动家具",
+        "path": "Root/Hi3D茶楼_整体参考_不能单独移动家具",
+        "parent": "b4b1ba71-1b76-4ec6-8eed-1bb5e274c9c5",
+        "enabled": true,
+        "tags": [],
+        "components": [
+          "render"
+        ]
+      },
+      {
+        "resource_id": "d734dc25-8cba-47f9-b1b9-af069a4fc9ec",
+        "name": "茶客视角_细节参考",
+        "path": "Root/茶客视角_细节参考",
+        "parent": "b4b1ba71-1b76-4ec6-8eed-1bb5e274c9c5",
+        "enabled": true,
+        "tags": [],
+        "components": [
+          "audiolistener",
+          "camera"
+        ]
+      },
+      {
+        "resource_id": "c3cb492b-bba7-4faf-8c6c-cabbac38d377",
+        "name": "窗外日光",
+        "path": "Root/窗外日光",
+        "parent": "b4b1ba71-1b76-4ec6-8eed-1bb5e274c9c5",
+        "enabled": true,
+        "tags": [],
+        "components": [
+          "light"
+        ]
+      },
+      {
+        "resource_id": "7e86fecd-0d6a-49f8-a6a7-6a459e4ded7d",
+        "name": "室内暖光",
+        "path": "Root/室内暖光",
+        "parent": "b4b1ba71-1b76-4ec6-8eed-1bb5e274c9c5",
+        "enabled": true,
+        "tags": [],
+        "components": [
+          "light"
+        ]
+      },
+      {
+        "resource_id": "069a523f-dc9b-412d-97a0-10a5ed4863e6",
+        "name": "后侧柔光",
+        "path": "Root/后侧柔光",
+        "parent": "b4b1ba71-1b76-4ec6-8eed-1bb5e274c9c5",
+        "enabled": true,
+        "tags": [],
+        "components": [
+          "light"
+        ]
+      }
+    ],
+    "meta": {
+      "tool": "entities:create",
+      "status": "ok"
+    }
+  },
+  "scene": 2676512,
+  "script": 318639407,
+  "grid": 318639406
+}

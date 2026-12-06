@@ -1,0 +1,14 @@
+[
+  {
+    "name": "chair.001_set_1",
+    "copies": 24,
+    "before": 47999,
+    "after": 16000
+  },
+  {
+    "name": "table_set_1",
+    "copies": 6,
+    "before": 52499,
+    "after": 24000
+  }
+]

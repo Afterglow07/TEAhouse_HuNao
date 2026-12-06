@@ -1,0 +1,157 @@
+{
+  "trolley": [
+    {
+      "count": 1,
+      "sameTopBasket": true,
+      "priorDishesUnchanged": true,
+      "slot": 0,
+      "level": 0
+    },
+    {
+      "count": 2,
+      "sameTopBasket": true,
+      "priorDishesUnchanged": true,
+      "slot": 1,
+      "level": 0
+    },
+    {
+      "count": 3,
+      "sameTopBasket": true,
+      "priorDishesUnchanged": true,
+      "slot": 2,
+      "level": 0
+    },
+    {
+      "count": 4,
+      "sameTopBasket": true,
+      "priorDishesUnchanged": true,
+      "slot": 0,
+      "level": 1
+    },
+    {
+      "count": 5,
+      "sameTopBasket": true,
+      "priorDishesUnchanged": true,
+      "slot": 1,
+      "level": 1
+    },
+    {
+      "count": 6,
+      "sameTopBasket": true,
+      "priorDishesUnchanged": true,
+      "slot": 2,
+      "level": 1
+    }
+  ],
+  "menu": [
+    {
+      "count": 7,
+      "priorDishesUnchanged": true
+    },
+    {
+      "count": 8,
+      "priorDishesUnchanged": true
+    }
+  ],
+  "cancelMenuKeepsEarlierDishes": true,
+  "cancelTrolleyKeepsEarlierDishes": true,
+  "finalTable": [
+    {
+      "index": 0,
+      "id": "5a4bb4cc-ee75-4242-88ce-a143fe7576dd",
+      "source": "trolley",
+      "slot": 0,
+      "level": 0,
+      "position": [
+        0.059999994933605194,
+        0.7769970893859863,
+        0.6100000143051147
+      ]
+    },
+    {
+      "index": 1,
+      "id": "73997157-bf20-4697-9728-2013ebf5374f",
+      "source": "trolley",
+      "slot": 1,
+      "level": 0,
+      "position": [
+        0.5,
+        0.7769970893859863,
+        0.2800000309944153
+      ]
+    },
+    {
+      "index": 2,
+      "id": "8a70a5f6-156a-4e92-a992-f4bd7ca8d91e",
+      "source": "trolley",
+      "slot": 2,
+      "level": 0,
+      "position": [
+        0.6200000047683716,
+        0.7769970893859863,
+        0.49000000953674316
+      ]
+    },
+    {
+      "index": 3,
+      "id": "cff2d658-6da6-4aed-88f9-0dd8fc014fa0",
+      "source": "trolley",
+      "slot": 0,
+      "level": 1,
+      "position": [
+        0.059999994933605194,
+        0.8709970712661743,
+        0.6100000143051147
+      ]
+    },
+    {
+      "index": 4,
+      "id": "5f59e3d4-c8bc-441d-9bf0-b81f3415b0c3",
+      "source": "trolley",
+      "slot": 1,
+      "level": 1,
+      "position": [
+        0.5,
+        0.8709970712661743,
+        0.2800000309944153
+      ]
+    },
+    {
+      "index": 5,
+      "id": "1b50be4c-c981-4c89-a3ce-761d9a1b5504",
+      "source": "trolley",
+      "slot": 2,
+      "level": 1,
+      "position": [
+        0.6200000047683716,
+        0.8709970712661743,
+        0.49000000953674316
+      ]
+    },
+    {
+      "index": 0,
+      "id": "d724b649-6dd1-47ca-bd42-d2dc85ab69c9",
+      "source": "menu",
+      "slot": 0,
+      "level": 2,
+      "position": [
+        0.059999994933605194,
+        0.9649970531463623,
+        0.6100000143051147
+      ]
+    },
+    {
+      "index": 1,
+      "id": "e42969cd-1793-4fd7-ae6f-3f4fccce70e1",
+      "source": "menu",
+      "slot": 1,
+      "level": 2,
+      "position": [
+        0.5,
+        0.9649970531463623,
+        0.2800000309944153
+      ]
+    }
+  ],
+  "errors": ""
+}

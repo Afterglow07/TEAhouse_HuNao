@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "topFromFront": [
+    0,
+    8.505335221722246,
+    0.4682657003572641
+  ],
+  "topFromBack": [
+    0,
+    8.505335221722252,
+    0.46826570035721277
+  ],
+  "maxDelta": 5.134781488891349e-14,
+  "method": "fixed view poses with fade, no orbital flight"
+}

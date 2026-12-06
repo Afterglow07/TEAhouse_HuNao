@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "sampleCount": 155,
+  "radius": 8.518215775618744,
+  "minRadius": 8.518215775618744,
+  "maxRadius": 8.518215775618744,
+  "checks": [
+    "constant-radius orbit",
+    "top view stable",
+    "latest click wins",
+    "manual drag interrupts",
+    "reduced-motion immediate"
+  ],
+  "errors": []
+}

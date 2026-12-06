@@ -1,0 +1,15 @@
+{
+  "version": "teahouse-modular-art-v1",
+  "status": "references-ready-awaiting-user-models",
+  "styleConfirmedByUser": "老广早茶茶楼：深木、花窗、花砖，温暖精致",
+  "preserve": ["existing-tables-and-chairs", "room-footprint", "two-table-interactions", "central-cart-lane", "original-assets"],
+  "dimensionUnits": "metres",
+  "dimensionOrder": ["width", "height", "depth"],
+  "parts": [
+    {"id":"window","reference":"references/01-满洲窗-建模参考.png","suggestedSize":[1.10,1.65,0.10],"suggestedCopies":6,"replaces":["heritage_left_window_A","heritage_left_window_B"],"position":null,"requires":"Separate old combined window-wall mesh; measure openings and chair clearance before placement; glass appearance adjusted after import.","priority":1},
+    {"id":"pendant","reference":"references/03-八角吊灯-建模参考.png","suggestedSize":[0.38,0.62,0.38],"suggestedCopies":3,"replaces":["pendant_cord_*","pendant_shade_*","pendant_rim_*","pendant_diffuser_*"],"positions":"Follow the three existing lamp mounts; inspect ceiling fit after normalization.","priority":2},
+    {"id":"cabinet","reference":"references/04-茶柜-建模参考.png","suggestedSize":[2.40,2.25,0.52],"suggestedCopies":1,"replaces":["tea_cabinet_*","cabinet_brass_handle*"],"position":null,"requires":"Check rear chairs; allow width reduction to approximately 2.20m. Remove old jars only when their independent replacements are ready.","priority":3},
+    {"id":"wall-panel","reference":"references/02-木雕挂屏-建模参考.png","suggestedSize":[0.76,1.10,0.055],"suggestedCopies":2,"replaces":["right_wall_art_*","art_horizontal_frame*","art_vertical_frame*"],"position":null,"requires":"Use original two wall-art centres after checking panel axes and depth; avoid doubled frames.","priority":4}
+  ],
+  "notes": ["Copy counts are assistant planning suggestions, not user-confirmed final layout.","No Hi3D task was submitted by the assistant.","No new generated prop has been installed in the runtime scene.","Raw generation prompts are in prompts.json."]
+}

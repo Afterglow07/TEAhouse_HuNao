@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "live scene and full floor behind opening",
+    "game controls hidden during prologue",
+    "cinematic camera actually advances",
+    "opening never records discoveries",
+    "enter reveals normal table guide",
+    "no forced record prompt without history",
+    "walking works after intro",
+    "return visit still shows opening first",
+    "mobile title and enter button fit",
+    "history choice appears after entering",
+    "previous discoveries preserved",
+    "original menu remains usable",
+    "reduced motion holds camera still",
+    "reduced motion enters immediately",
+    "no browser script errors"
+  ],
+  "errors": []
+}

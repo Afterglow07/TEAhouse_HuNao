@@ -1,0 +1,175 @@
+{
+  "durationSeconds": 40.6,
+  "fps": "30/1",
+  "width": 720,
+  "height": 1280,
+  "audioStreams": 1,
+  "sha256": "87b222f084c8a4e73f0dc77b6ceaaaeab33775b85a68fe3a0fd6314e0b52e3d6",
+  "timeBasis": "decoded source frame PTS; visual UI review only, no audio inference",
+  "samples": [
+    {
+      "time": 0.0,
+      "file": "output\\menu-video-review-v1\\frames\\0000.jpg"
+    },
+    {
+      "time": 1.0,
+      "file": "output\\menu-video-review-v1\\frames\\0001.jpg"
+    },
+    {
+      "time": 2.0,
+      "file": "output\\menu-video-review-v1\\frames\\0002.jpg"
+    },
+    {
+      "time": 3.0,
+      "file": "output\\menu-video-review-v1\\frames\\0003.jpg"
+    },
+    {
+      "time": 4.0,
+      "file": "output\\menu-video-review-v1\\frames\\0004.jpg"
+    },
+    {
+      "time": 5.0,
+      "file": "output\\menu-video-review-v1\\frames\\0005.jpg"
+    },
+    {
+      "time": 6.0,
+      "file": "output\\menu-video-review-v1\\frames\\0006.jpg"
+    },
+    {
+      "time": 7.0,
+      "file": "output\\menu-video-review-v1\\frames\\0007.jpg"
+    },
+    {
+      "time": 8.0,
+      "file": "output\\menu-video-review-v1\\frames\\0008.jpg"
+    },
+    {
+      "time": 9.0,
+      "file": "output\\menu-video-review-v1\\frames\\0009.jpg"
+    },
+    {
+      "time": 10.0,
+      "file": "output\\menu-video-review-v1\\frames\\0010.jpg"
+    },
+    {
+      "time": 11.0,
+      "file": "output\\menu-video-review-v1\\frames\\0011.jpg"
+    },
+    {
+      "time": 12.0,
+      "file": "output\\menu-video-review-v1\\frames\\0012.jpg"
+    },
+    {
+      "time": 13.0,
+      "file": "output\\menu-video-review-v1\\frames\\0013.jpg"
+    },
+    {
+      "time": 14.0,
+      "file": "output\\menu-video-review-v1\\frames\\0014.jpg"
+    },
+    {
+      "time": 15.0,
+      "file": "output\\menu-video-review-v1\\frames\\0015.jpg"
+    },
+    {
+      "time": 16.0,
+      "file": "output\\menu-video-review-v1\\frames\\0016.jpg"
+    },
+    {
+      "time": 17.0,
+      "file": "output\\menu-video-review-v1\\frames\\0017.jpg"
+    },
+    {
+      "time": 18.0,
+      "file": "output\\menu-video-review-v1\\frames\\0018.jpg"
+    },
+    {
+      "time": 19.0,
+      "file": "output\\menu-video-review-v1\\frames\\0019.jpg"
+    },
+    {
+      "time": 20.0,
+      "file": "output\\menu-video-review-v1\\frames\\0020.jpg"
+    },
+    {
+      "time": 21.0,
+      "file": "output\\menu-video-review-v1\\frames\\0021.jpg"
+    },
+    {
+      "time": 22.0,
+      "file": "output\\menu-video-review-v1\\frames\\0022.jpg"
+    },
+    {
+      "time": 23.0,
+      "file": "output\\menu-video-review-v1\\frames\\0023.jpg"
+    },
+    {
+      "time": 24.0,
+      "file": "output\\menu-video-review-v1\\frames\\0024.jpg"
+    },
+    {
+      "time": 25.0,
+      "file": "output\\menu-video-review-v1\\frames\\0025.jpg"
+    },
+    {
+      "time": 26.0,
+      "file": "output\\menu-video-review-v1\\frames\\0026.jpg"
+    },
+    {
+      "time": 27.0,
+      "file": "output\\menu-video-review-v1\\frames\\0027.jpg"
+    },
+    {
+      "time": 28.0,
+      "file": "output\\menu-video-review-v1\\frames\\0028.jpg"
+    },
+    {
+      "time": 29.0,
+      "file": "output\\menu-video-review-v1\\frames\\0029.jpg"
+    },
+    {
+      "time": 30.0,
+      "file": "output\\menu-video-review-v1\\frames\\0030.jpg"
+    },
+    {
+      "time": 31.0,
+      "file": "output\\menu-video-review-v1\\frames\\0031.jpg"
+    },
+    {
+      "time": 32.0,
+      "file": "output\\menu-video-review-v1\\frames\\0032.jpg"
+    },
+    {
+      "time": 33.0,
+      "file": "output\\menu-video-review-v1\\frames\\0033.jpg"
+    },
+    {
+      "time": 34.0,
+      "file": "output\\menu-video-review-v1\\frames\\0034.jpg"
+    },
+    {
+      "time": 35.0,
+      "file": "output\\menu-video-review-v1\\frames\\0035.jpg"
+    },
+    {
+      "time": 36.0,
+      "file": "output\\menu-video-review-v1\\frames\\0036.jpg"
+    },
+    {
+      "time": 37.0,
+      "file": "output\\menu-video-review-v1\\frames\\0037.jpg"
+    },
+    {
+      "time": 38.0,
+      "file": "output\\menu-video-review-v1\\frames\\0038.jpg"
+    },
+    {
+      "time": 39.0,
+      "file": "output\\menu-video-review-v1\\frames\\0039.jpg"
+    },
+    {
+      "time": 40.0,
+      "file": "output\\menu-video-review-v1\\frames\\0040.jpg"
+    }
+  ]
+}

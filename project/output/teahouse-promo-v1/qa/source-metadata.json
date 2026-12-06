@@ -1,0 +1,219 @@
+{
+  "source": "D:\\交大\\传播 大一\\知乎黑客松\\录屏2026-12-06 22.59.19.mov",
+  "duration": 414.393333,
+  "width": 2940,
+  "height": 1912,
+  "audio_streams": 0,
+  "samples": [
+    {
+      "target": 0,
+      "pts_time": 0.0,
+      "path": "source-000.jpg"
+    },
+    {
+      "target": 10,
+      "pts_time": 10.0,
+      "path": "source-010.jpg"
+    },
+    {
+      "target": 20,
+      "pts_time": 20.0,
+      "path": "source-020.jpg"
+    },
+    {
+      "target": 30,
+      "pts_time": 30.0,
+      "path": "source-030.jpg"
+    },
+    {
+      "target": 40,
+      "pts_time": 40.0,
+      "path": "source-040.jpg"
+    },
+    {
+      "target": 50,
+      "pts_time": 50.0,
+      "path": "source-050.jpg"
+    },
+    {
+      "target": 60,
+      "pts_time": 60.0,
+      "path": "source-060.jpg"
+    },
+    {
+      "target": 70,
+      "pts_time": 70.0,
+      "path": "source-070.jpg"
+    },
+    {
+      "target": 80,
+      "pts_time": 80.0,
+      "path": "source-080.jpg"
+    },
+    {
+      "target": 90,
+      "pts_time": 90.0,
+      "path": "source-090.jpg"
+    },
+    {
+      "target": 100,
+      "pts_time": 100.0,
+      "path": "source-100.jpg"
+    },
+    {
+      "target": 110,
+      "pts_time": 110.0,
+      "path": "source-110.jpg"
+    },
+    {
+      "target": 120,
+      "pts_time": 120.0,
+      "path": "source-120.jpg"
+    },
+    {
+      "target": 130,
+      "pts_time": 130.0,
+      "path": "source-130.jpg"
+    },
+    {
+      "target": 140,
+      "pts_time": 140.0,
+      "path": "source-140.jpg"
+    },
+    {
+      "target": 150,
+      "pts_time": 150.0,
+      "path": "source-150.jpg"
+    },
+    {
+      "target": 160,
+      "pts_time": 160.0,
+      "path": "source-160.jpg"
+    },
+    {
+      "target": 170,
+      "pts_time": 170.0,
+      "path": "source-170.jpg"
+    },
+    {
+      "target": 180,
+      "pts_time": 180.0,
+      "path": "source-180.jpg"
+    },
+    {
+      "target": 190,
+      "pts_time": 190.0,
+      "path": "source-190.jpg"
+    },
+    {
+      "target": 200,
+      "pts_time": 200.0,
+      "path": "source-200.jpg"
+    },
+    {
+      "target": 210,
+      "pts_time": 210.0,
+      "path": "source-210.jpg"
+    },
+    {
+      "target": 220,
+      "pts_time": 220.0,
+      "path": "source-220.jpg"
+    },
+    {
+      "target": 230,
+      "pts_time": 230.05,
+      "path": "source-230.jpg"
+    },
+    {
+      "target": 240,
+      "pts_time": 240.0,
+      "path": "source-240.jpg"
+    },
+    {
+      "target": 250,
+      "pts_time": 250.0,
+      "path": "source-250.jpg"
+    },
+    {
+      "target": 260,
+      "pts_time": 260.01666666666665,
+      "path": "source-260.jpg"
+    },
+    {
+      "target": 270,
+      "pts_time": 270.0,
+      "path": "source-270.jpg"
+    },
+    {
+      "target": 280,
+      "pts_time": 280.0,
+      "path": "source-280.jpg"
+    },
+    {
+      "target": 290,
+      "pts_time": 290.0,
+      "path": "source-290.jpg"
+    },
+    {
+      "target": 300,
+      "pts_time": 300.0,
+      "path": "source-300.jpg"
+    },
+    {
+      "target": 310,
+      "pts_time": 310.0,
+      "path": "source-310.jpg"
+    },
+    {
+      "target": 320,
+      "pts_time": 320.03333333333336,
+      "path": "source-320.jpg"
+    },
+    {
+      "target": 330,
+      "pts_time": 330.01666666666665,
+      "path": "source-330.jpg"
+    },
+    {
+      "target": 340,
+      "pts_time": 340.0,
+      "path": "source-340.jpg"
+    },
+    {
+      "target": 350,
+      "pts_time": 350.0,
+      "path": "source-350.jpg"
+    },
+    {
+      "target": 360,
+      "pts_time": 360.0,
+      "path": "source-360.jpg"
+    },
+    {
+      "target": 370,
+      "pts_time": 370.0,
+      "path": "source-370.jpg"
+    },
+    {
+      "target": 380,
+      "pts_time": 380.0,
+      "path": "source-380.jpg"
+    },
+    {
+      "target": 390,
+      "pts_time": 390.01666666666665,
+      "path": "source-390.jpg"
+    },
+    {
+      "target": 400,
+      "pts_time": 400.0,
+      "path": "source-400.jpg"
+    },
+    {
+      "target": 410,
+      "pts_time": 410.0,
+      "path": "source-410.jpg"
+    }
+  ]
+}

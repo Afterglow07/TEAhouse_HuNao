@@ -1,0 +1,17 @@
+{
+  "tool": "built-in image_gen",
+  "prompts": [
+    [
+      "tea-cup",
+      "Use case: product-mockup. Create one isolated modeling reference image of a traditional Cantonese yum cha lidded porcelain tea cup (gaiwan / cha zhong), consisting of one bowl, its fitted lid seated on it, and one saucer, assembled as a single clearly readable set. NOT a teapot, no spout and no handles. Warm ivory glazed porcelain with a restrained thin cobalt blue double-ring at the rim and small hand-painted cobalt botanical sprig on bowl; generous robust simple ceramic silhouette, elegant everyday old Guangzhou teahouse object, slightly used but clean, not antique damage. Three-quarter view slightly from above showing lid knob, lid rim, bowl, and complete saucer without occlusion. Realistic finely crafted game prop / high quality product render, neutral soft studio lighting, subtle ceramic reflections, no dramatic shadows. Exactly one set centered, entire object visible, generous transparent margin, true transparent background. No table, environment, extra props, text, watermark, borders, labels, multiple views or collage. Suitable as single image input for 3D reconstruction."
+    ],
+    [
+      "bonsai",
+      "Use case: product-mockup. Generate one complete isolated small Chinese banyan-style bonsai in its own shallow oval dark reddish brown unglazed ceramic pot, a modeling reference for a warm old Cantonese teahouse with dark wood furniture, ivory walls and muted green tiles. One compact slightly curved sturdy trunk with a few clearly branching limbs, subtle surface roots, three or four separated natural clusters of medium-small dark green leaves. Readable airy silhouette and visible branching; avoid extremely fine dense twigs, hanging aerial roots, spiky polygonal leaves, ornamental rock mountains or miniature figures. Restrained attractive realistic botanical game prop, convincing nonplastic foliage, slightly irregular handmade pot, realistic soil. The whole plant including every leaf and the bottom of pot completely in frame, three-quarter product view slightly from above, one object centered and generous margins. Neutral soft studio lighting, true transparent background. No pedestal, table, background scene, other plants, text, labels, watermark, collage or multiple views. Pot and plant should be a single complete modeling subject."
+    ],
+    [
+      "tea-caddy",
+      "Use case: product-mockup. Create one isolated traditional ceramic tea storage jar with fitted lid for the shelf of a dark wood Cantonese teahouse cabinet. One squat rounded cylindrical tea caddy, broad stable foot, small short neck, fitted domed ceramic lid with sturdy simple knob. Warm ivory glazed body with subtle crackle-free fine handmade ceramic finish, restrained cobalt blue botanical vine around lower shoulder and two fine blue rings, no calligraphy or characters. Coordinated with ivory blue ring gaiwan, everyday functional object, understated old Guangzhou ambience, not an ornate imperial vase. Photoreal high quality game prop modeling reference, soft neutral studio lighting, readable silhouette, three-quarter view slightly from above, lid seated closed, entire jar centered including bottom with generous transparent margin. Exactly ONE jar, true transparent background. No tea leaves, cups, spoon, tray, furniture, environment, labels, writing, watermark, collage or multiple views. Suitable for image to 3D reconstruction."
+    ]
+  ]
+}

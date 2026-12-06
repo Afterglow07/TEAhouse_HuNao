@@ -1,0 +1,60 @@
+{
+  "chair": "chair.002_set_3",
+  "chairBounds": [
+    -1.0416183471679688,
+    -0.39931413531303406,
+    1.9966999292373657,
+    2.503753185272217
+  ],
+  "wallBounds": {
+    "heritage_left_window_A": [
+      -1.976807713508606,
+      -0.1450922191143036,
+      -2.17098069190979,
+      2.219315767288208
+    ],
+    "heritage_left_window_B": [
+      -1.976807713508606,
+      -0.1450922191143036,
+      2.267019510269165,
+      6.657316207885742
+    ]
+  },
+  "shiftTests": [
+    {
+      "moveX": 0,
+      "triangleIntersections": {
+        "heritage_left_window_A": 189,
+        "heritage_left_window_B": 11
+      }
+    },
+    {
+      "moveX": 0.1,
+      "triangleIntersections": {
+        "heritage_left_window_A": 144,
+        "heritage_left_window_B": 129
+      }
+    },
+    {
+      "moveX": 0.2,
+      "triangleIntersections": {
+        "heritage_left_window_A": 0,
+        "heritage_left_window_B": 0
+      }
+    },
+    {
+      "moveX": 0.3,
+      "triangleIntersections": {
+        "heritage_left_window_A": 0,
+        "heritage_left_window_B": 0
+      }
+    },
+    {
+      "moveX": 0.4,
+      "triangleIntersections": {
+        "heritage_left_window_A": 0,
+        "heritage_left_window_B": 0
+      }
+    }
+  ]
+}

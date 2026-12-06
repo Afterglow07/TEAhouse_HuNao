@@ -1,0 +1,19 @@
+{
+  "realMenuOrders": 2,
+  "realCartOrders": 2,
+  "previousDishesRetained": true,
+  "manualAdvance": true,
+  "intentAndSelfReportSeparate": true,
+  "threeSourceBoundedStories": true,
+  "optionalComparisonReturns": true,
+  "storyAndQuestionsPersist": true,
+  "escapeAndExportChecked": true,
+  "userTextEscaped": true,
+  "reloadStartsFreshSession": true,
+  "viewports": [
+    1440,
+    768,
+    390
+  ],
+  "errors": []
+}

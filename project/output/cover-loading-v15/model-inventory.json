@@ -1,0 +1,101 @@
+[
+  {
+    "id": "window",
+    "source": "Hi3D_传统木制花格窗3D模型_allparts_20261203_111815.glb",
+    "file": "window.glb",
+    "triangles": 24000,
+    "sourceTriangles": 1947576,
+    "bytes": 2879016,
+    "width": 1.1,
+    "height": 1.75,
+    "depth": 0.12
+  },
+  {
+    "id": "gate",
+    "source": "Hi3D_写实木制百叶桑拿门3D模型_allparts_20261203_110510.glb",
+    "file": "gate.glb",
+    "triangles": 20000,
+    "sourceTriangles": 1931622,
+    "bytes": 2245132,
+    "width": 1.1,
+    "height": 2.35,
+    "depth": 0.13
+  },
+  {
+    "id": "fan",
+    "source": "Hi3D吊扇.glb",
+    "file": "fan.glb",
+    "triangles": 15999,
+    "sourceTriangles": 2000000,
+    "bytes": 1780620,
+    "width": 1.05,
+    "height": 0.52,
+    "depth": 1.05
+  },
+  {
+    "id": "cabinet",
+    "source": "Hi3D柜子.glb",
+    "file": "cabinet.glb",
+    "triangles": 24000,
+    "sourceTriangles": 1943820,
+    "bytes": 2739940,
+    "width": 2.15,
+    "height": 2.2,
+    "depth": 0.5
+  },
+  {
+    "id": "tablets",
+    "source": "Hi3D水牌.glb",
+    "file": "tablets.glb",
+    "triangles": 15999,
+    "sourceTriangles": 1998688,
+    "bytes": 1722588,
+    "width": 0.75,
+    "height": 0.8,
+    "depth": 0.06
+  },
+  {
+    "id": "plaque",
+    "source": "Hi3D牌匾.glb",
+    "file": "plaque.glb",
+    "triangles": 12000,
+    "sourceTriangles": 1960016,
+    "bytes": 1387280,
+    "width": 2.2,
+    "height": 0.46,
+    "depth": 0.07
+  },
+  {
+    "id": "screen",
+    "source": "Hi3DC屏风.glb",
+    "file": "screen.glb",
+    "triangles": 24000,
+    "sourceTriangles": 1959366,
+    "bytes": 2745580,
+    "width": 0.8,
+    "height": 1.72,
+    "depth": 0.3
+  },
+  {
+    "id": "scroll",
+    "source": "Hi3D_中式水墨花卉卷轴3D模型_allparts_20261203_112017.glb",
+    "file": "scroll.glb",
+    "triangles": 12000,
+    "sourceTriangles": 1990290,
+    "bytes": 1364200,
+    "width": 0.48,
+    "height": 1.2,
+    "depth": 0.035
+  },
+  {
+    "id": "relief",
+    "source": "Hi3D_3D木雕玉兰花装饰浮雕板_allparts_20261203_112009.glb",
+    "file": "relief.glb",
+    "triangles": 20000,
+    "sourceTriangles": 1957796,
+    "bytes": 2186508,
+    "width": 0.76,
+    "height": 1.1,
+    "depth": 0.06
+  }
+]

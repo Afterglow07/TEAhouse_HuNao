@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "3D frame rendered",
+    "day/night and display consistent",
+    "valid source URLs",
+    "followup retains evidence limits",
+    "two-experience comparison",
+    "cart memory",
+    "save/reload restores mode and question",
+    "rapid changes keep latest mode",
+    "768 and 390px responsive"
+  ],
+  "objects": 119,
+  "pageErrors": []
+}

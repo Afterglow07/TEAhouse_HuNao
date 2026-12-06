@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"succeeded\":[],\"failed\":[{\"index\":0,\"filename\":\"sesame-ball.glb\",\"message\":\"Timed out after 60000ms waiting for the editor to handle 'assets:upload'. It may be busy or disconnected; verify the connection and retry, or split the request into smaller calls.\"}]},\"meta\":{\"tool\":\"assets:upload\",\"status\":\"ok\",\"partial\":true}}"
+    }
+  ]
+}

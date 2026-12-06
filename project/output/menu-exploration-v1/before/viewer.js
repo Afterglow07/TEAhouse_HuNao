@@ -1,0 +1,500 @@
+/* Hi3D fine-asset walk-in teahouse viewer with the menu sample hotspot. */
+(function () {
+  'use strict';
+
+  var canvas = document.getElementById('app-canvas');
+  var status = document.getElementById('status');
+  var stats = document.getElementById('stats');
+  var hotspot = document.getElementById('hotspot');
+  var panel = document.getElementById('menu-panel');
+  var approach = document.getElementById('menu-approach');
+  var guide = document.getElementById('menu-guide');
+  var returnFocus = null;
+  var trolleyActive = false, trolleyTime = 0, trolleyTaken = false, trolleyOpened = false, servingTime = 0;
+  var orderActive=false, orderTime=0, orderArrived=false, orderDone=false, orderParts=[], orderLook=null;
+  var trolleyCompleteShown=false, trolleyLook=null;
+  var orderPanel=document.getElementById('order-experience');
+  var servingParts = [], foodFactory = null, foods=window.TEA_FOODS;
+  var stackController=null, servedTrolleyBasket=null, tableDishes=[];
+  var trolleyFoods=[], selectedTrolleyIndex=-1, lastOrderIndex=0, lidProgress=0;
+  var cartParts = [], menuMeshes = [], savedView = null;
+  var tableMenuEntity = null, restoreMenuTimer = null;
+  var trolleyPanel = document.getElementById('trolley-experience');
+  var trolleyTake = document.getElementById('trolley-take');
+
+  var app = window.TEA_EXISTING_APP || new pc.Application(canvas, {
+    mouse: new pc.Mouse(canvas),
+    touch: new pc.TouchDevice(canvas),
+    graphicsDeviceOptions: { antialias: true, alpha: false, preserveDrawingBuffer: false, powerPreference:'high-performance' }
+  });
+  app.setCanvasFillMode(pc.FILLMODE_FILL_WINDOW);
+  app.setCanvasResolution(pc.RESOLUTION_AUTO);
+  app.graphicsDevice.maxPixelRatio = Math.min(window.devicePixelRatio || 1, 1.25);
+  window.addEventListener('resize', function () { app.resizeCanvas(window.innerWidth, window.innerHeight); });
+  app.scene.ambientLight = new pc.Color(0.30, 0.285, 0.25);
+  app.scene.gammaCorrection = pc.GAMMA_SRGB;
+  app.scene.toneMapping = pc.TONEMAP_ACES;
+  app.scene.exposure = 1.08;
+
+  var sun = new pc.Entity('窗边晨光');
+  sun.addComponent('light', {
+    type: 'spot',
+    color: new pc.Color(1, 0.86, 0.64),
+    intensity: 2.15,
+    castShadows: true,
+    shadowType: pc.SHADOW_PCF3,
+    shadowResolution: 2048,
+    shadowDistance: 20,
+    shadowBias: 0.035,
+    normalOffsetBias: 0.025,
+    range:30, innerConeAngle:45, outerConeAngle:65, falloffMode:pc.LIGHTFALLOFF_LINEAR,
+    shadowUpdateMode:pc.SHADOWUPDATE_THISFRAME
+  });
+  sun.setPosition(-7, 10, 3); sun.lookAt(1.3, 0, -2.0);
+  app.root.addChild(sun);
+
+  var fill = new pc.Entity('室内柔和补光');
+  fill.addComponent('light', { type: 'omni', color: new pc.Color(0.72, 0.80, 1.0), intensity: 0.22, range: 13, castShadows: false });
+  fill.setPosition(2.4, 2.35, -1.8);
+  app.root.addChild(fill);
+
+  var camera = new pc.Entity('茶客视角');
+  camera.addComponent('camera', {
+    clearColor: new pc.Color(0.18, 0.17, 0.14),
+    fov: 68,
+    nearClip: 0.03,
+    farClip: 100,
+    toneMapping: pc.TONEMAP_ACES,
+    gammaCorrection: pc.GAMMA_SRGB
+  });
+  app.root.addChild(camera);
+
+  var layout = window.TEAHOUSE_LAYOUT;
+  if (!layout) throw new Error('Missing scene-layout.js');
+  var spawn = new pc.Vec3(layout.spawn[0], layout.spawn[1], layout.spawn[2]);
+  var yaw = layout.yaw, pitch = layout.pitch, keys = {}, drag = null, open = false, ready = false;
+  function applyLook() { camera.setPosition(spawn); camera.setEulerAngles(pitch, yaw, 0); }
+  applyLook();
+
+  function reset() {
+    spawn.set(layout.spawn[0], layout.spawn[1], layout.spawn[2]);
+    yaw = layout.yaw; pitch = layout.pitch; keys = {}; drag = null;
+    applyLook();
+    guide.textContent = '入口左前方的桌上有菜单。可自行走近，或点“切到菜单桌边”。';
+  }
+
+  // Blender exports this layout so interaction coordinates stay aligned with the art scene.
+  var menuPos = new pc.Vec3(layout.menuPos[0], layout.menuPos[1], layout.menuPos[2]);
+  window.TeaMenuBook = window.createTeaMenu3D(app, camera, menuPos);
+  var colliders = layout.colliders;
+  var lamps = layout.lamps;
+  var bounds = layout.bounds;
+
+  var root = null;
+  function trolleyFocus(){var narrow=innerWidth/innerHeight<.85;return {position:spawn.clone(),targetPosition:narrow?new pc.Vec3(3.05,2.05,1.25):new pc.Vec3(1.52,1.92,1.88),yaw:yaw,pitch:pitch,targetPitch:narrow?-31:-45,deltaYaw:(((narrow?90:0)-yaw+540)%360)-180};}
+  function canStand(x, z) {
+    if (x < bounds.minX || x > bounds.maxX || z < bounds.minZ || z > bounds.maxZ) return false;
+    var r = layout.playerRadius || .18;
+    for (var i = 0; i < colliders.length; i++) {
+      var c = colliders[i];
+      if (c.shape === 'circle') {
+        if ((x-c.centerX)*(x-c.centerX)+(z-c.centerZ)*(z-c.centerZ) < (r+c.radius)*(r+c.radius)) return false;
+        continue;
+      }
+      var nearestX = Math.max(c.minX, Math.min(c.maxX, x));
+      var nearestZ = Math.max(c.minZ, Math.min(c.maxZ, z));
+      if ((x-nearestX)*(x-nearestX) + (z-nearestZ)*(z-nearestZ) < r*r) return false;
+    }
+    return true;
+  }
+
+  function menuReach() {
+    var p = camera.getPosition(), dx = menuPos.x - p.x, dz = menuPos.z - p.z;
+    var a = yaw * Math.PI / 180;
+    return { distance: Math.hypot(dx, dz), facing: -Math.sin(a) * dx - Math.cos(a) * dz > 0.1 };
+  }
+
+  approach.addEventListener('click', function () {
+    if (!ready || open || trolleyActive || orderActive) return;
+    // Find an unoccupied viewing position; never place the visitor inside a chair.
+    var origin = camera.getPosition(), best = null;
+    for (var radius = 1.05; radius <= 1.3; radius += 0.05) {
+      for (var i = 0; i < 72; i++) {
+        var angle = i * Math.PI / 36;
+        var x = menuPos.x + Math.cos(angle) * radius, z = menuPos.z + Math.sin(angle) * radius;
+        if (!canStand(x, z)) continue;
+        var distance = Math.hypot(origin.x - x, origin.z - z);
+        if (!best || distance < best.distance) best = { x: x, z: z, distance: distance };
+      }
+    }
+    if (!best) {
+      guide.textContent = '桌边暂时没有可站立的位置，请沿过道走近菜单。';
+      return;
+    }
+    spawn.set(best.x, 1.62, best.z);
+    var dx = menuPos.x - best.x, dz = menuPos.z - best.z;
+    yaw = Math.atan2(-dx, -dz) * 180 / Math.PI;
+    pitch = Math.atan2(menuPos.y - 1.62, Math.hypot(dx, dz)) * 180 / Math.PI;
+    keys = {}; drag = null; applyLook();
+    guide.textContent = '已到菜单桌边。点击下方“翻开桌上菜单”，或按 E。';
+    hotspot.style.display = 'block';
+    hotspot.focus();
+  });
+
+  app.on('update', function (dt) {
+    dt = Math.min(dt, 0.1);
+    if (!ready) return;
+    if (!open && !trolleyActive && !orderActive) {
+      var f = (keys.KeyW || keys.ArrowUp ? 1 : 0) - (keys.KeyS || keys.ArrowDown ? 1 : 0);
+      var s = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0);
+      if (f || s) {
+        var n = Math.hypot(f, s), a = yaw * Math.PI / 180, v = 1.55 * dt / n;
+        var fx = -Math.sin(a), fz = -Math.cos(a);
+        var rx = Math.cos(a), rz = -Math.sin(a);
+        var dx = (fx * f + rx * s) * v, dz = (fz * f + rz * s) * v;
+        var p = camera.getPosition();
+        var steps = Math.max(1, Math.ceil(Math.hypot(dx,dz)/.025));
+        for (var step=0; step<steps; step++) {
+          if (canStand(p.x + dx/steps, p.z)) p.x += dx/steps;
+          if (canStand(p.x, p.z + dz/steps)) p.z += dz/steps;
+        }
+        spawn.set(p.x, 1.62, p.z);
+        applyLook();
+      }
+    }
+    var reach = menuReach();
+    hotspot.style.display = (!open && !trolleyActive && !orderActive && reach.distance < 1.35 && reach.facing) ? 'block' : 'none';
+    if(orderActive&&!orderArrived){
+      orderTime=Math.min(1,orderTime+dt/1.4);var progress=1-Math.pow(1-orderTime,3);
+      orderParts.forEach(function(part){part.node.setPosition(part.start.x+part.delta.x*progress,part.start.y+part.delta.y*progress+Math.sin(progress*Math.PI)*.12,part.start.z+part.delta.z*progress);});
+      yaw=orderLook.yaw+orderLook.deltaYaw*progress;pitch=orderLook.pitch+(orderLook.targetPitch-orderLook.pitch)*progress;applyLook();
+      sun.light.shadowUpdateMode=pc.SHADOWUPDATE_THISFRAME;
+      if(orderTime>=1){orderArrived=true;orderDone=true;recordTableDish(orderParts[0].node,'menu');document.getElementById('order-title').textContent=foods[lastOrderIndex].name+'已经上桌';
+        document.getElementById('order-text').textContent='你点的'+foods[lastOrderIndex].short+'已送到桌上，现在共 '+tableDishes.length+' 笼。可以继续点餐，也可以到推车再选一笼。';
+        document.getElementById('order-more').hidden=false;document.getElementById('order-compare').hidden=false;document.getElementById('order-compare').focus();}
+    }
+    if (trolleyActive) {
+      if (trolleyTime < 1 || (trolleyTaken && servingTime < 1)) sun.light.shadowUpdateMode = pc.SHADOWUPDATE_THISFRAME;
+      trolleyTime = Math.min(1, trolleyTime + dt / 1.8);
+      var t = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 1 - Math.pow(1 - trolleyTime, 3);
+      if(!trolleyTaken&&trolleyLook){spawn.lerp(trolleyLook.position,trolleyLook.targetPosition,t);yaw=trolleyLook.yaw+trolleyLook.deltaYaw*t;pitch=trolleyLook.pitch+(trolleyLook.targetPitch-trolleyLook.pitch)*t;applyLook();}
+      cartParts.forEach(function (part) { part.node.setPosition(part.position.x + .22 * t, part.position.y, part.position.z + 2.25 * t); });
+      if (trolleyOpened&&lidProgress<1){lidProgress=Math.min(1,lidProgress+dt/1.25);stackController.open(lidProgress);sun.light.shadowUpdateMode=pc.SHADOWUPDATE_THISFRAME;}
+      if (t >= 1 && trolleyTake.disabled&&!trolleyOpened) { trolleyTake.disabled = false; document.getElementById('trolley-title').textContent='打开盖子，看看今天的点心';document.getElementById('trolley-text').textContent = '六款点心叠成六摞。打开笼盖，挑一笼喜欢的。'; }
+      if (trolleyTaken && servingParts.length) {
+        servingTime = Math.min(1, servingTime + dt / 1.15);
+        var u = 1 - Math.pow(1 - servingTime, 3);
+        servingParts.forEach(function (part) {
+          part.node.setPosition(part.start.x + part.delta.x * u, part.start.y + part.delta.y * u + Math.sin(u * Math.PI) * .22, part.start.z + part.delta.z * u);
+          if(part.scaleStart!==undefined)part.node.setLocalScale(part.scaleStart+(1-part.scaleStart)*u,part.scaleStart+(1-part.scaleStart)*u,part.scaleStart+(1-part.scaleStart)*u);
+        });
+        var follow = servingParts[0].node.getPosition(), eye = camera.getPosition();
+        yaw = Math.atan2(eye.x - follow.x, eye.z - follow.z) * 180 / Math.PI;
+        pitch = Math.atan2(follow.y - eye.y, Math.hypot(follow.x - eye.x, follow.z - eye.z)) * 180 / Math.PI;
+        applyLook();
+        if(servingTime>=1&&!trolleyCompleteShown){trolleyCompleteShown=true;servedTrolleyBasket=servingParts[0].node;recordTableDish(servedTrolleyBasket,'trolley');
+          document.getElementById('trolley-title').textContent=foods[selectedTrolleyIndex].name+'已经上桌';
+          document.getElementById('trolley-text').textContent='桌上现在共 '+tableDishes.length+' 笼，之前的点心都保留。车上这一摞还剩 '+stackController.counts()[selectedTrolleyIndex]+' 笼。';
+          document.getElementById('trolley-evidence').hidden=false;document.getElementById('trolley-another').hidden=false;document.getElementById('trolley-evidence').focus();}
+      }
+    }
+  });
+
+  canvas.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  canvas.addEventListener('pointerdown', function (e) {
+    if (e.button !== 0) return;
+    canvas.setPointerCapture(e.pointerId);
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, travel:0 };
+  });
+  canvas.addEventListener('pointermove', function (e) {
+    if (!drag || drag.id !== e.pointerId || open || trolleyActive || orderActive) return;
+    drag.travel += Math.hypot(e.clientX - drag.x, e.clientY - drag.y);
+    yaw -= (e.clientX - drag.x) * 0.18;
+    pitch = pc.math.clamp(pitch - (e.clientY - drag.y) * 0.16, -68, 62);
+    drag.x = e.clientX; drag.y = e.clientY;
+    applyLook();
+  });
+  function endDrag(e) {
+    if (!drag || drag.id !== e.pointerId) return;
+    var clicked = drag.travel < 8 && e.type === 'pointerup';
+    drag = null;
+    if(!clicked||!ready||open||orderActive)return;
+    if(trolleyActive){
+      if(trolleyOpened&&!trolleyTaken){
+        var box=canvas.getBoundingClientRect(),origin=camera.getPosition().clone();
+        var end=camera.camera.screenToWorld(e.clientX-box.left,e.clientY-box.top,100);
+        var ray=new pc.Ray(origin,end.sub(origin).normalize()),hit=new pc.Vec3(),best=null;
+        trolleyFoods.forEach(function(prop){prop.meshes().forEach(function(mesh){if(mesh.aabb.intersectsRay(ray,hit)){var distance=origin.distance(hit);if(!best||distance<best.distance)best={index:prop.foodIndex,distance:distance};}});});
+        if(best)chooseTrolleyFood(best.index);
+      }return;
+    }
+    if(!menuMeshes.length)return;
+    var rect = canvas.getBoundingClientRect(), origin = camera.getPosition().clone();
+    var far = camera.camera.screenToWorld(e.clientX - rect.left, e.clientY - rect.top, 100);
+    var ray = new pc.Ray(origin, far.sub(origin).normalize());
+    if (menuMeshes.some(function (mesh) { return mesh.aabb.intersectsRay(ray); })) {
+      var reach = menuReach();
+      if (reach.distance < 1.35) setOpen(true);
+      else guide.textContent = '看见菜单了。再走近一点，或点“切到菜单桌边”。';
+    }
+  }
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
+
+  function setOpen(v) {
+    clearTimeout(restoreMenuTimer);
+    if (tableMenuEntity) {
+      if (v) tableMenuEntity.enabled=false;
+      else restoreMenuTimer=setTimeout(function(){tableMenuEntity.enabled=true;sun.light.shadowUpdateMode=pc.SHADOWUPDATE_THISFRAME;},650);
+    }
+    if (v) returnFocus = document.activeElement;
+    open = v; keys = {}; drag = null;
+    panel.classList.toggle('show', v);
+    panel.setAttribute('aria-hidden', String(!v));
+    document.getElementById('hud').inert = v;
+    document.body.classList.toggle('menu-held', v);
+    if (v) { window.TeaMenuBook.open(); document.getElementById('menu-close').focus(); }
+    else {
+      window.TeaMenuBook.close();
+      var reach = menuReach();
+      hotspot.style.display = ready && reach.distance < 1.35 && reach.facing ? 'block' : 'none';
+      var target = returnFocus && returnFocus !== document.body && returnFocus.getClientRects().length
+        ? returnFocus : (hotspot.style.display === 'block' ? hotspot : approach);
+      target.focus();
+    }
+  }
+  document.addEventListener('keydown', function (e) {
+    var key = e.code || e.key;
+    if (key === 'Escape' && open) { setOpen(false); return; }
+    if(orderActive){if(key==='Escape')finishMenuOrder();return;}
+    if (trolleyActive) { if (key === 'Escape') finishTrolley(); return; }
+    if (open) {
+      if (key === 'Tab') {
+        var stops = Array.from(panel.querySelectorAll('button:not(:disabled), input, a[href], summary')).filter(function (el) { return el.getClientRects().length; });
+        var first = stops[0], last = stops[stops.length - 1];
+        if (!panel.contains(document.activeElement)) { first.focus(); e.preventDefault(); }
+        else if (e.shiftKey && document.activeElement === first) { last.focus(); e.preventDefault(); }
+        else if (!e.shiftKey && document.activeElement === last) { first.focus(); e.preventDefault(); }
+      }
+      return;
+    }
+    if (key === 'KeyE') {
+      e.preventDefault();
+      if (!ready) { guide.textContent = '场景还在加载，请稍等。'; return; }
+      var reach = menuReach();
+      if (reach.distance < 1.35 && reach.facing) setOpen(true);
+      else guide.textContent = reach.distance >= 1.35
+        ? '还没到菜单桌边。点“切到菜单桌边”，再按 E 翻开菜单。'
+        : '菜单在你身后。拖动画面转向桌子，或点“切到菜单桌边”。';
+      return;
+    }
+    if (['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].indexOf(key) >= 0) {
+      keys[key] = true; e.preventDefault();
+    }
+  });
+  document.addEventListener('keyup', function (e) { keys[e.code || e.key] = false; });
+  window.addEventListener('blur', function () { keys = {}; drag = null; });
+  hotspot.addEventListener('click', function () { setOpen(true); });
+  document.getElementById('menu-close').addEventListener('click', function () { setOpen(false); });
+  document.getElementById('menu-return').addEventListener('click', function () { setOpen(false); });
+  document.getElementById('reset').addEventListener('click', reset);
+  var shadowBtn = document.getElementById('shadow-toggle');
+  shadowBtn.addEventListener('click', function () {
+    sun.light.castShadows = !sun.light.castShadows;
+    sun.light.shadowUpdateMode = pc.SHADOWUPDATE_THISFRAME;
+    shadowBtn.textContent = sun.light.castShadows ? '关闭光影' : '开启光影';
+  });
+  document.getElementById('export').addEventListener('click', function () {
+    var a = document.createElement('a');
+    a.href = window.hi3dUrl;
+    a.download = '茶楼-空桌与窗边修正版-v3.glb';
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+
+  function tableServingPosition(){
+    // Three free places between the menu, tea tray and table edge; then build upwards.
+    var offsets=[[-.18,.16],[.26,-.17],[.38,.04]],n=tableDishes.length,slot=offsets[n%3];
+    return new pc.Vec3(layout.interactiveTable.x+slot[0],layout.tableTopY+.003+Math.floor(n/3)*.094,layout.interactiveTable.z+slot[1]);
+  }
+  function recordTableDish(node,source){
+    if(tableDishes.some(function(dish){return dish.node===node;}))return;
+    var n=tableDishes.length;tableDishes.push({node:node,source:source,slot:n%3,level:Math.floor(n/3)});
+  }
+  function finishMenuOrder(){
+    // Only an unfinished delivery is cancelled; completed dishes belong to the table.
+    if(!orderArrived)orderParts.forEach(function(part){part.node.destroy();});
+    orderParts=[];orderActive=false;orderPanel.hidden=true;document.body.classList.remove('trolley-active');document.getElementById('hud').inert=false;
+    keys={};drag=null;sun.light.shadowUpdateMode=pc.SHADOWUPDATE_THISFRAME;
+    guide.textContent='桌上已有 '+tableDishes.length+' 笼点心。可以继续翻菜单或到推车挑选。';approach.focus();
+  }
+  document.addEventListener('teahouse:menu-order',function(event){
+    if(orderActive||trolleyActive)return;
+    if(!foodFactory){document.getElementById('game-book-hint').textContent='点心还在准备，请稍后再确认。';return;}
+    var index=event.detail&&event.detail.index;if(!Number.isInteger(index)||!foods[index])return;
+    lastOrderIndex=index;orderParts=[];var node=foodFactory.create(index,false);app.root.addChild(node);
+    var target=tableServingPosition(),start=target.clone().add(new pc.Vec3(1.1,.23,.15));node.setPosition(start);
+    orderParts=[{node:node,start:start,delta:target.clone().sub(start)}];
+    orderLook={yaw:yaw,pitch:pitch};var eye=camera.getPosition(),targetYaw=Math.atan2(eye.x-target.x,eye.z-target.z)*180/Math.PI;
+    orderLook.deltaYaw=((targetYaw-yaw+540)%360)-180;orderLook.targetPitch=Math.atan2(target.y-eye.y,Math.hypot(target.x-eye.x,target.z-eye.z))*180/Math.PI;
+    setOpen(false);orderActive=true;orderTime=0;orderArrived=false;keys={};drag=null;
+    orderPanel.hidden=false;document.body.classList.add('trolley-active');document.getElementById('hud').inert=true;
+    document.getElementById('order-title').textContent='点单已确认，等'+foods[index].short+'上桌';
+    document.getElementById('order-text').textContent='你点了一'+foods[index].unit+foods[index].short+'，正在送来。';
+    document.getElementById('order-compare').hidden=true;document.getElementById('order-more').hidden=true;document.getElementById('order-return').focus();
+  });
+  document.getElementById('order-return').addEventListener('click',function(){finishMenuOrder();});
+  document.getElementById('order-more').addEventListener('click',function(){finishMenuOrder();setOpen(true);});
+  document.getElementById('order-compare').addEventListener('click',function(){finishMenuOrder();document.dispatchEvent(new CustomEvent('teahouse:trolley'));});
+
+  var trolleyChoices=document.getElementById('trolley-choices');
+  function syncTrolleyTops(){trolleyFoods=stackController.stacks.map(function(s){return stackController.top(s.index);}).filter(Boolean);}
+  function renderTrolleyChoices(){
+    var counts=stackController.counts();
+    trolleyChoices.innerHTML=foods.map(function(food,index){return '<button type="button" data-food="'+index+'" aria-pressed="false" '+(!counts[index]?'disabled':'')+'><span>'+food.name+'</span><small>余 '+counts[index]+' 笼</small></button>';}).join('');
+    trolleyChoices.querySelectorAll('button').forEach(function(button){button.onclick=function(){chooseTrolleyFood(Number(button.dataset.food));};});
+  }
+  function chooseTrolleyFood(index){
+    if(!trolleyOpened||trolleyTaken||!foods[index]||!stackController.top(index))return;
+    selectedTrolleyIndex=index;
+    trolleyChoices.querySelectorAll('button').forEach(function(button){button.setAttribute('aria-pressed',String(Number(button.dataset.food)===index));});
+    trolleyTake.hidden=false;trolleyTake.disabled=false;trolleyTake.textContent='取最上面一笼'+foods[index].short;
+    document.getElementById('trolley-title').textContent='已选'+foods[index].name;
+    document.getElementById('trolley-text').textContent='取走上面这一笼，下面的蒸笼保留。也可以改选其他款。';
+  }
+  function finishTrolley(){
+    if(trolleyTaken&&servingTime<1&&servingParts.length)stackController.returnItem(selectedTrolleyIndex,servingParts[0].node);
+    trolleyActive=false;trolleyOpened=false;servingParts=[];stackController.close();syncTrolleyTops();
+    cartParts.forEach(function(part){part.node.setPosition(part.position);});
+    sun.light.shadowUpdateMode=pc.SHADOWUPDATE_THISFRAME;
+    trolleyPanel.hidden=true;trolleyPanel.classList.remove('picking');trolleyChoices.hidden=true;
+    document.body.classList.remove('trolley-active');document.getElementById('hud').inert=false;
+    if(savedView){spawn.copy(savedView.position);yaw=savedView.yaw;pitch=savedView.pitch;applyLook();}
+    guide.textContent=trolleyTaken&&servingTime>=1?'桌上已有 '+tableDishes.length+' 笼点心，点心车下层也保留。':'回到茶楼。还可以翻开菜单或看看点心车。';approach.focus();
+  }
+  document.addEventListener('teahouse:trolley',function(){
+    if(!foodFactory||!stackController){guide.textContent='点心模型尚在加载，请稍后再试。';return;}
+    if(trolleyActive||orderActive)return;
+    savedView={position:camera.getPosition().clone(),yaw:yaw,pitch:pitch};
+    setOpen(false);trolleyActive=true;trolleyTime=0;trolleyTaken=false;trolleyOpened=false;lidProgress=0;selectedTrolleyIndex=-1;
+    servingParts=[];servingTime=0;trolleyCompleteShown=false;keys={};drag=null;syncTrolleyTops();
+    document.body.classList.add('trolley-active');document.getElementById('hud').inert=true;
+    trolleyLook=trolleyFocus();
+    trolleyPanel.hidden=false;trolleyPanel.classList.remove('picking');trolleyChoices.hidden=true;
+    trolleyTake.hidden=false;trolleyTake.disabled=true;trolleyTake.textContent='打开笼盖';
+    document.getElementById('trolley-title').textContent='点心车正在靠近';
+    document.getElementById('trolley-text').textContent='六摞蒸笼，六款点心。等车停稳，打开笼盖看看。';
+    document.getElementById('trolley-evidence').hidden=true;document.getElementById('trolley-another').hidden=true;document.getElementById('trolley-return').focus();
+  });
+  trolleyTake.addEventListener('click',function(){
+    if(!trolleyOpened){
+      trolleyOpened=true;trolleyTake.hidden=true;trolleyPanel.classList.add('picking');trolleyChoices.hidden=false;
+      document.getElementById('trolley-title').textContent='开盖看看，挑一笼喜欢的';
+      document.getElementById('trolley-text').textContent='点车上最上层的蒸笼，或点下方菜名，再确认取走。';renderTrolleyChoices();
+    }else{
+      if(selectedTrolleyIndex<0||!stackController.top(selectedTrolleyIndex))return;
+      trolleyTaken=true;trolleyTake.hidden=true;trolleyChoices.hidden=true;trolleyPanel.classList.remove('picking');
+      var prop=stackController.take(selectedTrolleyIndex);syncTrolleyTops();var start=prop.getPosition().clone(),target=tableServingPosition();
+      servingParts=[{node:prop,start:start,delta:target.sub(start)}];servingTime=0;
+      document.getElementById('trolley-title').textContent='正在把'+foods[selectedTrolleyIndex].short+'端到桌上';
+      document.getElementById('trolley-text').textContent='上面这一笼移到桌上，下面仍有下一笼。';document.getElementById('trolley-evidence').hidden=true;
+    }
+  });
+  document.getElementById('trolley-another').addEventListener('click',function(){
+    servingParts=[];servingTime=0;trolleyTaken=false;trolleyCompleteShown=false;selectedTrolleyIndex=-1;
+    trolleyLook=trolleyFocus();
+    trolleyPanel.classList.add('picking');trolleyChoices.hidden=false;trolleyTake.hidden=true;renderTrolleyChoices();
+    document.getElementById('trolley-another').hidden=true;document.getElementById('trolley-evidence').hidden=true;
+    document.getElementById('trolley-title').textContent='再挑一笼';document.getElementById('trolley-text').textContent='桌上已有 '+tableDishes.length+' 笼点心。继续选，新的会加到桌上，放满后往上叠。';
+  });
+  document.getElementById('trolley-return').addEventListener('click',finishTrolley);
+  document.getElementById('trolley-evidence').addEventListener('click',function(){var index=selectedTrolleyIndex;finishTrolley();window.TeaMenuBook.showEvidence(index);setOpen(true);});
+  document.getElementById('cart-call').addEventListener('click',function(){document.dispatchEvent(new CustomEvent('teahouse:trolley'));});
+
+  async function makeFoodProps(){
+    try{
+      foodFactory=await window.loadFoodPropFactory(app,root,function(done,total){stats.textContent='正在载入整笼点心 '+done+' / '+total;});
+      stackController=window.createSteamerStacks(app,foodFactory,6);syncTrolleyTops();
+      stackController.stacks.forEach(function(stack){cartParts.push({node:stack.root,position:stack.root.getPosition().clone()});});
+      var cartFill=new pc.Entity('Trolley_detail_fill');cartFill.addComponent('light',{type:'omni',color:new pc.Color(1,.90,.72),intensity:.75,range:3,castShadows:false});cartFill.setPosition(1.52,2.1,2);app.root.addChild(cartFill);
+      document.getElementById('cart-call').disabled=false;stats.textContent='六款立体点心 · 每摞六笼';sun.light.shadowUpdateMode=pc.SHADOWUPDATE_THISFRAME;if(new URLSearchParams(location.search).has('cart'))document.dispatchEvent(new CustomEvent('teahouse:trolley'));
+    }catch(error){console.error(error);guide.textContent='点心模型加载失败，请刷新后重试。';}
+  }
+
+  // Load the Blender art-directed scene; the original Hi3D asset remains untouched.
+  var glbUrl = (window.TEA_ASSET_URLS||{})[layout.asset] || encodeURI(layout.asset);
+  window.hi3dUrl = glbUrl;
+  var existingScene=(window.TEA_ASSET_IDS||{})[layout.asset];
+  var asset = existingScene?app.assets.get(existingScene):new pc.Asset('胡闹茶楼美术修复版', 'container', { url: glbUrl });
+  asset.on('error', function (err) {
+    status.textContent = '美术版场景加载失败';
+    status.className = '';
+    console.error('Art-directed GLB load error', err);
+  });
+  if(!existingScene)app.assets.add(asset);
+  if(!asset.resource)app.assets.load(asset);
+  asset.ready(function () {
+    root = asset.resource.instantiateRenderEntity();
+    root.name = '胡闹茶楼_美术修复版_v1';
+    if(window.TEA_MATERIAL_BINDINGS)(function bind(e){var ids=window.TEA_MATERIAL_BINDINGS.scene[e.name];if(ids&&e.render)e.render.meshInstances.forEach(function(mi,i){var asset=app.assets.get(ids[i]);if(asset&&asset.resource)mi.material=asset.resource;});e.children.forEach(bind);})(root);
+    app.root.addChild(root);
+    (function interactionParts(e) {
+      if (/^cart_(steamer|food)/.test(e.name)) e.enabled=false;
+      else if (/^cart_/.test(e.name)) {
+        var part = { node:e, position:e.getPosition().clone() };
+        cartParts.push(part);
+
+      }
+      if (/menu_interactive/.test(e.name) && e.render) { tableMenuEntity=e; menuMeshes.push.apply(menuMeshes, e.render.meshInstances); }
+      e.children.forEach(interactionParts);
+    })(root);
+    makeFoodProps();
+    (function shadowFlags(e) {
+      if (e.render) {
+        e.render.receiveShadows = true;
+        var n = (e.name || '').toLowerCase();
+        e.render.castShadows = !/floor|ground|architecture_ceiling|heritage_left|地面/.test(n);
+      }
+      e.children.forEach(shadowFlags);
+    })(root);
+    var staticGroup = app.batcher.addGroup('Fixed tea-house architecture', false, 7);
+    (function batchStatic(e) {
+      if (e.enabled && e.render && !/^cart_|^menu_interactive/.test(e.name)) e.render.batchGroupId = staticGroup.id;
+      e.children.forEach(batchStatic);
+    })(root);
+    app.batcher.generate([staticGroup.id]);
+    sun.light.shadowUpdateMode = pc.SHADOWUPDATE_THISFRAME;
+    [[-0.92, 1.92, 0.15], [-0.92, 1.92, -4.15]].forEach(function (p, i) {
+      var l = new pc.Entity('窗光补偿_' + i);
+      l.addComponent('light', { type: 'omni', color: new pc.Color(1, 0.84, 0.58), intensity: 0.52, range: 5.2, castShadows: false });
+      l.setPosition(p[0], p[1], p[2]);
+      app.root.addChild(l);
+    });
+    lamps.forEach(function (p, i) {
+      var l = new pc.Entity('吊灯暖光_' + i);
+      l.addComponent('light', { type: 'omni', color: new pc.Color(1, 0.76, 0.46), intensity: 0.58, range: 4.8, castShadows: false });
+      l.setPosition(p[0], p[1], p[2]);
+      app.root.addChild(l);
+    });
+    var meshes = 0;
+    (function count(e) {
+      if (e.render && e.render.meshInstances) meshes += e.render.meshInstances.length;
+      e.children.forEach(count);
+    })(root);
+    stats.textContent = '轻量修正版 · 视高 1.62 m · 椅子与通道已校正';
+    status.textContent = '大空间茶楼已加载';
+    status.className = 'ok';
+    ready = true;
+    approach.disabled = false;
+    guide.textContent = '入口左前方的桌上有菜单。可自行走近，或点“切到菜单桌边”。';
+    window.teahouse = {
+      app: app, root: root, camera: camera, reset: reset,
+      get foodState(){return {ready:!!stackController,tableCount:tableDishes.length,tableDishes:tableDishes.map(function(d){var p=d.node.getPosition();return{index:d.node.foodIndex,id:d.node.getGuid(),source:d.source,slot:d.slot,level:d.level,position:[p.x,p.y,p.z]};}),stacks:stackController?stackController.diagnostics():[],counts:stackController?stackController.counts():[],trolleyActive:trolleyActive,servingTime:servingTime,servedTrolley:servedTrolleyBasket?{index:servedTrolleyBasket.foodIndex,id:servedTrolleyBasket.getGuid()}:null,lastOrderIndex:lastOrderIndex,trolleySelection:selectedTrolleyIndex,trolleyOpened:trolleyOpened,orderArrived:orderArrived,trolleyFoods:trolleyFoods.map(function(p){return p.foodIndex;}),served:tableDishes.map(function(d){return d.node.foodIndex;})};},
+      teleport: function (x, z, y, p) {
+        spawn.set(x, 1.62, z); yaw = y === undefined ? yaw : y; pitch = p === undefined ? pitch : p;
+        applyLook();
+      }
+    };
+  });
+
+  if(!window.TEA_EXISTING_APP)app.start();
+})();

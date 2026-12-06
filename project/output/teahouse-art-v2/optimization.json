@@ -1,0 +1,8 @@
+{
+  "originalFaces": 7593512,
+  "outputFaces": 2400506,
+  "chairs": 24,
+  "chairRadius": 0.72,
+  "playerRadius": 0.18,
+  "colliders": 33
+}

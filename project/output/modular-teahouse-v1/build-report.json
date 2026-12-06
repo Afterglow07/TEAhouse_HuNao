@@ -1,0 +1,63 @@
+{
+  "assets": [
+    {
+      "asset": "shell",
+      "source": "Hi3D空茶楼.glb",
+      "before": 1961154,
+      "after": 499988,
+      "size_m": [
+        3.954404354095459,
+        4.438739776611328,
+        3.0997912883758545
+      ]
+    },
+    {
+      "asset": "table",
+      "source": "Hi3D木桌模型.glb",
+      "before": 1958256,
+      "after": 150000,
+      "size_m": [
+        1.014370083808899,
+        1.0145201683044434,
+        0.7599940896034241
+      ]
+    },
+    {
+      "asset": "chair",
+      "source": "Hi3D椅子模型.glb",
+      "before": 2000000,
+      "after": 239999,
+      "size_m": [
+        0.5057054758071899,
+        0.6414655447006226,
+        0.9401081800460815
+      ]
+    },
+    {
+      "asset": "menu",
+      "source": "Hi3D菜单.glb",
+      "before": 1952731,
+      "after": 45000,
+      "size_m": [
+        0.2176738679409027,
+        0.055300258100032806,
+        0.29995110630989075
+      ]
+    }
+  ],
+  "placed_objects": [
+    "shell",
+    "floor-planar",
+    "table",
+    "chair",
+    "chair.001",
+    "chair.002",
+    "chair.003",
+    "menu"
+  ],
+  "notes": [
+    "Layout is an assistant draft, not a user-approved final plan.",
+    "Bird cage omitted: generated dark surfaces remain.",
+    "Menu geometry retained; no factual cultural content added."
+  ]
+}

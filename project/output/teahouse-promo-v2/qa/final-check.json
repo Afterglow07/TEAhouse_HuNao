@@ -1,0 +1,11 @@
+{
+  "duration": 60.0,
+  "frames_decoded": 1800,
+  "audio_samples_decoded": 2880000,
+  "pcm_mix_identical_outside_43_46": true,
+  "new_line_asr": "老茶楼的椅子，又有什么来头？",
+  "new_line_in_draft": true,
+  "old_line_in_draft": false,
+  "visual_check": "Actual exported 44.2s frame viewed: chair subtitle is readable; original footage preserved.",
+  "subjective_listening": false
+}

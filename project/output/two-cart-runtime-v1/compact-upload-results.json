@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"succeeded\":[{\"index\":2,\"asset\":{\"id\":318894220,\"name\":\"TwoCart-cart-preview-0.glb\",\"type\":\"scene\",\"folder\":null,\"tags\":[]}}],\"failed\":[{\"index\":0,\"filename\":\"cart-steamed.glb\",\"message\":\"Timed out after 60000ms waiting for the editor to handle 'assets:upload'. It may be busy or disconnected; verify the connection and retry, or split the request into smaller calls.\"},{\"index\":1,\"filename\":\"cart-fried.glb\",\"message\":\"Timed out after 60000ms waiting for the editor to handle 'assets:upload'. It may be busy or disconnected; verify the connection and retry, or split the request into smaller calls.\"}]},\"meta\":{\"tool\":\"assets:upload\",\"status\":\"ok\",\"partial\":true}}"
+    }
+  ]
+}

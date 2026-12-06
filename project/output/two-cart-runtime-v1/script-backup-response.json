@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "MCP error -32602: Input validation error: Invalid arguments for tool get_asset_text: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"assetId\"\n    ],\n    \"message\": \"Required\"\n  }\n]"
+    }
+  ],
+  "isError": true
+}

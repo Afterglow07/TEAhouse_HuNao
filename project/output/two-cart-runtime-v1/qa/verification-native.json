@@ -1,0 +1,154 @@
+{
+  "trolley": [
+    {
+      "food": 0,
+      "sameGuidMoved": true,
+      "count": 1,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 1,
+      "sameGuidMoved": true,
+      "count": 2,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 2,
+      "sameGuidMoved": true,
+      "count": 3,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 3,
+      "sameGuidMoved": true,
+      "count": 4,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 4,
+      "sameGuidMoved": true,
+      "count": 5,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 5,
+      "sameGuidMoved": true,
+      "count": 6,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 6,
+      "sameGuidMoved": true,
+      "count": 7,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 7,
+      "sameGuidMoved": true,
+      "count": 8,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 8,
+      "sameGuidMoved": true,
+      "count": 9,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 9,
+      "sameGuidMoved": true,
+      "count": 10,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 10,
+      "sameGuidMoved": true,
+      "count": 11,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    },
+    {
+      "food": 11,
+      "sameGuidMoved": true,
+      "count": 12,
+      "otherStockUnchanged": true,
+      "oldDishesStable": true
+    }
+  ],
+  "menu": [
+    {
+      "food": 0,
+      "physicalPageClicked": true,
+      "container": "steamer"
+    },
+    {
+      "food": 1,
+      "physicalPageClicked": true,
+      "container": "steamer"
+    },
+    {
+      "food": 2,
+      "physicalPageClicked": true,
+      "container": "steamer"
+    },
+    {
+      "food": 3,
+      "physicalPageClicked": true,
+      "container": "steamer"
+    },
+    {
+      "food": 4,
+      "physicalPageClicked": true,
+      "container": "steamer"
+    },
+    {
+      "food": 5,
+      "physicalPageClicked": true,
+      "container": "steamer"
+    },
+    {
+      "food": 6,
+      "physicalPageClicked": true,
+      "container": "plate"
+    },
+    {
+      "food": 7,
+      "physicalPageClicked": true,
+      "container": "plate"
+    },
+    {
+      "food": 8,
+      "physicalPageClicked": true,
+      "container": "plate"
+    },
+    {
+      "food": 9,
+      "physicalPageClicked": true,
+      "container": "plate"
+    },
+    {
+      "food": 10,
+      "physicalPageClicked": true,
+      "container": "plate"
+    },
+    {
+      "food": 11,
+      "physicalPageClicked": true,
+      "container": "plate"
+    }
+  ],
+  "cancelRestoresInventoryAndTable": true,
+  "explorationStillAccessible": true,
+  "finalCount": 24,
+  "errors": []
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "teapot",
+    "source": "Hi3D茶壶.glb",
+    "file": "teapot.glb",
+    "sourceBytes": 47553856,
+    "sourceTriangles": 1986860,
+    "triangles": 12000,
+    "bytes": 1335632,
+    "rawBounds": [
+      1.0000056028366089,
+      0.6792696118354797,
+      0.645601212978363
+    ],
+    "dimensions": [
+      0.2804506719112396,
+      0.19020766764879227,
+      0.18103847307429533
+    ]
+  },
+  {
+    "id": "teacup",
+    "source": "Hi3D茶杯.glb",
+    "file": "teacup.glb",
+    "sourceBytes": 47725096,
+    "sourceTriangles": 1989971,
+    "triangles": 7999,
+    "bytes": 942200,
+    "rawBounds": [
+      0.9996950030326843,
+      1.0000028610229492,
+      0.8942339420318604
+    ],
+    "dimensions": [
+      0.13484685868024826,
+      0.1351003646850586,
+      0.12080471653098357
+    ]
+  },
+  {
+    "id": "canister",
+    "source": "Hi3D茶叶罐.glb",
+    "file": "canister.glb",
+    "sourceBytes": 48378276,
+    "sourceTriangles": 1988192,
+    "triangles": 6999,
+    "bytes": 891040,
+    "rawBounds": [
+      0.9961816072463989,
+      0.9918209314346313,
+      0.9970177412033081
+    ],
+    "dimensions": [
+      0.22005732357501984,
+      0.21901309490203857,
+      0.2200164454334299
+    ]
+  },
+  {
+    "id": "bonsai",
+    "source": "Hi3D盆栽.glb",
+    "file": "bonsai.glb",
+    "sourceBytes": 49447100,
+    "sourceTriangles": 1999999,
+    "triangles": 22000,
+    "bytes": 2584600,
+    "rawBounds": [
+      0.9999927878379822,
+      0.7220025062561035,
+      0.9474585652351379
+    ],
+    "dimensions": [
+      0.8662804365158081,
+      0.6263486444950104,
+      0.8207743772654794
+    ]
+  }
+]

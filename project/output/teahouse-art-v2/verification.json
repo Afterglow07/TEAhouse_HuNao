@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-29",
+  "scope": ["movement frame rate", "chair passage and collision", "in-scene 3D menu"],
+  "baseline": {"viewport": [1258,622], "seconds": 3.6374, "fps": 7.6978, "p50ms": 129.5, "p95ms": 146.1, "drawCalls": 2202, "triangles": 7704577},
+  "optimized": {"sameViewport": true, "sampleSeconds": 3.5, "fps": 32.8640, "p50ms": 29.2, "p95ms": 37.6, "drawCalls": 71, "triangles": 2475299, "nodes": 511},
+  "renderChanges": ["shared chair mesh simplification", "static batching excluding moving cart and menu", "one fixed spotlight shadow map instead of four per-frame directional cascades", "preserveDrawingBuffer disabled", "pixel ratio capped at 1.25"],
+  "collision": {"chairs": 24, "chairDistanceFromTableCenter": 0.72, "playerRadius": 0.18, "footprintsFromActualObjects": true, "roundTables": true, "substepMeters": 0.025, "passageTestStart": [1.65,1.62,-3.625], "passageTestEnd": [-0.045235,1.62,-3.625], "penetrationsAtEnd": []},
+  "menu": {"realSceneGeometry": true, "hingedCoverAndCurvedLeaf": true, "pictureRayPickTested": true, "orderAndTrolleyFlowTested": true, "keyboardPageTurnTested": true, "dragRotationTested": true, "wheelZoomTested": true, "closeAnimationTested": true, "tableCopyHiddenWhileHeld": true, "tableCopyRestoredOnClose": true, "desktopAnd390pxLayoutInspected": true, "pageErrors": [], "consoleErrors": []},
+  "limits": ["Frame rates are from the agent browser on this machine; not a guarantee for the user's browser or hardware", "Selected navigation paths verified, not every possible mesh intersection", "3D menu visual direction still requires user assessment", "Historical sequence and cultural evidence unchanged", "Original v1 blend and GLB retained"]
+}

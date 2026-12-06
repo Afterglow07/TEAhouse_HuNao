@@ -1,0 +1,29 @@
+{
+  "url": "http://127.0.0.1:8126/output/decor-exploration-v9/playcanvas-static/index.html?v=decor-9",
+  "checks": [
+    "initial comparison locked",
+    "switching locked during menu delivery",
+    "menu dish on menu table",
+    "one method does not unlock comparison",
+    "second table starts empty",
+    "switching locked during cart delivery",
+    "cart dish on separate table",
+    "menu dish retains GUID and position",
+    "comparison unlocked after both actual servings",
+    "cart table accumulates dishes",
+    "returning restores menu table count",
+    "all table dishes remain in scene",
+    "reading belongs to current table",
+    "same dish comparison available",
+    "mobile guide fits width",
+    "refresh begins new round and keeps comparison locked",
+    "saved discovery survives refresh",
+    "cart-first selection is supported",
+    "cart table has no menu prop",
+    "cancelled cart serving restores inventory",
+    "cancelled delivery does not count as completed",
+    "mobile menu can be opened after cart cancellation",
+    "no browser script errors"
+  ],
+  "errors": []
+}

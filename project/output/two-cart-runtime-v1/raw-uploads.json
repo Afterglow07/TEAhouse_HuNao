@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"succeeded\":[],\"failed\":[{\"index\":0,\"filename\":\"sesame-ball.glb\",\"message\":\"Timed out after 60000ms waiting for the editor to handle 'assets:upload'. It may be busy or disconnected; verify the connection and retry, or split the request into smaller calls.\"},{\"index\":1,\"filename\":\"cart-steamed.glb\",\"message\":\"Editor not connected. Open the PlayCanvas Editor, click the MCP button at the bottom of the toolbar and press CONNECT, then retry. If it stays on \\\"Connecting\\\", the browser may be blocking its connection to 127.0.0.1: allow local access for the editor origin in site settings (\\\"Apps on device\\\" in Chrome).\"},{\"index\":2,\"filename\":\"cart-fried.glb\",\"message\":\"Editor not connected. Open the PlayCanvas Editor, click the MCP button at the bottom of the toolbar and press CONNECT, then retry. If it stays on \\\"Connecting\\\", the browser may be blocking its connection to 127.0.0.1: allow local access for the editor origin in site settings (\\\"Apps on device\\\" in Chrome).\"}]},\"meta\":{\"tool\":\"assets:upload\",\"status\":\"ok\",\"partial\":true}}"
+    }
+  ]
+}

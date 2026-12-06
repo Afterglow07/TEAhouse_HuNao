@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":null,\"meta\":{\"tool\":\"assets:text:set\",\"status\":\"error\",\"message\":\"Timed out after 60000ms waiting for the editor to handle 'assets:text:set'. It may be busy or disconnected; verify the connection and retry, or split the request into smaller calls.\"}}"
+    }
+  ],
+  "isError": true
+}

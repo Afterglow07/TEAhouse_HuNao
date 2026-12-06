@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="把早茶开到夜里，探索茶楼中的真实生活经历。胡闹茶楼时间小样。">
+  <title>胡闹茶楼 · 时间小样</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/"}}</script>
+</head>
+<body>
+  <header><div class="identity"><span class="seal" aria-hidden="true">茶</span><h1>胡闹茶楼</h1><span class="edition">时间小样</span></div><button id="save" class="plain">保存这间茶楼</button></header>
+  <main>
+    <section class="workbench" aria-label="可以旋转的三维茶楼">
+      <div class="scene-heading"><div><p class="intro">这家茶楼，规矩你定。</p><h2>把早茶，开到夜里。</h2></div><button id="reset-camera" class="plain small">镜头归位</button></div>
+      <div id="stage"><div id="loading" role="status">正在打开茶楼…</div><div id="render-error" hidden>三维场景暂时无法打开。你仍可以切换时间、阅读经历和查看出处。</div></div>
+      <div class="scene-foot"><span>拖动转一转 · 滚轮靠近看</span><button id="cart-story" class="plain">点心车里有什么记忆？</button></div>
+      <section class="time-controls" aria-label="修改茶楼时间">
+        <div class="clock-label"><span id="time-display">10:00</span><span>我的茶楼设定</span></div>
+        <div class="periods" role="group" aria-label="营业时段"><button id="day" aria-pressed="true">白天</button><button id="night" aria-pressed="false">夜里</button></div>
+        <p id="time-caption">天亮的时候，先来饮杯茶。</p>
+      </section>
+      <p class="scene-note">空间与人物为设计演绎，时钟是你的设定，并非真实店铺的营业时间。</p>
+    </section>
+    <aside class="discovery" aria-label="与时间有关的真实经历">
+      <div class="finding-heading"><span>你改了时间，现实多了一种可能。</span><span class="source-type">知乎经历</span></div>
+      <div id="finding" aria-live="polite" aria-atomic="true"></div>
+      <div class="next-questions"><h3>顺着这个想法，再看看</h3><button id="followup">夜茶后来怎样了？</button><button id="compare">快到中午才去呢？</button></div>
+      <section id="detail" class="detail" hidden tabindex="-1"></section>
+      <section class="trail"><h3>这趟遇见的生活</h3><ol id="trail-list"></ol><p id="open-question"></p></section>
+      <p class="mode-note">本小样使用已整理的接口摘要，原文仍待复核。当前发现来自预置材料，实时AI检索尚未接入。</p>
+    </aside>
+  </main>
+  <p id="toast" role="status" hidden></p>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "checks": [
+    "new props do not automatically create discoveries",
+    "25 copies share four source mesh/material resources",
+    "all four retain image textures",
+    "one hint per new object category",
+    "teapot marker opens actual Zhihu sources",
+    "teapot separate persistent community scope",
+    "teacup marker opens actual Zhihu sources",
+    "teacup separate persistent community scope",
+    "canister marker opens actual Zhihu sources",
+    "canister separate persistent community scope",
+    "bonsai marker opens actual Zhihu sources",
+    "bonsai separate persistent community scope",
+    "only the four clicked categories are recorded",
+    "independent browser reads teapot story from server",
+    "unmarked physical jar is also clickable",
+    "refresh preserves clicked discoveries",
+    "menu order still delivered",
+    "cart order delivered and former table kept",
+    "paper batch fills five slots without removing former dishes",
+    "new tea props clear all five food slots",
+    "three real methods still unlock comparison",
+    "reading stops repeated 3D rendering",
+    "mobile knowledge and sources fit width",
+    "no runtime script errors"
+  ],
+  "errors": [],
+  "testStory": "QA21-c62878ea 揭盖续水的故事"
+}

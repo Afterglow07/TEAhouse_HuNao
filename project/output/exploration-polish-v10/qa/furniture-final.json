@@ -1,0 +1,122 @@
+[
+  {
+    "chair": "chair_set_1",
+    "table": "table_set_1",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.001_set_1",
+    "table": "table_set_1",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.002_set_1",
+    "table": "table_set_1",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.003_set_1",
+    "table": "table_set_1",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair_set_2",
+    "table": "table_set_2",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.001_set_2",
+    "table": "table_set_2",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.002_set_2",
+    "table": "table_set_2",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.003_set_2",
+    "table": "table_set_2",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair_set_3",
+    "table": "table_set_3",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.001_set_3",
+    "table": "table_set_3",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.002_set_3",
+    "table": "table_set_3",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.003_set_3",
+    "table": "table_set_3",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair_set_4",
+    "table": "table_set_4",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.001_set_4",
+    "table": "table_set_4",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.002_set_4",
+    "table": "table_set_4",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.003_set_4",
+    "table": "table_set_4",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair_set_5",
+    "table": "table_set_5",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.001_set_5",
+    "table": "table_set_5",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.002_set_5",
+    "table": "table_set_5",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.003_set_5",
+    "table": "table_set_5",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair_set_6",
+    "table": "table_set_6",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.001_set_6",
+    "table": "table_set_6",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.002_set_6",
+    "table": "table_set_6",
+    "crossingTriangles": 0
+  },
+  {
+    "chair": "chair.003_set_6",
+    "table": "table_set_6",
+    "crossingTriangles": 0
+  }
+]

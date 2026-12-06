@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "source_chat": "01a222e2-0cff-7c71-a87b-a572d443c021",
+  "state": "waiting_for_correct_account_login",
+  "model_jobs_submitted": 0,
+  "references": [
+    {"asset":"empty_shop_shell","image":"空店铺壳-建模参考.png","requirements":"保留广府满洲窗、石门框、木梁、青釉砖和牌匾安装位；不生成门扇、牌匾、家具。内部留空。"},
+    {"asset":"independent_round_table","image":"独立圆桌-建模参考.png","requirements":"空桌面、四腿独立、桌腿间留空，单独的深木圆桌。"}
+  ],
+  "generation_parameters": {"version":"v3.0","model_type":"quality","generation_type":"model_with_texture","pbr":true,"license":"private"},
+  "previous_quote_points_each":45,
+  "previous_quote_total":90,
+  "cost_approval_received":false,
+  "account_note":"用户明确充值在另一账号。旧账号上传令牌及报价不得用于新账号，需要登录后重新上传原图、获取该账号报价。只记录状态，不保存账号凭据。"
+}

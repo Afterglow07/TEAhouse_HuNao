@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "times": [
+    {
+      "time": "morning",
+      "light": {
+        "background": "dcd7c8",
+        "ambient": 1.35,
+        "sun": 2.05,
+        "warm": 1.8,
+        "sunPosition": [
+          -5,
+          3,
+          4
+        ]
+      },
+      "camera": [
+        5.000000000000002,
+        4.499434760509362,
+        6.000000000000002
+      ],
+      "title": "一早陪家人，再陪朋友喝一轮。"
+    },
+    {
+      "time": "noon",
+      "light": {
+        "background": "d6dcd5",
+        "ambient": 2,
+        "sun": 2.8,
+        "warm": 0,
+        "sunPosition": [
+          -1,
+          8,
+          2
+        ]
+      },
+      "camera": [
+        5.000000000000002,
+        4.499434760509362,
+        6.000000000000002
+      ],
+      "title": "早茶吃着吃着，午饭也解决了。"
+    },
+    {
+      "time": "night",
+      "light": {
+        "background": "202b32",
+        "ambient": 0.42,
+        "sun": 0.13,
+        "warm": 12,
+        "sunPosition": [
+          -3,
+          6,
+          4
+        ]
+      },
+      "camera": [
+        5.000000000000002,
+        4.499434760509362,
+        6.000000000000002
+      ],
+      "title": "你想开的夜茶，有人还记得。"
+    }
+  ],
+  "checks": [
+    "three lighting states",
+    "time selection preserves camera",
+    "six follow-ups",
+    "sources",
+    "rapid switching",
+    "reduced motion",
+    "390px layout",
+    "PNG filename"
+  ],
+  "errors": []
+}

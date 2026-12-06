@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "poster preview generated with actual ordered food",
+    "PNG downloads with a useful filename",
+    "full-content export geometry fits within canvas",
+    "native source links and game exploration remain available",
+    "save to existing notebook still works",
+    "mobile modal and preview fit screen width",
+    "download stays visible at top on mobile",
+    "mobile-size browser download succeeds",
+    "long card expands without clipping or oversized canvas",
+    "no runtime script errors"
+  ],
+  "errors": [],
+  "poster": {
+    "width": 1800,
+    "height": 4508,
+    "logicalHeight": 2254,
+    "maxContentY": 2183,
+    "bytes": 1104144
+  },
+  "longPoster": {
+    "width": 1628,
+    "height": 7373,
+    "maxContentY": 4005,
+    "logicalHeight": 4076,
+    "bytes": 2288572
+  }
+}

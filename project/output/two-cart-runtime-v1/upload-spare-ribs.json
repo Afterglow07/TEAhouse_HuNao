@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"data\":{\"succeeded\":[{\"index\":0,\"asset\":{\"id\":318892366,\"name\":\"TwoCart-spare-ribs.glb\",\"type\":\"scene\",\"folder\":null,\"tags\":[\"two-carts-v1\"]}}],\"failed\":[]},\"meta\":{\"tool\":\"assets:upload\",\"status\":\"ok\",\"partial\":false}}"
+    }
+  ]
+}

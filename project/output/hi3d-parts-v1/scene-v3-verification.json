@@ -1,0 +1,25 @@
+{
+  "windowChairs": {
+    "chair.002_set_1": {
+      "heritage_left_window_A": 0,
+      "heritage_left_window_B": 0
+    },
+    "chair.002_set_3": {
+      "heritage_left_window_A": 0,
+      "heritage_left_window_B": 0
+    },
+    "chair.002_set_5": {
+      "heritage_left_window_A": 0,
+      "heritage_left_window_B": 0
+    }
+  },
+  "unrequestedTableSteamers": [],
+  "menuTeaIntersections": {
+    "menu_interactive_set_1": {},
+    "menu_set_2": {},
+    "menu_set_3": {},
+    "menu_set_4": {},
+    "menu_set_5": {},
+    "menu_set_6": {}
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "data": [
+    {
+      "id": 318892378,
+      "name": "TwoCart-egg-tart.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    },
+    {
+      "id": 318892393,
+      "name": "TwoCart-ham-sui-gok.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    },
+    {
+      "id": 318890929,
+      "name": "TwoCart-lo-mai-gai.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    },
+    {
+      "id": 318892374,
+      "name": "TwoCart-spare-ribs.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    },
+    {
+      "id": 318892405,
+      "name": "TwoCart-spring-roll.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    },
+    {
+      "id": 318892399,
+      "name": "TwoCart-taro-puff.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    },
+    {
+      "id": 318890926,
+      "name": "TwoCart-turnip-cake.glb",
+      "type": "container",
+      "folder": null,
+      "tags": []
+    }
+  ],
+  "meta": {
+    "tool": "assets:list",
+    "status": "ok",
+    "total": 7,
+    "count": 7,
+    "hasMore": false,
+    "nextCursor": null
+  }
+}

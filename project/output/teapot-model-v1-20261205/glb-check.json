@@ -1,0 +1,23 @@
+{
+  "valid_glb": true,
+  "bytes": 833956,
+  "nodes": [
+    "Body_Blue_Ring",
+    "Body_Blue_Ring.001",
+    "Body_Blue_Ring.002",
+    "Body_Blue_Ring.003",
+    "Teapot_Body",
+    "Teapot_Handle",
+    "Teapot_Hollow_Spout",
+    "Lid_Blue_Ring",
+    "Lid_Blue_Ring.001",
+    "Teapot_Lid",
+    "Teapot_Complete"
+  ],
+  "materials": 2,
+  "triangles": 44636,
+  "lid_children": [
+    "Lid_Blue_Ring",
+    "Lid_Blue_Ring.001"
+  ]
+}

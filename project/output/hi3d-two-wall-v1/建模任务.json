@@ -1,0 +1,15 @@
+{
+  "source_chat": "01a222e2-0cff-7c71-a87b-a572d443c021",
+  "date": "2026-11-29",
+  "status": "reference_approved_waiting_hi3d_reauthorization",
+  "reference": "两面墙空店铺-无地面光影.png",
+  "user_approved_reference": true,
+  "asset_count": 1,
+  "asset": "两面墙空店铺",
+  "existing_table_model": true,
+  "generate_table": false,
+  "requirements": "L形两面墙与连续空地面；左侧满洲窗、后墙灰泥与青釉砖墙裙，暖木与广府风格；无门、牌匾及所在正面立面，无家具；地面不烘焙彩窗光斑或投影。",
+  "model_jobs_submitted": 0,
+  "hi3d_note": "旧授权会话34660已以OAuth token exchange failed退出。工具当前不可用，需要完成新的正确账号授权，再读取余额、上传这张最终参考并获取单件报价。旧45积分报价只供历史参考，不能冒充当前报价。",
+  "current_price_approved": false
+}

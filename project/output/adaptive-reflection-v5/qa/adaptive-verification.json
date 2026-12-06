@@ -1,0 +1,203 @@
+{
+  "ruleFixtures": {
+    "start": {
+      "id": "mx453u4o-f5jct",
+      "version": "start",
+      "title": "还没有完成点单，先试一份",
+      "lines": [
+        "本轮还没有点心实际上桌。浏览菜单或打开推车不算完成点单。"
+      ],
+      "missing": "完成一份点单后，这里会根据你的操作更新。",
+      "available": [
+        "overview",
+        "coexist"
+      ],
+      "menu": [],
+      "cart": [],
+      "carts": [],
+      "shared": [],
+      "both": false
+    },
+    "menu": {
+      "id": "mx453u5o-oj016",
+      "version": "menu",
+      "title": "这次，你先从菜单选起",
+      "lines": [
+        "菜单点单 1 份：水晶虾饺。"
+      ],
+      "missing": "还没有从推车取点，暂时不能把两种点法都算作亲身体验。",
+      "available": [
+        "overview",
+        "coexist"
+      ],
+      "menu": [
+        {
+          "mode": "menu",
+          "index": 0
+        }
+      ],
+      "cart": [],
+      "carts": [],
+      "shared": [],
+      "both": false
+    },
+    "trolley": {
+      "id": "mx453u91-ffedp",
+      "version": "trolley",
+      "title": "这次，你先在推车旁选点",
+      "lines": [
+        "推车取点 1 份：酥皮蛋挞。"
+      ],
+      "missing": "还没有完成菜单点单，暂时不能把两种点法都算作亲身体验。",
+      "available": [
+        "overview",
+        "coexist"
+      ],
+      "menu": [],
+      "cart": [
+        {
+          "mode": "trolley",
+          "index": 7
+        }
+      ],
+      "carts": [
+        1
+      ],
+      "shared": [],
+      "both": false
+    },
+    "both": {
+      "id": "mx453ua5-x8mu8",
+      "version": "both",
+      "title": "你这次的两种点单经历",
+      "lines": [
+        "菜单点单 1 份：水晶虾饺。",
+        "推车取点 1 份：干蒸烧卖。"
+      ],
+      "missing": "你可以选择一项观察，再确认它是否符合自己的感受。",
+      "available": [
+        "overview",
+        "choice",
+        "arrival",
+        "coexist"
+      ],
+      "menu": [
+        {
+          "mode": "menu",
+          "index": 0
+        }
+      ],
+      "cart": [
+        {
+          "mode": "trolley",
+          "index": 1
+        }
+      ],
+      "carts": [
+        0
+      ],
+      "shared": [],
+      "both": true
+    },
+    "same": {
+      "id": "mx453ubc-4vyde",
+      "version": "same",
+      "title": "同一道点心，你试了两种点法",
+      "lines": [
+        "菜单点单 1 份：水晶虾饺。",
+        "推车取点 1 份：水晶虾饺。"
+      ],
+      "missing": "你可以选择一项观察，再确认它是否符合自己的感受。",
+      "available": [
+        "overview",
+        "choice",
+        "arrival",
+        "same",
+        "coexist"
+      ],
+      "menu": [
+        {
+          "mode": "menu",
+          "index": 0
+        }
+      ],
+      "cart": [
+        {
+          "mode": "trolley",
+          "index": 0
+        }
+      ],
+      "carts": [
+        0
+      ],
+      "shared": [
+        {
+          "mode": "menu",
+          "index": 0
+        }
+      ],
+      "both": true
+    },
+    "carts": {
+      "id": "mx453ucl-4ia2x",
+      "version": "carts",
+      "title": "两辆车，不同的点心陈列",
+      "lines": [
+        "推车取点 1 份：水晶虾饺。"
+      ],
+      "missing": "还没有完成菜单点单，暂时不能把两种点法都算作亲身体验。",
+      "available": [
+        "overview",
+        "carts",
+        "coexist"
+      ],
+      "menu": [],
+      "cart": [
+        {
+          "mode": "trolley",
+          "index": 0
+        }
+      ],
+      "carts": [
+        0,
+        1
+      ],
+      "shared": [],
+      "both": false
+    },
+    "repeat": {
+      "id": "mx453udk-0g019",
+      "version": "repeat",
+      "title": "从第一份，到继续加单",
+      "lines": [
+        "菜单点单 2 份：水晶虾饺、干蒸烧卖。"
+      ],
+      "missing": "还没有从推车取点，暂时不能把两种点法都算作亲身体验。",
+      "available": [
+        "overview",
+        "repeat",
+        "coexist"
+      ],
+      "menu": [
+        {
+          "mode": "menu",
+          "index": 0
+        },
+        {
+          "mode": "menu",
+          "index": 1
+        }
+      ],
+      "cart": [],
+      "carts": [],
+      "shared": [],
+      "both": false
+    }
+  },
+  "legacyNotCurrent": true,
+  "savedSnapshotsImmutable": true,
+  "exportContainsActualOrders": true,
+  "reloadStartsNewSessionAndKeepsNotebook": true,
+  "mobileChecked": true,
+  "errors": []
+}

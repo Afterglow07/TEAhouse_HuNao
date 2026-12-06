@@ -1,0 +1,17 @@
+{
+  "units": "meters",
+  "lid": "Teapot_Lid, independent node with pivot at seat",
+  "triangles": 44636,
+  "objects": [
+    "Teapot_Body",
+    "Teapot_Lid",
+    "Body_Blue_Ring",
+    "Body_Blue_Ring.001",
+    "Body_Blue_Ring.002",
+    "Body_Blue_Ring.003",
+    "Lid_Blue_Ring",
+    "Lid_Blue_Ring.001",
+    "Teapot_Hollow_Spout",
+    "Teapot_Handle"
+  ]
+}

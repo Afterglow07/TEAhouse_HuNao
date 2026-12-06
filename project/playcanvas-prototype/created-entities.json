@@ -1,0 +1,74 @@
+{
+  "data": [
+    {
+      "resource_id": "cd6d4a01-9a29-4a4c-9d11-6acfffe0e673",
+      "name": "店铺壳_独立模块",
+      "path": "Root/店铺壳_独立模块",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": []
+    },
+    {
+      "resource_id": "0ede95ab-206a-42c7-8605-87d2f90a4367",
+      "name": "左门_旋转轴",
+      "path": "Root/左门_旋转轴",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": []
+    },
+    {
+      "resource_id": "5694da31-7dee-49d8-bc11-68d2f01f8a5b",
+      "name": "右门_旋转轴",
+      "path": "Root/右门_旋转轴",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": []
+    },
+    {
+      "resource_id": "b6eec239-dcfb-4f0a-8f3e-1ae6317ea744",
+      "name": "家具_各件可移动",
+      "path": "Root/家具_各件可移动",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": []
+    },
+    {
+      "resource_id": "19d7ec9a-3351-48b4-b147-91a512122294",
+      "name": "照明",
+      "path": "Root/照明",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": []
+    },
+    {
+      "resource_id": "a440fd42-4841-4579-9955-762662020fc2",
+      "name": "窗外环境",
+      "path": "Root/窗外环境",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": []
+    },
+    {
+      "resource_id": "f6e55d1f-4a2e-4673-9812-4c98ce6e7318",
+      "name": "茶客视角",
+      "path": "Root/茶客视角",
+      "parent": "45d41d1b-60bd-4159-ad9f-6ae0e4c56b80",
+      "enabled": true,
+      "tags": [],
+      "components": [
+        "audiolistener",
+        "camera"
+      ]
+    }
+  ],
+  "meta": {
+    "tool": "entities:create",
+    "status": "ok"
+  }
+}

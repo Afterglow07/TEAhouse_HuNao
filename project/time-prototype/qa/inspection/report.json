@@ -1,0 +1,1567 @@
+{
+ "url": "http://127.0.0.1:5180",
+ "at": "2026-11-25T15:52:38.674Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 2,
+   "filled": [
+    0.95,
+    0.95
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 925,
+     "screens": 1,
+     "words": 31,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "chars": 4,
+     "lines": 1,
+     "size": 26,
+     "vw": 1.8,
+     "font": "STSong",
+     "weight": 700,
+     "tracking": 0.08,
+     "leading": 1.2,
+     "top": 26,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "lines": 1,
+     "size": 26,
+     "font": "STSong"
+    },
+    "headings": [
+     {
+      "text": "茶",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 29,
+      "vw": 2,
+      "font": "STKaiti",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.21,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 22,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "把早茶，开到夜里。",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "STSong",
+      "weight": 600,
+      "tracking": 0.033,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 143,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "10:00",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Microsoft YaHei",
+      "weight": 400,
+      "tracking": 0.031,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 788,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Microsoft YaHei",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "STSong",
+       "share": 0.03,
+       "mono": false
+      },
+      {
+       "family": "STKaiti",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      26,
+      29,
+      30,
+      32
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 32,
+      "vw": 2.2,
+      "font": "Microsoft YaHei",
+      "text": "10:00"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.11,
+     "centerShare": 0.06,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "这家茶楼，规矩你定。",
+      "above": "把早茶，开到夜里。",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 115
+     },
+     {
+      "text": "拖动转一转 · 滚轮靠近看",
+      "above": "10:00",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 725
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#edf1ee",
+     "bodyBgHsl": {
+      "h": 135,
+      "s": 0.12,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 86,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#e5ece8",
+       "top": 87,
+       "hsl": {
+        "h": 146,
+        "s": 0.16,
+        "l": 0.91
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#233b33",
+       "share": 0.34
+      },
+      {
+       "color": "#66736c",
+       "share": 0.24
+      },
+      {
+       "color": "#53685c",
+       "share": 0.11
+      },
+      {
+       "color": "#71776d",
+       "share": 0.11
+      },
+      {
+       "color": "#365d47",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#233b33",
+      "hsl": {
+       "h": 160,
+       "s": 0.26,
+       "l": 0.18
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "时间小样",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#66736c",
+       "bg": "#edf1ee"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 3,
+     "height": 43,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "白天"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 5,
+     "hairlineSamples": [
+      "section.time-controls 1000px",
+      "aside.discovery 350px",
+      "div.next-questions 297px",
+      "button#followup 297px",
+      "button#compare 297px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 14,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.44
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 86,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 925,
+    "margins": {
+     "left": 45,
+     "right": 34
+    },
+    "sections": [],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "胡闹茶楼",
+      "size": 26,
+      "top": 26,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 1104,
+      "n": 2
+     },
+     {
+      "x": 45,
+      "n": 1
+     },
+     {
+      "x": 86,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 12,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.08,
+    "voidBox": {
+     "x": 600,
+     "y": 780,
+     "w": 840,
+     "h": 120
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": false,
+    "ground": "#edf1ee",
+    "sidebar": null,
+    "topbar": {
+     "h": 86
+    },
+    "canvas": {
+     "left": 13,
+     "right": 34
+    },
+    "hero": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "chars": 4,
+     "lines": 1,
+     "size": 26,
+     "vw": 1.8,
+     "font": "STSong",
+     "weight": 700,
+     "tracking": 0.08,
+     "leading": 1.2,
+     "top": 26,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 0,
+    "layout": {
+     "panels": 2,
+     "firstScreen": 2,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 3,
+     "radii": [
+      [
+       0,
+       3
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 0,
+     "tabularShare": null,
+     "kpiMax": null
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.24,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      26,
+      30,
+      32
+     ]
+    },
+    "title": {
+     "text": "胡闹茶楼",
+     "size": 26,
+     "top": 26
+    },
+    "colourShare": 0.005
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    0.96
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1024,
+     "screens": 1,
+     "words": 31,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "chars": 4,
+     "lines": 1,
+     "size": 26,
+     "vw": 3.4,
+     "font": "STSong",
+     "weight": 700,
+     "tracking": 0.08,
+     "leading": 1.2,
+     "top": 26,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "lines": 1,
+     "size": 26,
+     "font": "STSong"
+    },
+    "headings": [
+     {
+      "text": "茶",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 29,
+      "vw": 3.8,
+      "font": "STKaiti",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.21,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 22,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "胡闹茶楼",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "STSong",
+      "weight": 700,
+      "tracking": 0.077,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 26,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "把早茶，开到夜里。",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "STSong",
+      "weight": 600,
+      "tracking": 0.038,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 139,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "10:00",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Microsoft YaHei",
+      "weight": 400,
+      "tracking": 0.031,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 850,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Microsoft YaHei",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "STSong",
+       "share": 0.03,
+       "mono": false
+      },
+      {
+       "family": "STKaiti",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      26,
+      29,
+      32
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 32,
+      "vw": 4.2,
+      "font": "Microsoft YaHei",
+      "text": "10:00"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.11,
+     "centerShare": 0.06,
+     "smallText": 2
+    },
+    "eyebrows": [
+     {
+      "text": "拖动转一转 · 滚轮靠近看",
+      "above": "10:00",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 761
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#edf1ee",
+     "bodyBgHsl": {
+      "h": 135,
+      "s": 0.12,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 86,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#e5ece8",
+       "top": 87,
+       "hsl": {
+        "h": 146,
+        "s": 0.16,
+        "l": 0.91
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#233b33",
+       "share": 0.34
+      },
+      {
+       "color": "#66736c",
+       "share": 0.24
+      },
+      {
+       "color": "#53685c",
+       "share": 0.11
+      },
+      {
+       "color": "#71776d",
+       "share": 0.11
+      },
+      {
+       "color": "#365d47",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#233b33",
+      "hsl": {
+       "h": 160,
+       "s": 0.26,
+       "l": 0.18
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "时间小样",
+       "ratio": 4.4,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#66736c",
+       "bg": "#edf1ee"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 3,
+     "height": 43,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "白天"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 5,
+     "hairlineSamples": [
+      "section.time-controls 392px",
+      "aside.discovery 310px",
+      "div.next-questions 269px",
+      "button#followup 269px",
+      "button#compare 269px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 14,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.32
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 86,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1024,
+    "margins": {
+     "left": 33,
+     "right": 33
+    },
+    "sections": [],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "胡闹茶楼",
+      "size": 26,
+      "top": 26,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 466,
+      "n": 2
+     },
+     {
+      "x": 33,
+      "n": 1
+     },
+     {
+      "x": 86,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 12,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": false,
+    "ground": "#edf1ee",
+    "sidebar": null,
+    "topbar": {
+     "h": 86
+    },
+    "canvas": {
+     "left": 13,
+     "right": 33
+    },
+    "hero": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "chars": 4,
+     "lines": 1,
+     "size": 26,
+     "vw": 3.4,
+     "font": "STSong",
+     "weight": 700,
+     "tracking": 0.08,
+     "leading": 1.2,
+     "top": 26,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 0,
+    "layout": {
+     "panels": 1,
+     "firstScreen": 1,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 4,
+     "radii": [
+      [
+       0,
+       3
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 0,
+     "tabularShare": null,
+     "kpiMax": null
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.24,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      26,
+      32
+     ]
+    },
+    "title": {
+     "text": "胡闹茶楼",
+     "size": 26,
+     "top": 26
+    },
+    "colourShare": 0.004
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 2,
+   "filled": [
+    0.97,
+    1
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 1420,
+     "screens": 1.7,
+     "words": 30,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "chars": 4,
+     "lines": 1,
+     "size": 24,
+     "vw": 6.2,
+     "font": "STSong",
+     "weight": 700,
+     "tracking": 0.08,
+     "leading": 1.2,
+     "top": 23,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "lines": 1,
+     "size": 24,
+     "font": "STSong"
+    },
+    "headings": [
+     {
+      "text": "茶 胡闹茶楼",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "STKaiti",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 21,
+      "mixedFonts": [
+       "STKaiti",
+       "STSong"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "把早茶，开到夜里。",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "STSong",
+      "weight": 600,
+      "tracking": 0.04,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 129,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "10:00",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Microsoft YaHei",
+      "weight": 400,
+      "tracking": 0.031,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 551,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "早茶，也可以一路饮到中午。",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Microsoft YaHei",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 824,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 1,
+     "mixedFontHeadings": 1
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Microsoft YaHei",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "STSong",
+       "share": 0.03,
+       "mono": false
+      },
+      {
+       "family": "STKaiti",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      24,
+      25,
+      32
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Microsoft YaHei",
+      "text": "10:00"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.11,
+     "centerShare": 0.07,
+     "smallText": 3
+    },
+    "eyebrows": [
+     {
+      "text": "拖动转一转 · 滚轮靠近看",
+      "above": "10:00",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 463
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#edf1ee",
+     "bodyBgHsl": {
+      "h": 135,
+      "s": 0.12,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 76,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#e5ece8",
+       "top": 77,
+       "hsl": {
+        "h": 146,
+        "s": 0.16,
+        "l": 0.91
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#233b33",
+       "share": 0.35
+      },
+      {
+       "color": "#66736c",
+       "share": 0.23
+      },
+      {
+       "color": "#53685c",
+       "share": 0.11
+      },
+      {
+       "color": "#71776d",
+       "share": 0.11
+      },
+      {
+       "color": "#365d47",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#233b33",
+      "hsl": {
+       "h": 160,
+       "s": 0.26,
+       "l": 0.18
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 3,
+     "height": 43,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "白天"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 5,
+     "hairlineSamples": [
+      "section.time-controls 332px",
+      "aside.discovery 372px",
+      "div.next-questions 324px",
+      "button#followup 324px",
+      "button#compare 324px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 14,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.34
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 76,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 1420,
+    "margins": {
+     "left": 29,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.workbench",
+      "tag": "section",
+      "top": 77,
+      "height": 657,
+      "words": 13,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "10:00",
+       "size": 32,
+       "tag": "span"
+      },
+      "left": 9,
+      "right": 9,
+      "textLeft": 29,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "aside.discovery",
+      "tag": "aside",
+      "top": 734,
+      "height": 677,
+      "words": 22,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "早茶，也可以一路饮到中午。",
+       "size": 22,
+       "tag": "h2"
+      },
+      "left": 33,
+      "right": 33,
+      "textLeft": 33,
+      "textRight": 33,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "胡闹茶楼",
+      "size": 24,
+      "top": 23,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 29,
+      "n": 3
+     },
+     {
+      "x": 67,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 12,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "dark": false,
+    "ground": "#edf1ee",
+    "sidebar": null,
+    "topbar": {
+     "h": 76
+    },
+    "canvas": {
+     "left": 9,
+     "right": 9
+    },
+    "hero": {
+     "text": "胡闹茶楼",
+     "words": 1,
+     "chars": 4,
+     "lines": 1,
+     "size": 24,
+     "vw": 6.2,
+     "font": "STSong",
+     "weight": 700,
+     "tracking": 0.08,
+     "leading": 1.2,
+     "top": 23,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 0,
+    "layout": {
+     "panels": 1,
+     "firstScreen": 1,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 5,
+     "radii": [
+      [
+       0,
+       4
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 0,
+     "tabularShare": null,
+     "kpiMax": null
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.27,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      24,
+      25,
+      32
+     ]
+    },
+    "title": {
+     "text": "胡闹茶楼",
+     "size": 24,
+     "top": 23
+    },
+    "colourShare": 0.007
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"时间小样\" 4.4:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 390,
+   "message": "1 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\交大\\传播 大一\\知乎黑客松\\time-prototype\\qa\\inspection\\desktop-fold.jpg",
+   "pages": [
+    "D:\\交大\\传播 大一\\知乎黑客松\\time-prototype\\qa\\inspection\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\交大\\传播 大一\\知乎黑客松\\time-prototype\\qa\\inspection\\tablet-fold.jpg",
+   "pages": [
+    "D:\\交大\\传播 大一\\知乎黑客松\\time-prototype\\qa\\inspection\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\交大\\传播 大一\\知乎黑客松\\time-prototype\\qa\\inspection\\mobile-fold.jpg",
+   "pages": [
+    "D:\\交大\\传播 大一\\知乎黑客松\\time-prototype\\qa\\inspection\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

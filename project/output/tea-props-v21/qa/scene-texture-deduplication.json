@@ -1,0 +1,6 @@
+{
+  "beforeBytes": 48617088,
+  "afterBytes": 20025512,
+  "allMeshesHaveNativeMaterialBindings": true,
+  "materialMode": "PLACEHOLDER; preserves material primitive splits, native binding supplies existing shared textures"
+}

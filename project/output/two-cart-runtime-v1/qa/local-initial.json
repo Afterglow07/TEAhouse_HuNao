@@ -1,0 +1,199 @@
+{
+  "state": {
+    "ready": true,
+    "activeCart": 1,
+    "switching": false,
+    "trolleyTime": 1,
+    "tableCount": 0,
+    "tableDishes": [],
+    "stacks": [
+      {
+        "index": 0,
+        "cart": 0,
+        "count": 6,
+        "topId": "f3483d01-9f43-4d23-836d-f32901b9b3e9",
+        "topPosition": [
+          1.0499999523162842,
+          1.0959999561309814,
+          -1.125
+        ],
+        "physical": true,
+        "plate": false
+      },
+      {
+        "index": 1,
+        "cart": 0,
+        "count": 6,
+        "topId": "f1c51aa4-ee95-4294-b090-5e50e90f6bc7",
+        "topPosition": [
+          1.2999999523162842,
+          1.0959999561309814,
+          -1.125
+        ],
+        "physical": true,
+        "plate": false
+      },
+      {
+        "index": 2,
+        "cart": 0,
+        "count": 6,
+        "topId": "e2f69b18-ae41-429c-8992-88482b3a2f61",
+        "topPosition": [
+          1.5499999523162842,
+          1.0959999561309814,
+          -1.125
+        ],
+        "physical": true,
+        "plate": false
+      },
+      {
+        "index": 3,
+        "cart": 0,
+        "count": 6,
+        "topId": "69a64b77-8136-4cd7-a477-165cc79370d7",
+        "topPosition": [
+          1.0499999523162842,
+          1.0959999561309814,
+          -0.875
+        ],
+        "physical": true,
+        "plate": false
+      },
+      {
+        "index": 4,
+        "cart": 0,
+        "count": 6,
+        "topId": "021dcebe-3184-48f1-aae2-7f3aceb6cc31",
+        "topPosition": [
+          1.2999999523162842,
+          1.0959999561309814,
+          -0.875
+        ],
+        "physical": true,
+        "plate": false
+      },
+      {
+        "index": 5,
+        "cart": 0,
+        "count": 6,
+        "topId": "b9624f66-fb0d-41dc-9399-ff95f66471b1",
+        "topPosition": [
+          1.5499999523162842,
+          1.0959999561309814,
+          -0.875
+        ],
+        "physical": true,
+        "plate": false
+      },
+      {
+        "index": 6,
+        "cart": 1,
+        "count": 3,
+        "topId": "9d61b883-6a74-480f-ad32-42ec9eb7d774",
+        "topPosition": [
+          1.2699999809265137,
+          0.6383456587791443,
+          1.25
+        ],
+        "physical": true,
+        "plate": true
+      },
+      {
+        "index": 7,
+        "cart": 1,
+        "count": 3,
+        "topId": "00026770-915a-4a16-899d-d9deaf0b8c02",
+        "topPosition": [
+          1.5199999809265137,
+          0.5891971588134766,
+          1.25
+        ],
+        "physical": true,
+        "plate": true
+      },
+      {
+        "index": 8,
+        "cart": 1,
+        "count": 3,
+        "topId": "18ec56a1-65c3-476f-8601-9adfc4ba9c69",
+        "topPosition": [
+          1.7699999809265137,
+          0.5750000476837158,
+          1.25
+        ],
+        "physical": true,
+        "plate": true
+      },
+      {
+        "index": 9,
+        "cart": 1,
+        "count": 3,
+        "topId": "0cd73112-3bb6-4532-a71a-873fc60714b5",
+        "topPosition": [
+          1.2699999809265137,
+          0.9194231033325195,
+          1.25
+        ],
+        "physical": true,
+        "plate": true
+      },
+      {
+        "index": 10,
+        "cart": 1,
+        "count": 3,
+        "topId": "823ddd0d-09d2-4799-9fdb-355c5430ee7d",
+        "topPosition": [
+          1.5199999809265137,
+          0.8957328796386719,
+          1.25
+        ],
+        "physical": true,
+        "plate": true
+      },
+      {
+        "index": 11,
+        "cart": 1,
+        "count": 3,
+        "topId": "232969fb-54b6-40de-ae1b-65ca93d13427",
+        "topPosition": [
+          1.7699999809265137,
+          0.946516752243042,
+          1.25
+        ],
+        "physical": true,
+        "plate": true
+      }
+    ],
+    "counts": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "trolleyActive": true,
+    "servingTime": 0,
+    "servedTrolley": null,
+    "lastOrderIndex": 0,
+    "trolleySelection": -1,
+    "trolleyOpened": true,
+    "orderArrived": false,
+    "trolleyFoods": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "served": []
+  },
+  "errors": []
+}

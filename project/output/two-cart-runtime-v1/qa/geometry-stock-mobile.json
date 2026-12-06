@@ -1,0 +1,9 @@
+{
+  "sameBasketMesh": true,
+  "sixAlignedStacks": true,
+  "visiblePlatesPerKind": 3,
+  "exhaustedKindDisabled": true,
+  "otherKindsUnaffected": true,
+  "mobileNoHorizontalOverflow": true,
+  "errors": []
+}

@@ -1,0 +1,9 @@
+{
+  "survivesActualServerRestart": true,
+  "newBrowserReadsSavedStory": true,
+  "phoneMessageStillPresent": true,
+  "realPreviewRowCount": 0,
+  "testMessagesOnlyInTestDatabase": true,
+  "mainSourceChanges": [],
+  "artAndDishDataUnchanged": true
+}

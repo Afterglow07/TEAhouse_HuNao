@@ -1,0 +1,74 @@
+[
+  {
+    "id": "har-gow",
+    "name": "虾饺",
+    "source": "Hi3D虾饺.glb",
+    "file": "har-gow.glb",
+    "sourceTriangles": 1979679,
+    "runtimeTriangles": 48000,
+    "width": 0.2655201405286789,
+    "height": 0.12508767940016696,
+    "stackStep": 0.12708767940016696,
+    "bytes": 5750288
+  },
+  {
+    "id": "siu-mai",
+    "name": "烧卖",
+    "source": "Hi3D烧卖.glb",
+    "file": "siu-mai.glb",
+    "sourceTriangles": 1973756,
+    "runtimeTriangles": 47999,
+    "width": 0.26521924138069153,
+    "height": 0.1671765177038651,
+    "stackStep": 0.1691765177038651,
+    "bytes": 5713636
+  },
+  {
+    "id": "char-siu-bao",
+    "name": "叉烧包",
+    "source": "Hi3D叉烧包.glb",
+    "file": "char-siu-bao.glb",
+    "sourceTriangles": 1972670,
+    "runtimeTriangles": 48000,
+    "width": 0.26539506018161774,
+    "height": 0.13158134109107777,
+    "stackStep": 0.13358134109107778,
+    "bytes": 5680164
+  },
+  {
+    "id": "cheung-fun",
+    "name": "肠粉",
+    "source": "Hi3D肠粉.glb",
+    "file": "cheung-fun.glb",
+    "sourceTriangles": 1970114,
+    "runtimeTriangles": 48000,
+    "width": 0.26512062549591064,
+    "height": 0.11033659928853012,
+    "stackStep": 0.11233659928853013,
+    "bytes": 5690364
+  },
+  {
+    "id": "turnip-cake",
+    "name": "萝卜糕",
+    "source": "Hi3D萝卜糕.glb",
+    "file": "turnip-cake.glb",
+    "sourceTriangles": 1975330,
+    "runtimeTriangles": 48000,
+    "width": 0.26489517092704773,
+    "height": 0.15500372309816157,
+    "stackStep": 0.15700372309816157,
+    "bytes": 5808016
+  },
+  {
+    "id": "egg-tart",
+    "name": "蛋挞",
+    "source": "Hi3D蛋挞.glb",
+    "file": "egg-tart.glb",
+    "sourceTriangles": 1976024,
+    "runtimeTriangles": 48000,
+    "width": 0.2650284171104431,
+    "height": 0.19604236113082152,
+    "stackStep": 0.19804236113082152,
+    "bytes": 5705364
+  }
+]

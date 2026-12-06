@@ -1,0 +1,45 @@
+/* The opening uses the live room, the established wood, brass and paper palette. */
+body.opening-active :is(#teahouse-interface,#visit-guide,#free-toolbar,#walk-controls,#knowledge-markers,.table-marker,#hud,#hint,#hotspot,#status,#stats,#dish-notebook){visibility:hidden!important;pointer-events:none!important}
+#tea-opening[hidden]{display:none!important}
+#tea-opening{position:fixed;inset:0;z-index:140;color:#f6eacf;isolation:isolate;overflow:hidden;background:#192019;transition:background 1.4s ease,opacity .85s ease;}
+#tea-opening.ready{background:transparent}
+#tea-opening::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,25,18,.94) 0%,rgba(16,27,19,.8) 24%,rgba(15,25,17,.28) 57%,rgba(12,20,14,.12) 78%,rgba(12,20,14,.3) 100%)}
+#tea-opening::after{content:'';position:absolute;inset:0;z-index:-1;box-shadow:inset 0 65px 85px -20px #101810b3,inset 0 -90px 100px -30px #111b13cc;pointer-events:none}
+.opening-head{position:absolute;top:clamp(26px,5vh,54px);left:5.6vw;right:5.6vw;display:flex;align-items:center;justify-content:space-between;gap:18px;font:13px/1.5 'Microsoft YaHei',sans-serif;letter-spacing:.16em;color:#dccfae}
+.opening-seal{display:grid;place-items:center;width:40px;height:44px;border:1px solid #b56c50;color:#e7b49a;background:#71372c;font:26px/1 KaiTi,SimSun,serif;transform:rotate(-3deg)}
+.opening-world{margin:0;font-size:12px;letter-spacing:.2em}
+.opening-copy{position:absolute;left:8.5vw;top:49%;transform:translateY(-50%);max-width:470px}
+.opening-title{margin:0;font-family:KaiTi,'STKaiti',SimSun,serif;font-size:clamp(76px,8.6vw,124px);font-weight:400;line-height:1.11;letter-spacing:.12em;text-shadow:0 3px 18px #101a12a8}
+.opening-title span{display:block}
+.opening-rule{width:56px;height:1px;background:#b79860;margin:28px 0 22px}
+.opening-line{margin:0 0 29px;color:#e2d2af;font:16px/1.9 SimSun,serif;letter-spacing:.16em}
+#opening-enter{display:flex;align-items:center;justify-content:space-between;gap:36px;min-width:218px;min-height:56px;padding:14px 20px;border:1px solid #c5aa70;border-radius:0;background:#214332;color:#f6eacf;font:18px/1.5 SimSun,serif;letter-spacing:.13em;cursor:pointer;transition:background .22s,color .22s,transform .22s}
+#opening-enter svg{width:28px;height:16px;stroke:currentColor;fill:none;stroke-width:1.25;transition:transform .22s}
+#opening-enter:hover:not(:disabled){background:#e5d5b2;color:#213e2e;transform:translateY(-2px)}#opening-enter:hover svg{transform:translateX(4px)}
+#opening-enter:disabled{cursor:wait;background:#263c2b;color:#c8bda2;border-color:#93815f}
+#tea-opening :focus-visible{outline:2px solid #f1dbaa;outline-offset:6px}
+#tea-opening ::selection{background:#d1b578;color:#1b3324}
+.opening-status{margin:14px 0 0;min-height:21px;font:12px/1.75 'Microsoft YaHei',sans-serif;letter-spacing:.06em;color:#d4c4a1}
+.opening-foot{position:absolute;bottom:clamp(24px,4.7vh,50px);left:5.6vw;right:5.6vw;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;color:#e5d4b3;font:12px/1.8 'Microsoft YaHei',sans-serif;letter-spacing:.12em}
+.opening-foot p{margin:0}.opening-foot em{font:normal 16px/1.6 SimSun,serif;letter-spacing:.2em}
+.opening-caption{text-align:right}
+#tea-opening.ready .opening-copy{animation:none}
+#tea-opening.leaving{opacity:0;pointer-events:none}
+@keyframes opening-arrive{from{opacity:.35;filter:blur(3px);transform:translateY(calc(-50% + 14px))}to{opacity:1;filter:blur(0);transform:translateY(-50%)}}
+@media(max-width:650px){.opening-head{left:25px;right:25px;top:27px}.opening-world{font-size:10px;letter-spacing:.12em}.opening-seal{width:34px;height:38px;font-size:23px}.opening-copy{left:9vw;top:46%}.opening-title{font-size:clamp(76px,22vw,106px);letter-spacing:.1em}.opening-line{font-size:14px;letter-spacing:.08em;margin-bottom:24px}.opening-rule{margin:22px 0 18px}#opening-enter{min-height:52px;min-width:204px;font-size:17px}.opening-foot{left:25px;right:25px;bottom:25px;font-size:10px;letter-spacing:.04em}.opening-foot em{font-size:14px}.opening-caption{max-width:130px}#tea-opening::before{background:linear-gradient(90deg,#101e16ed 0%,#102019bd 43%,#11201647 100%)}.opening-status{font-size:11px}}
+@media(max-height:590px) and (min-width:650px){.opening-title{font-size:70px}.opening-copy{top:50%}.opening-rule{margin:14px 0}.opening-line{margin-bottom:15px}.opening-head{top:20px}.opening-foot{bottom:18px}.opening-status{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){#tea-opening,#opening-enter,#opening-enter svg{transition:none}#tea-opening.ready .opening-copy{animation:none}}
+.opening-loading[hidden]{display:none!important}.opening-loading{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:1;transition:opacity .65s ease}
+#tea-opening.is-loading .opening-copy,#tea-opening.is-loading .opening-head,#tea-opening.is-loading .opening-foot{opacity:0;pointer-events:none;transition:opacity .35s ease}
+#tea-opening.is-loading::before{background:linear-gradient(180deg,#10201645,#1020160d 45%,#1020168c)}
+.opening-letterbox{position:absolute;left:0;right:0;height:8vh;background:#111c15;transform:scaleY(0);transition:transform .65s ease}.opening-letterbox-top{top:0;transform-origin:top}.opening-letterbox-bottom{bottom:0;transform-origin:bottom}
+.is-loading .opening-letterbox{transform:scaleY(1)}
+.opening-loading-copy{position:absolute;left:20px;right:20px;top:50%;transform:translateY(-50%);text-align:center;text-shadow:0 2px 16px #0b160f}
+.opening-steam{width:72px;height:58px;fill:none;stroke:#eedbb0;stroke-width:1.5;stroke-linecap:round}.opening-steam path:not(.steam-base){stroke-dasharray:22 65;animation:opening-brew 2s linear infinite}.opening-steam path:nth-child(2){animation-delay:-.6s}.opening-steam path:nth-child(3){animation-delay:-1.2s}
+#opening-loading-title{margin:14px 0 12px;font:clamp(30px,4vw,46px)/1.5 KaiTi,SimSun,serif;letter-spacing:.22em;color:#fff1d5}
+#opening-loading-status{font:13px/1.8 'Microsoft YaHei',sans-serif;letter-spacing:.15em;color:#f0dfba;margin:0}
+#opening-skip{position:absolute;right:5.6vw;bottom:2vh;min-height:44px;padding:8px 16px;background:transparent;border:1px solid #b8a67d;color:#f4e8ca;font:13px/1.5 'Microsoft YaHei',sans-serif;pointer-events:auto;cursor:pointer}
+#opening-skip:disabled{opacity:.5;cursor:wait}.loading-out .opening-loading{opacity:0}
+.entering .opening-loading-copy{animation:opening-caption 3.2s ease both}
+@keyframes opening-brew{to{stroke-dashoffset:-87}}@keyframes opening-caption{0%{opacity:0;filter:blur(4px)}18%,65%{opacity:1;filter:blur(0)}100%{opacity:0;filter:blur(0)}}
+@media(prefers-reduced-motion:reduce){.opening-loading,.opening-letterbox{transition:none}.opening-steam path:not(.steam-base),.entering .opening-loading-copy{animation:none}}

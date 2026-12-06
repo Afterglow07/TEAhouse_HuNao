@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "first visit starts directly",
+    "full floor retained",
+    "return visit offers both choices",
+    "choice blocks background controls",
+    "restart requires confirmation",
+    "escape cancels deletion and keeps choice",
+    "continue keeps all three record stores",
+    "continue restores walking",
+    "notebook offers reset with confirmation",
+    "cancel returns to notebook without clearing",
+    "reset clears live saved discoveries and questions",
+    "reset removes three exact storage keys",
+    "unrelated browser data preserved",
+    "fresh start does not reopen choice",
+    "phone choice fits viewport",
+    "entry-page reset clears previous readings",
+    "no browser script errors"
+  ],
+  "errors": []
+}

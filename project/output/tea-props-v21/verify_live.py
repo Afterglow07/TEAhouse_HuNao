@@ -1,0 +1,13 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import sqlite3,json,hashlib
+O=Path(__file__).resolve().parent;before=json.loads((O/'production-before.json').read_text(encoding='utf-8'));result={}
+with sqlite3.connect(O.parent/'order-stories-v19/data/community.sqlite3') as c:rows=c.execute('select * from stories order by id').fetchall()
+result['originalStoriesPreserved']=hashlib.sha256(json.dumps(rows,ensure_ascii=False).encode()).hexdigest()==before['rowsSha256'];result['realStoryCount']=len(rows)
+with sync_playwright() as p:
+ b=p.chromium.launch(channel='msedge',headless=True);a=b.new_page(viewport={'width':1440,'height':900},reduced_motion='reduce');errors=[];a.on('pageerror',lambda e:errors.append(str(e)));a.goto('http://127.0.0.1:8126/output/tea-props-v21/playcanvas-static/index.html?v=props-21',wait_until='networkidle',timeout=120000);a.wait_for_function('window.TeaOpening&&TeaOpening.ready&&window.TeaDecorAssets&&teahouse.foodState.ready',timeout=150000);a.locator('#opening-enter').click();a.wait_for_function('!TeaOpening.active');a.locator('#visit-free').click();a.evaluate('teahouse.teleport(.30,1.30,0,-48)');a.locator('[data-knowledge=teapot]').click();a.wait_for_function('!document.querySelector("#decor-reading button[type=submit]").disabled');result['teapotReadingAndCommunityReady']=a.locator('#decor-reading .community-section').get_attribute('data-story-scope')=='decor:teapot';result['realStoriesDoNotContainQA']=not any('QA21-' in item['text'] for item in a.request.get('http://127.0.0.1:8126/api/teahouse-stories?scope=decor:teapot').json()['items']);a.keyboard.press('Escape');a.screenshot(path=str(O/'qa/live-table.png'))
+ result['allNewScopesAccepted']=all(a.request.get('http://127.0.0.1:8126/api/teahouse-stories?scope=decor:'+i).status==200 for i in ['teapot','teacup','canister','bonsai']);result['databasePrivate']=a.request.get('http://127.0.0.1:8126/output/order-stories-v19/data/community.sqlite3').status==403
+ result['nativeFurnitureTexturesBound']=a.evaluate('''()=>{let names=['table_set_1','chair.001_set_1','architecture_back_plaster'];return names.every(n=>{let e=teahouse.root.findByName(n);return e&&e.render&&e.render.meshInstances.every(m=>!!m.material.diffuseMap);})}''')
+ a.evaluate('teahouse.teleport(1.82,.65,0,-10)');a.wait_for_timeout(300);a.screenshot(path=str(O/'qa/live-room.png'));result['errors']=errors;b.close()
+assert all(v for k,v in result.items() if k not in ['realStoryCount','errors']) and not errors,result
+(O/'qa/live-verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(result,ensure_ascii=True))

@@ -1,0 +1,11 @@
+{
+  "realMenuThenTrolley": true,
+  "comparisonRequiresChoice": true,
+  "knowledgeHasTwoSources": true,
+  "savedConclusion": true,
+  "tableRetained": true,
+  "freeAndResume": true,
+  "priorNotebookDoesNotSkipActions": true,
+  "mobileNoOverflow": true,
+  "errors": []
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "file": "01-满洲窗-建模参考.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha_minmax": [
+      0,
+      254
+    ],
+    "transparent_fraction": 0.14928881327311197,
+    "visible_bbox": [
+      37,
+      11,
+      987,
+      1461
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "02-木雕挂屏-建模参考.png",
+    "size": [
+      1073,
+      1465
+    ],
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.1803288282987,
+    "visible_bbox": [
+      59,
+      24,
+      1008,
+      1424
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "03-八角吊灯-建模参考.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha_minmax": [
+      0,
+      254
+    ],
+    "transparent_fraction": 0.5409380594889323,
+    "visible_bbox": [
+      87,
+      15,
+      930,
+      1506
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "04-茶柜-建模参考.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "transparent_fraction": 0.26008271628796353,
+    "visible_bbox": [
+      60,
+      70,
+      1257,
+      1142
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

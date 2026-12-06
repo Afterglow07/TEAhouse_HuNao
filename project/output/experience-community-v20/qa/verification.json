@@ -1,0 +1,37 @@
+{
+  "checks": [
+    "menu alone cannot compare",
+    "('menu', 'paper') unlocks comparison",
+    "('menu', 'paper') only two actual columns",
+    "all three comparison columns",
+    "paper no stock column or remaining counts",
+    "shortage message without count and atomic reject",
+    "paper knowledge two original Zhihu links",
+    "trolley alone cannot compare",
+    "('trolley', 'paper') unlocks comparison",
+    "('trolley', 'paper') only two actual columns",
+    "menu alone cannot compare",
+    "('menu', 'trolley') unlocks comparison",
+    "('menu', 'trolley') only two actual columns",
+    "window knowledge popup posts to its own scope",
+    "water sign has independent comment scope",
+    "absent elements have free contribution entry",
+    "independent B reads A decor story",
+    "decor user HTML stays literal",
+    "B reads free house contribution",
+    "clear goes directly to fresh experience with no second animation",
+    "restart parameter consumed",
+    "clear leaves server community intact",
+    "ordinary reload retains normal cover",
+    "six water sign names come from existing catalogue",
+    "no birdcage scene model",
+    "phone paper dialog fits",
+    "phone knowledge and comments fit",
+    "no script errors"
+  ],
+  "errors": [],
+  "testText": {
+    "window": "QA-256f0bf5 满洲窗经历 <img src=x onerror=\"window.QA_XSS=1\">",
+    "house": "QA-256f0bf5 鸟笼见闻，自由补充"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "scope": "entity menu book and two ordering interactions",
+  "entry": "http://127.0.0.1:8124/playcanvas-shell/index.html",
+  "browser": "agent-browser Chrome",
+  "verified": {
+    "sceneLoaded": true,
+    "approachPositionClear": true,
+    "menuMeshClickOpens": true,
+    "keyEOpens": true,
+    "coverOpenAnimationCompleted": true,
+    "sixFoodImagesPresent": true,
+    "pageButtonsWork": true,
+    "arrowKeysTurnPages": true,
+    "dishSelectionAndOrderFeedback": true,
+    "cartArrivesInScene": true,
+    "lidsOpen": true,
+    "basketMovesToTable": true,
+    "cartRestoredOnExit": true,
+    "repeatTrolleyVisitAvailable": true,
+    "evidenceLinkAndQuestionDisclosure": true,
+    "escapeClosesAndRestoresFocus": true,
+    "horizontalOverflowAt1440_768_390_320": false,
+    "finalFreshSessionConsoleErrors": [],
+    "finalFreshSessionPageErrors": []
+  },
+  "evidence": {
+    "url": "https://www.discoverhongkong.com/tc/place-to-go/travel.guide-maxim-s-palace.html",
+    "claimScope": "HKTB describes weekday a-la-carte menus and weekend trolley dim sum at City Hall Maxim's Palace; does not establish a universal historical sequence",
+    "zhihuSearch": "CLI timeout; no new community claims added"
+  },
+  "limits": [
+    "AI food photographs and menu design are illustrative, not historical archive material",
+    "Basket food uses a circular image surface; independent detailed food models remain future asset work",
+    "No multi-era historical reconstruction or new live AI endpoint added",
+    "Synthetic viewport changes tested; touch swipe implemented but not tested on a physical touchscreen",
+    "Existing whole-scene chair and wall art issues remain outside this change"
+  ]
+}

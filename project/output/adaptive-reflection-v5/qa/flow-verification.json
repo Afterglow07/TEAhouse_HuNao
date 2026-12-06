@@ -1,0 +1,9 @@
+{
+  "twoMenuOrders": true,
+  "twoCartOrders": true,
+  "noAutoAdvance": true,
+  "inFlightAdvanceDisabled": true,
+  "previousDishesRetained": true,
+  "summaryUsesActualCounts": true,
+  "errors": []
+}

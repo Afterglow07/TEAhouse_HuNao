@@ -1,0 +1,146 @@
+[
+  {
+    "id": "01-window",
+    "file": "01-单件建模图\\01-满洲窗-单件建模.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      254
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "02-sliding-gate",
+    "file": "01-单件建模图\\02-趟栊门-单件建模.png",
+    "size": [
+      934,
+      1684
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "03-hanging-scroll",
+    "file": "01-单件建模图\\03-字画挂轴-单件建模.png",
+    "size": [
+      887,
+      1774
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "04-ceiling-fan",
+    "file": "01-单件建模图\\04-老式吊扇-单件建模.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      254
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "05-menu-board",
+    "file": "01-单件建模图\\05-水牌菜牌-单组建模.png",
+    "size": [
+      1261,
+      1247
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "06-shop-plaque",
+    "file": "01-单件建模图\\06-茶楼招牌底板-单件建模.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      255
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "07-carved-screen",
+    "file": "01-单件建模图\\07-木雕隔断-单件建模.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_minmax": [
+      0,
+      254
+    ],
+    "alpha_corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "08-cement-tile",
+    "file": "02-花砖材质-无需建模\\08-花阶砖-平铺材质.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "alpha_minmax": null,
+    "alpha_corners": null
+  }
+]

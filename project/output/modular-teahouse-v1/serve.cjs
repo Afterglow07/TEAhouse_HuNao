@@ -1,0 +1,4 @@
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+const root=__dirname,vendor=path.resolve(root,'../../model-preview/vendor');
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.glb':'model/gltf-binary','.png':'image/png'};
+http.createServer((req,res)=>{let url;try{url=decodeURIComponent(new URL(req.url,'http://localhost').pathname)}catch{res.writeHead(400).end();return}const base=url.startsWith('/vendor/')?vendor:root;const file=path.resolve(base,'.'+(url.startsWith('/vendor/')?url.slice(7):url==='/'?'/preview.html':url));if(!file.startsWith(base+path.sep)){res.writeHead(403).end();return}fs.stat(file,(err,s)=>{if(err||!s.isFile()){res.writeHead(404).end();return}res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream','Content-Length':s.size});fs.createReadStream(file).pipe(res)})}).listen(5189,'127.0.0.1',()=>console.log('http://127.0.0.1:5189'));

@@ -1,0 +1,5 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+with sync_playwright() as p:
+ b=p.chromium.launch(channel='msedge',headless=True);page=b.new_page(reduced_motion='reduce');page.add_init_script("localStorage.setItem('teahouse.decor-discoveries.v1',JSON.stringify([{id:'window',name:'满洲窗',question:'木格与玻璃',openedAt:'2026-12-03T00:00:00Z'}]));");page.goto('http://127.0.0.1:8126/output/tea-pour-demo-v18/playcanvas-static/index.html',wait_until='networkidle',timeout=120000);page.wait_for_function('window.TeaPourDemo&&TeaPourDemo.state.started',timeout=150000);page.locator('#tea-demo-enter').click();assert page.locator('#records-continue').is_visible();page.locator('#records-continue').click();assert page.evaluate('TeaDecorKnowledge.discoveries.length===1');Path('output/tea-pour-demo-v18/qa/history-check.json').write_text(json.dumps({'historyPromptAfterDemo':True,'oldDiscoveryPreserved':True}),encoding='utf-8');print('Prior discovery survives demo and entry choice');b.close()

@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Bird model inspection</title><style>body{margin:0}canvas{display:block}</style><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><script type="module">
+import * as T from 'three';import{GLTFLoader}from './vendor/GLTFLoader.js';
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(1500,1300);renderer.setPixelRatio(1);renderer.setClearColor('#e9edf1');renderer.toneMapping=T.ACESFilmicToneMapping;document.body.append(renderer.domElement);
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(33,1500/1300,.01,30);
+scene.add(new T.HemisphereLight('#ffffff','#687889',2.4));const a=new T.DirectionalLight('#fff7ec',3);a.position.set(-3,5,4);scene.add(a);const b=new T.DirectionalLight('#d4e5ff',2);b.position.set(4,2,-3);scene.add(b);
+const modelURL=new URLSearchParams(location.search).get('model')||'../Hi3D鸟笼模型.glb';
+new GLTFLoader().load(modelURL,g=>{const m=g.scene;scene.add(m);const bounds=new T.Box3().setFromObject(m),c=bounds.getCenter(new T.Vector3()),size=bounds.getSize(new T.Vector3());
+const gray=new T.MeshStandardMaterial({color:'#b9c4ca',roughness:.85,metalness:0,side:T.DoubleSide,flatShading:true});const originals=new Map();m.traverse(o=>{if(o.isMesh)originals.set(o,o.material);});
+window.birdInspect={size:size.toArray(),show(mode='gray',view='front'){m.traverse(o=>{if(o.isMesh)o.material=mode==='gray'?gray:originals.get(o);});const poses={front:[0,.18,2.15],angle:[1.55,.8,1.95],side:[2.1,.18,0],close:[.8,.3,1.35]};camera.position.copy(c).add(new T.Vector3(...poses[view]));camera.lookAt(c);renderer.render(scene,camera);return true;},png(){return renderer.domElement.toDataURL('image/png');}};window.birdInspect.show();window.birdReady=true;
+},undefined,e=>{window.birdError=String(e);});
+</script>

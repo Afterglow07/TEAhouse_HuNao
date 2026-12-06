@@ -1,0 +1,21 @@
+{
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "kind": "design",
+  "text": "第一次来广东饮早茶。今天，体验一下本地人的生活。",
+  "instruct": "年轻成年中国女性，明亮清晰的中音，亲切自然，像朋友分享第一次玩游戏的经历，轻松带笑意，略有俏皮感，标准普通话，语速轻快但吐字清楚，不要播音腔，不要耳语，不要拖长句尾。",
+  "reference_audio": null,
+  "reference_text": null,
+  "seed": 20261206,
+  "max_new_tokens": 650,
+  "audio_path": "D:\\交大\\传播 大一\\知乎黑客松\\output\\teahouse-promo-v1\\audio\\voice-reference.wav",
+  "sample_rate": 24000,
+  "duration_seconds": 5.68,
+  "elapsed_seconds_including_load": 68.0,
+  "peak": 0.431640625,
+  "rms": 0.06103743985295296,
+  "gpu_peak_allocated_mib": 4161.5,
+  "device": "cuda:0",
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "quality_status": "generated_for_listening; not human-approved or ASR-verified"
+}

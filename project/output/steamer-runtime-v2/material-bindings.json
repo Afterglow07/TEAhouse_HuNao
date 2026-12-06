@@ -1,0 +1,1359 @@
+{
+  "scene": {
+    "architecture_back_plaster": [
+      318751889
+    ],
+    "architecture_back_tile": [
+      318751891
+    ],
+    "architecture_ceiling": [
+      318751886
+    ],
+    "architecture_floor": [
+      318751885
+    ],
+    "architecture_front_extension": [
+      318751889
+    ],
+    "architecture_front_extension_tile": [
+      318751891
+    ],
+    "architecture_right_plaster": [
+      318751889
+    ],
+    "architecture_right_tile": [
+      318751891
+    ],
+    "art_horizontal_frame": [
+      318751886
+    ],
+    "art_horizontal_frame.001": [
+      318751886
+    ],
+    "art_horizontal_frame.002": [
+      318751886
+    ],
+    "art_horizontal_frame.003": [
+      318751886
+    ],
+    "art_vertical_frame": [
+      318751886
+    ],
+    "art_vertical_frame.001": [
+      318751886
+    ],
+    "art_vertical_frame.002": [
+      318751886
+    ],
+    "art_vertical_frame.003": [
+      318751886
+    ],
+    "back_baseboard": [
+      318751886
+    ],
+    "back_chair_rail": [
+      318751886
+    ],
+    "back_wall_column": [
+      318751886
+    ],
+    "back_wall_column.001": [
+      318751886
+    ],
+    "back_wall_column.002": [
+      318751886
+    ],
+    "back_wall_column.003": [
+      318751886
+    ],
+    "cabinet_brass_handle": [
+      318751920
+    ],
+    "cabinet_brass_handle.001": [
+      318751920
+    ],
+    "cabinet_door_panel": [
+      318751886
+    ],
+    "cabinet_door_panel.001": [
+      318751886
+    ],
+    "cart_brass_post": [
+      318751920
+    ],
+    "cart_brass_post.001": [
+      318751920
+    ],
+    "cart_brass_post.002": [
+      318751920
+    ],
+    "cart_brass_post.003": [
+      318751920
+    ],
+    "cart_brass_rail": [
+      318751920
+    ],
+    "cart_brass_rail.001": [
+      318751920
+    ],
+    "cart_linen": [
+      318751908
+    ],
+    "cart_steamer_0_0": [
+      318751912
+    ],
+    "cart_steamer_0_1": [
+      318751912
+    ],
+    "cart_steamer_1_0": [
+      318751912
+    ],
+    "cart_steamer_1_1": [
+      318751912
+    ],
+    "cart_steamer_1_2": [
+      318751912
+    ],
+    "cart_steamer_lid_0": [
+      318751912
+    ],
+    "cart_steamer_lid_1": [
+      318751912
+    ],
+    "cart_steamer_rim": [
+      318751912
+    ],
+    "cart_steamer_rim.001": [
+      318751912
+    ],
+    "cart_steamer_rim.002": [
+      318751912
+    ],
+    "cart_steamer_rim.003": [
+      318751912
+    ],
+    "cart_steamer_rim.004": [
+      318751912
+    ],
+    "cart_wheel": [
+      318751887
+    ],
+    "cart_wheel.001": [
+      318751887
+    ],
+    "cart_wheel.002": [
+      318751887
+    ],
+    "cart_wheel.003": [
+      318751887
+    ],
+    "cart_wheel_hub": [
+      318751920
+    ],
+    "cart_wheel_hub.001": [
+      318751920
+    ],
+    "cart_wheel_hub.002": [
+      318751920
+    ],
+    "cart_wheel_hub.003": [
+      318751920
+    ],
+    "cart_wood_shelf": [
+      318751886
+    ],
+    "cart_wood_shelf.001": [
+      318751886
+    ],
+    "ceiling_cross_beam": [
+      318751886
+    ],
+    "ceiling_cross_beam.001": [
+      318751886
+    ],
+    "ceiling_cross_beam.002": [
+      318751886
+    ],
+    "ceiling_cross_beam.003": [
+      318751886
+    ],
+    "ceiling_cross_beam.004": [
+      318751886
+    ],
+    "ceiling_long_beam": [
+      318751886
+    ],
+    "ceiling_long_beam.001": [
+      318751886
+    ],
+    "ceiling_long_beam.002": [
+      318751886
+    ],
+    "chair.001_set_1": [
+      318751899
+    ],
+    "chair.001_set_2": [
+      318751899
+    ],
+    "chair.001_set_3": [
+      318751899
+    ],
+    "chair.001_set_4": [
+      318751899
+    ],
+    "chair.001_set_5": [
+      318751899
+    ],
+    "chair.001_set_6": [
+      318751899
+    ],
+    "chair.002_set_1": [
+      318751899
+    ],
+    "chair.002_set_2": [
+      318751899
+    ],
+    "chair.002_set_3": [
+      318751899
+    ],
+    "chair.002_set_4": [
+      318751899
+    ],
+    "chair.002_set_5": [
+      318751899
+    ],
+    "chair.002_set_6": [
+      318751899
+    ],
+    "chair.003_set_1": [
+      318751899
+    ],
+    "chair.003_set_2": [
+      318751899
+    ],
+    "chair.003_set_3": [
+      318751899
+    ],
+    "chair.003_set_4": [
+      318751899
+    ],
+    "chair.003_set_5": [
+      318751899
+    ],
+    "chair.003_set_6": [
+      318751899
+    ],
+    "chair_set_1": [
+      318751899
+    ],
+    "chair_set_2": [
+      318751899
+    ],
+    "chair_set_3": [
+      318751899
+    ],
+    "chair_set_4": [
+      318751899
+    ],
+    "chair_set_5": [
+      318751899
+    ],
+    "chair_set_6": [
+      318751899
+    ],
+    "fan_blade_0_0": [
+      318751886
+    ],
+    "fan_blade_0_1": [
+      318751886
+    ],
+    "fan_blade_0_2": [
+      318751886
+    ],
+    "fan_blade_0_3": [
+      318751886
+    ],
+    "fan_blade_1_0": [
+      318751886
+    ],
+    "fan_blade_1_1": [
+      318751886
+    ],
+    "fan_blade_1_2": [
+      318751886
+    ],
+    "fan_blade_1_3": [
+      318751886
+    ],
+    "fan_hub_0": [
+      318751920
+    ],
+    "fan_hub_1": [
+      318751920
+    ],
+    "fan_stem_0": [
+      318751920
+    ],
+    "fan_stem_1": [
+      318751920
+    ],
+    "heritage_front_entry": [
+      318751900
+    ],
+    "heritage_left_window_A": [
+      318751900
+    ],
+    "heritage_left_window_B": [
+      318751900
+    ],
+    "menu_interactive_set_1": [
+      318751888
+    ],
+    "menu_set_2": [
+      318751888
+    ],
+    "menu_set_3": [
+      318751888
+    ],
+    "menu_set_4": [
+      318751888
+    ],
+    "menu_set_5": [
+      318751888
+    ],
+    "menu_set_6": [
+      318751888
+    ],
+    "pendant_cord_0": [
+      318751920
+    ],
+    "pendant_cord_1": [
+      318751920
+    ],
+    "pendant_cord_2": [
+      318751920
+    ],
+    "pendant_diffuser_0": [
+      318751893
+    ],
+    "pendant_diffuser_1": [
+      318751893
+    ],
+    "pendant_diffuser_2": [
+      318751893
+    ],
+    "pendant_rim_0": [
+      318751920
+    ],
+    "pendant_rim_1": [
+      318751920
+    ],
+    "pendant_rim_2": [
+      318751920
+    ],
+    "pendant_shade_0": [
+      318751890
+    ],
+    "pendant_shade_1": [
+      318751890
+    ],
+    "pendant_shade_2": [
+      318751890
+    ],
+    "plant_back_left_leaf": [
+      318751915
+    ],
+    "plant_back_left_leaf.001": [
+      318751892
+    ],
+    "plant_back_left_leaf.002": [
+      318751892
+    ],
+    "plant_back_left_leaf.003": [
+      318751892
+    ],
+    "plant_back_left_leaf.004": [
+      318751915
+    ],
+    "plant_back_left_leaf.005": [
+      318751892
+    ],
+    "plant_back_left_leaf.006": [
+      318751892
+    ],
+    "plant_back_left_leaf.007": [
+      318751892
+    ],
+    "plant_back_left_leaf.008": [
+      318751915
+    ],
+    "plant_back_left_leaf.009": [
+      318751892
+    ],
+    "plant_back_left_leaf.010": [
+      318751892
+    ],
+    "plant_back_left_leaf.011": [
+      318751892
+    ],
+    "plant_back_left_leaf.012": [
+      318751915
+    ],
+    "plant_back_left_leaf.013": [
+      318751892
+    ],
+    "plant_back_left_leaf.014": [
+      318751892
+    ],
+    "plant_back_left_leaf.015": [
+      318751892
+    ],
+    "plant_back_left_leaf.016": [
+      318751915
+    ],
+    "plant_back_left_leaf.017": [
+      318751892
+    ],
+    "plant_back_left_leaf.018": [
+      318751892
+    ],
+    "plant_back_left_leaf.019": [
+      318751892
+    ],
+    "plant_back_left_leaf.020": [
+      318751915
+    ],
+    "plant_back_left_leaf.021": [
+      318751892
+    ],
+    "plant_back_left_leaf.022": [
+      318751892
+    ],
+    "plant_back_left_leaf.023": [
+      318751892
+    ],
+    "plant_back_left_leaf.024": [
+      318751915
+    ],
+    "plant_back_left_leaf.025": [
+      318751892
+    ],
+    "plant_back_left_leaf.026": [
+      318751892
+    ],
+    "plant_back_left_leaf.027": [
+      318751892
+    ],
+    "plant_back_left_pot": [
+      318751890
+    ],
+    "plant_back_left_soil": [
+      318751895
+    ],
+    "plant_back_left_stem": [
+      318751892
+    ],
+    "plant_back_left_stem.001": [
+      318751892
+    ],
+    "plant_back_left_stem.002": [
+      318751892
+    ],
+    "plant_back_left_stem.003": [
+      318751892
+    ],
+    "plant_back_left_stem.004": [
+      318751892
+    ],
+    "plant_back_left_stem.005": [
+      318751892
+    ],
+    "plant_back_left_stem.006": [
+      318751892
+    ],
+    "plant_back_left_stem.007": [
+      318751892
+    ],
+    "plant_back_left_stem.008": [
+      318751892
+    ],
+    "plant_back_left_stem.009": [
+      318751892
+    ],
+    "plant_back_left_stem.010": [
+      318751892
+    ],
+    "plant_back_left_stem.011": [
+      318751892
+    ],
+    "plant_back_left_stem.012": [
+      318751892
+    ],
+    "plant_back_left_stem.013": [
+      318751892
+    ],
+    "plant_back_left_stem.014": [
+      318751892
+    ],
+    "plant_back_left_stem.015": [
+      318751892
+    ],
+    "plant_back_left_stem.016": [
+      318751892
+    ],
+    "plant_back_left_stem.017": [
+      318751892
+    ],
+    "plant_back_left_stem.018": [
+      318751892
+    ],
+    "plant_back_left_stem.019": [
+      318751892
+    ],
+    "plant_back_left_stem.020": [
+      318751892
+    ],
+    "plant_back_left_stem.021": [
+      318751892
+    ],
+    "plant_back_left_stem.022": [
+      318751892
+    ],
+    "plant_back_left_stem.023": [
+      318751892
+    ],
+    "plant_back_left_stem.024": [
+      318751892
+    ],
+    "plant_back_left_stem.025": [
+      318751892
+    ],
+    "plant_back_left_stem.026": [
+      318751892
+    ],
+    "plant_back_left_stem.027": [
+      318751892
+    ],
+    "plant_back_right_leaf": [
+      318751915
+    ],
+    "plant_back_right_leaf.001": [
+      318751892
+    ],
+    "plant_back_right_leaf.002": [
+      318751892
+    ],
+    "plant_back_right_leaf.003": [
+      318751892
+    ],
+    "plant_back_right_leaf.004": [
+      318751915
+    ],
+    "plant_back_right_leaf.005": [
+      318751892
+    ],
+    "plant_back_right_leaf.006": [
+      318751892
+    ],
+    "plant_back_right_leaf.007": [
+      318751892
+    ],
+    "plant_back_right_leaf.008": [
+      318751915
+    ],
+    "plant_back_right_leaf.009": [
+      318751892
+    ],
+    "plant_back_right_leaf.010": [
+      318751892
+    ],
+    "plant_back_right_leaf.011": [
+      318751892
+    ],
+    "plant_back_right_leaf.012": [
+      318751915
+    ],
+    "plant_back_right_leaf.013": [
+      318751892
+    ],
+    "plant_back_right_leaf.014": [
+      318751892
+    ],
+    "plant_back_right_leaf.015": [
+      318751892
+    ],
+    "plant_back_right_leaf.016": [
+      318751915
+    ],
+    "plant_back_right_leaf.017": [
+      318751892
+    ],
+    "plant_back_right_leaf.018": [
+      318751892
+    ],
+    "plant_back_right_leaf.019": [
+      318751892
+    ],
+    "plant_back_right_leaf.020": [
+      318751915
+    ],
+    "plant_back_right_leaf.021": [
+      318751892
+    ],
+    "plant_back_right_leaf.022": [
+      318751892
+    ],
+    "plant_back_right_leaf.023": [
+      318751892
+    ],
+    "plant_back_right_leaf.024": [
+      318751915
+    ],
+    "plant_back_right_leaf.025": [
+      318751892
+    ],
+    "plant_back_right_leaf.026": [
+      318751892
+    ],
+    "plant_back_right_leaf.027": [
+      318751892
+    ],
+    "plant_back_right_pot": [
+      318751890
+    ],
+    "plant_back_right_soil": [
+      318751895
+    ],
+    "plant_back_right_stem": [
+      318751892
+    ],
+    "plant_back_right_stem.001": [
+      318751892
+    ],
+    "plant_back_right_stem.002": [
+      318751892
+    ],
+    "plant_back_right_stem.003": [
+      318751892
+    ],
+    "plant_back_right_stem.004": [
+      318751892
+    ],
+    "plant_back_right_stem.005": [
+      318751892
+    ],
+    "plant_back_right_stem.006": [
+      318751892
+    ],
+    "plant_back_right_stem.007": [
+      318751892
+    ],
+    "plant_back_right_stem.008": [
+      318751892
+    ],
+    "plant_back_right_stem.009": [
+      318751892
+    ],
+    "plant_back_right_stem.010": [
+      318751892
+    ],
+    "plant_back_right_stem.011": [
+      318751892
+    ],
+    "plant_back_right_stem.012": [
+      318751892
+    ],
+    "plant_back_right_stem.013": [
+      318751892
+    ],
+    "plant_back_right_stem.014": [
+      318751892
+    ],
+    "plant_back_right_stem.015": [
+      318751892
+    ],
+    "plant_back_right_stem.016": [
+      318751892
+    ],
+    "plant_back_right_stem.017": [
+      318751892
+    ],
+    "plant_back_right_stem.018": [
+      318751892
+    ],
+    "plant_back_right_stem.019": [
+      318751892
+    ],
+    "plant_back_right_stem.020": [
+      318751892
+    ],
+    "plant_back_right_stem.021": [
+      318751892
+    ],
+    "plant_back_right_stem.022": [
+      318751892
+    ],
+    "plant_back_right_stem.023": [
+      318751892
+    ],
+    "plant_back_right_stem.024": [
+      318751892
+    ],
+    "plant_back_right_stem.025": [
+      318751892
+    ],
+    "plant_back_right_stem.026": [
+      318751892
+    ],
+    "plant_back_right_stem.027": [
+      318751892
+    ],
+    "plant_front_right_leaf": [
+      318751915
+    ],
+    "plant_front_right_leaf.001": [
+      318751892
+    ],
+    "plant_front_right_leaf.002": [
+      318751892
+    ],
+    "plant_front_right_leaf.003": [
+      318751892
+    ],
+    "plant_front_right_leaf.004": [
+      318751915
+    ],
+    "plant_front_right_leaf.005": [
+      318751892
+    ],
+    "plant_front_right_leaf.006": [
+      318751892
+    ],
+    "plant_front_right_leaf.007": [
+      318751892
+    ],
+    "plant_front_right_leaf.008": [
+      318751915
+    ],
+    "plant_front_right_leaf.009": [
+      318751892
+    ],
+    "plant_front_right_leaf.010": [
+      318751892
+    ],
+    "plant_front_right_leaf.011": [
+      318751892
+    ],
+    "plant_front_right_leaf.012": [
+      318751915
+    ],
+    "plant_front_right_leaf.013": [
+      318751892
+    ],
+    "plant_front_right_leaf.014": [
+      318751892
+    ],
+    "plant_front_right_leaf.015": [
+      318751892
+    ],
+    "plant_front_right_leaf.016": [
+      318751915
+    ],
+    "plant_front_right_leaf.017": [
+      318751892
+    ],
+    "plant_front_right_leaf.018": [
+      318751892
+    ],
+    "plant_front_right_leaf.019": [
+      318751892
+    ],
+    "plant_front_right_leaf.020": [
+      318751915
+    ],
+    "plant_front_right_leaf.021": [
+      318751892
+    ],
+    "plant_front_right_leaf.022": [
+      318751892
+    ],
+    "plant_front_right_leaf.023": [
+      318751892
+    ],
+    "plant_front_right_leaf.024": [
+      318751915
+    ],
+    "plant_front_right_leaf.025": [
+      318751892
+    ],
+    "plant_front_right_leaf.026": [
+      318751892
+    ],
+    "plant_front_right_leaf.027": [
+      318751892
+    ],
+    "plant_front_right_pot": [
+      318751890
+    ],
+    "plant_front_right_soil": [
+      318751895
+    ],
+    "plant_front_right_stem": [
+      318751892
+    ],
+    "plant_front_right_stem.001": [
+      318751892
+    ],
+    "plant_front_right_stem.002": [
+      318751892
+    ],
+    "plant_front_right_stem.003": [
+      318751892
+    ],
+    "plant_front_right_stem.004": [
+      318751892
+    ],
+    "plant_front_right_stem.005": [
+      318751892
+    ],
+    "plant_front_right_stem.006": [
+      318751892
+    ],
+    "plant_front_right_stem.007": [
+      318751892
+    ],
+    "plant_front_right_stem.008": [
+      318751892
+    ],
+    "plant_front_right_stem.009": [
+      318751892
+    ],
+    "plant_front_right_stem.010": [
+      318751892
+    ],
+    "plant_front_right_stem.011": [
+      318751892
+    ],
+    "plant_front_right_stem.012": [
+      318751892
+    ],
+    "plant_front_right_stem.013": [
+      318751892
+    ],
+    "plant_front_right_stem.014": [
+      318751892
+    ],
+    "plant_front_right_stem.015": [
+      318751892
+    ],
+    "plant_front_right_stem.016": [
+      318751892
+    ],
+    "plant_front_right_stem.017": [
+      318751892
+    ],
+    "plant_front_right_stem.018": [
+      318751892
+    ],
+    "plant_front_right_stem.019": [
+      318751892
+    ],
+    "plant_front_right_stem.020": [
+      318751892
+    ],
+    "plant_front_right_stem.021": [
+      318751892
+    ],
+    "plant_front_right_stem.022": [
+      318751892
+    ],
+    "plant_front_right_stem.023": [
+      318751892
+    ],
+    "plant_front_right_stem.024": [
+      318751892
+    ],
+    "plant_front_right_stem.025": [
+      318751892
+    ],
+    "plant_front_right_stem.026": [
+      318751892
+    ],
+    "plant_front_right_stem.027": [
+      318751892
+    ],
+    "right_baseboard": [
+      318751886
+    ],
+    "right_chair_rail": [
+      318751886
+    ],
+    "right_wall_art_1": [
+      318751894
+    ],
+    "right_wall_art_2": [
+      318751894
+    ],
+    "right_wall_column": [
+      318751886
+    ],
+    "right_wall_column.001": [
+      318751886
+    ],
+    "right_wall_column.002": [
+      318751886
+    ],
+    "right_wall_column.003": [
+      318751886
+    ],
+    "right_wall_column.004": [
+      318751886
+    ],
+    "shop_sign_board": [
+      318751886
+    ],
+    "shop_sign_lettering": [
+      318751920
+    ],
+    "table_set_1": [
+      318751897
+    ],
+    "table_set_2": [
+      318751897
+    ],
+    "table_set_3": [
+      318751897
+    ],
+    "table_set_4": [
+      318751897
+    ],
+    "table_set_5": [
+      318751897
+    ],
+    "table_set_6": [
+      318751897
+    ],
+    "tea_cabinet_back": [
+      318751886
+    ],
+    "tea_cabinet_base": [
+      318751886
+    ],
+    "tea_cabinet_counter": [
+      318751886
+    ],
+    "tea_cabinet_shelf": [
+      318751886
+    ],
+    "tea_cabinet_shelf.001": [
+      318751886
+    ],
+    "tea_cabinet_shelf.002": [
+      318751886
+    ],
+    "tea_cabinet_shelf.003": [
+      318751886
+    ],
+    "tea_cabinet_shelf.004": [
+      318751886
+    ],
+    "tea_cabinet_side": [
+      318751886
+    ],
+    "tea_cabinet_side.001": [
+      318751886
+    ],
+    "tea_canister_0_0": [
+      318751920
+    ],
+    "tea_canister_0_1": [
+      318751890
+    ],
+    "tea_canister_0_2": [
+      318751890
+    ],
+    "tea_canister_0_3": [
+      318751920
+    ],
+    "tea_canister_0_4": [
+      318751890
+    ],
+    "tea_canister_0_5": [
+      318751890
+    ],
+    "tea_canister_0_6": [
+      318751920
+    ],
+    "tea_canister_0_7": [
+      318751890
+    ],
+    "tea_canister_1_0": [
+      318751890
+    ],
+    "tea_canister_1_1": [
+      318751890
+    ],
+    "tea_canister_1_2": [
+      318751920
+    ],
+    "tea_canister_1_3": [
+      318751890
+    ],
+    "tea_canister_1_4": [
+      318751890
+    ],
+    "tea_canister_1_5": [
+      318751920
+    ],
+    "tea_canister_1_6": [
+      318751890
+    ],
+    "tea_canister_1_7": [
+      318751890
+    ],
+    "tea_canister_2_0": [
+      318751890
+    ],
+    "tea_canister_2_1": [
+      318751920
+    ],
+    "tea_canister_2_2": [
+      318751890
+    ],
+    "tea_canister_2_3": [
+      318751890
+    ],
+    "tea_canister_2_4": [
+      318751920
+    ],
+    "tea_canister_2_5": [
+      318751890
+    ],
+    "tea_canister_2_6": [
+      318751890
+    ],
+    "tea_canister_2_7": [
+      318751920
+    ],
+    "tea_canister_3_0": [
+      318751920
+    ],
+    "tea_canister_3_1": [
+      318751890
+    ],
+    "tea_canister_3_2": [
+      318751890
+    ],
+    "tea_canister_3_3": [
+      318751920
+    ],
+    "tea_canister_3_4": [
+      318751890
+    ],
+    "tea_canister_3_5": [
+      318751890
+    ],
+    "tea_canister_3_6": [
+      318751920
+    ],
+    "tea_canister_3_7": [
+      318751890
+    ],
+    "tea_canister_lid_0_0": [
+      318751886
+    ],
+    "tea_canister_lid_0_1": [
+      318751886
+    ],
+    "tea_canister_lid_0_2": [
+      318751886
+    ],
+    "tea_canister_lid_0_3": [
+      318751886
+    ],
+    "tea_canister_lid_0_4": [
+      318751886
+    ],
+    "tea_canister_lid_0_5": [
+      318751886
+    ],
+    "tea_canister_lid_0_6": [
+      318751886
+    ],
+    "tea_canister_lid_0_7": [
+      318751886
+    ],
+    "tea_canister_lid_1_0": [
+      318751886
+    ],
+    "tea_canister_lid_1_1": [
+      318751886
+    ],
+    "tea_canister_lid_1_2": [
+      318751886
+    ],
+    "tea_canister_lid_1_3": [
+      318751886
+    ],
+    "tea_canister_lid_1_4": [
+      318751886
+    ],
+    "tea_canister_lid_1_5": [
+      318751886
+    ],
+    "tea_canister_lid_1_6": [
+      318751886
+    ],
+    "tea_canister_lid_1_7": [
+      318751886
+    ],
+    "tea_canister_lid_2_0": [
+      318751886
+    ],
+    "tea_canister_lid_2_1": [
+      318751886
+    ],
+    "tea_canister_lid_2_2": [
+      318751886
+    ],
+    "tea_canister_lid_2_3": [
+      318751886
+    ],
+    "tea_canister_lid_2_4": [
+      318751886
+    ],
+    "tea_canister_lid_2_5": [
+      318751886
+    ],
+    "tea_canister_lid_2_6": [
+      318751886
+    ],
+    "tea_canister_lid_2_7": [
+      318751886
+    ],
+    "tea_canister_lid_3_0": [
+      318751886
+    ],
+    "tea_canister_lid_3_1": [
+      318751886
+    ],
+    "tea_canister_lid_3_2": [
+      318751886
+    ],
+    "tea_canister_lid_3_3": [
+      318751886
+    ],
+    "tea_canister_lid_3_4": [
+      318751886
+    ],
+    "tea_canister_lid_3_5": [
+      318751886
+    ],
+    "tea_canister_lid_3_6": [
+      318751886
+    ],
+    "tea_canister_lid_3_7": [
+      318751886
+    ],
+    "tea_cup_1_0": [
+      318751890
+    ],
+    "tea_cup_1_1": [
+      318751890
+    ],
+    "tea_cup_2_0": [
+      318751890
+    ],
+    "tea_cup_2_1": [
+      318751890
+    ],
+    "tea_cup_3_0": [
+      318751890
+    ],
+    "tea_cup_3_1": [
+      318751890
+    ],
+    "tea_cup_4_0": [
+      318751890
+    ],
+    "tea_cup_4_1": [
+      318751890
+    ],
+    "tea_cup_5_0": [
+      318751890
+    ],
+    "tea_cup_5_1": [
+      318751890
+    ],
+    "tea_cup_6_0": [
+      318751890
+    ],
+    "tea_cup_6_1": [
+      318751890
+    ],
+    "tea_liquor_1_0": [
+      318751896
+    ],
+    "tea_liquor_1_1": [
+      318751896
+    ],
+    "tea_liquor_2_0": [
+      318751896
+    ],
+    "tea_liquor_2_1": [
+      318751896
+    ],
+    "tea_liquor_3_0": [
+      318751896
+    ],
+    "tea_liquor_3_1": [
+      318751896
+    ],
+    "tea_liquor_4_0": [
+      318751896
+    ],
+    "tea_liquor_4_1": [
+      318751896
+    ],
+    "tea_liquor_5_0": [
+      318751896
+    ],
+    "tea_liquor_5_1": [
+      318751896
+    ],
+    "tea_liquor_6_0": [
+      318751896
+    ],
+    "tea_liquor_6_1": [
+      318751896
+    ],
+    "tea_tray_1": [
+      318751886
+    ],
+    "tea_tray_2": [
+      318751886
+    ],
+    "tea_tray_3": [
+      318751886
+    ],
+    "tea_tray_4": [
+      318751886
+    ],
+    "tea_tray_5": [
+      318751886
+    ],
+    "tea_tray_6": [
+      318751886
+    ],
+    "teapot_body_1": [
+      318751890
+    ],
+    "teapot_body_2": [
+      318751890
+    ],
+    "teapot_body_3": [
+      318751890
+    ],
+    "teapot_body_4": [
+      318751890
+    ],
+    "teapot_body_5": [
+      318751890
+    ],
+    "teapot_body_6": [
+      318751890
+    ],
+    "teapot_handle_1": [
+      318751890
+    ],
+    "teapot_handle_2": [
+      318751890
+    ],
+    "teapot_handle_3": [
+      318751890
+    ],
+    "teapot_handle_4": [
+      318751890
+    ],
+    "teapot_handle_5": [
+      318751890
+    ],
+    "teapot_handle_6": [
+      318751890
+    ],
+    "teapot_knob_1": [
+      318751920
+    ],
+    "teapot_knob_2": [
+      318751920
+    ],
+    "teapot_knob_3": [
+      318751920
+    ],
+    "teapot_knob_4": [
+      318751920
+    ],
+    "teapot_knob_5": [
+      318751920
+    ],
+    "teapot_knob_6": [
+      318751920
+    ],
+    "teapot_lid_1": [
+      318751890
+    ],
+    "teapot_lid_2": [
+      318751890
+    ],
+    "teapot_lid_3": [
+      318751890
+    ],
+    "teapot_lid_4": [
+      318751890
+    ],
+    "teapot_lid_5": [
+      318751890
+    ],
+    "teapot_lid_6": [
+      318751890
+    ],
+    "teapot_spout_1": [
+      318751890
+    ],
+    "teapot_spout_2": [
+      318751890
+    ],
+    "teapot_spout_3": [
+      318751890
+    ],
+    "teapot_spout_4": [
+      318751890
+    ],
+    "teapot_spout_5": [
+      318751890
+    ],
+    "teapot_spout_6": [
+      318751890
+    ]
+  },
+  "foods": [
+    [
+      318752492
+    ],
+    [
+      318752502
+    ],
+    [
+      318752533
+    ],
+    [
+      318752543
+    ],
+    [
+      318752591
+    ],
+    [
+      318752926
+    ]
+  ]
+}

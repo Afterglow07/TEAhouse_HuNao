@@ -1,0 +1,73 @@
+#explore-panel[hidden] { display:none; }
+#explore-panel { position:fixed; inset:18px; z-index:45; display:flex; flex-direction:column; max-width:1240px; margin:auto; background:#f3ead5; color:#26362d; box-shadow:0 18px 60px rgba(12,25,18,.38); }
+#explore-panel * { box-sizing:border-box; }
+#explore-panel ::selection { background:#c7d5bf; color:#203c2d; }
+#explore-panel button, #explore-panel input { font:inherit; }
+#explore-panel button { min-height:42px; border:1px solid #a9ae93; border-radius:3px; padding:9px 14px; color:#2b503b; background:transparent; cursor:pointer; }
+#explore-panel button:hover { background:#e1e5d2; }
+#explore-panel button:disabled { opacity:.6; cursor:default; }
+#explore-panel :is(button,input,a):focus-visible { outline:3px solid #94632f; outline-offset:3px; }
+#explore-panel a { color:#2b503b; text-underline-offset:4px; }
+.explore-head { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:20px 28px 16px; border-bottom:1px solid #c9c1a6; }
+.explore-head h2 { margin:0; font:clamp(23px,2.6vw,34px)/1.3 SimSun,serif; }
+.explore-head p { margin:6px 0 0; font-size:13px; line-height:1.6; color:#4c5c4d; }
+.explore-body { flex:1; min-height:0; display:grid; grid-template-columns:minmax(0,1.6fr) minmax(310px,1fr); overflow:hidden; }
+.explore-visual { padding:22px 26px; min-width:0; overflow:auto; }
+.explore-mode-labels { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; font-size:16px; font-weight:600; }
+.explore-stage { position:relative; height:clamp(220px,40vh,380px); overflow:hidden; background:#c9c1a6; --split:50%; }
+.explore-stage img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
+.explore-stage .explore-image-menu { clip-path:inset(0 calc(100% - var(--split)) 0 0); }
+.explore-divider { position:absolute; top:0; bottom:0; left:var(--split); width:2px; background:#fff8e6; pointer-events:none; }
+.explore-divider::after { content:'拖动'; position:absolute; top:50%; left:1px; transform:translate(-50%,-50%); padding:13px 8px; background:#f3ead5; color:#26362d; border:1px solid #798369; border-radius:3px; writing-mode:vertical-rl; font-size:13px; letter-spacing:3px; }
+.explore-stage input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize; touch-action:pan-y; }
+.explore-stage:focus-within { outline:3px solid #94632f; outline-offset:3px; }
+.explore-visual figcaption { margin-top:10px; font-size:12px; line-height:1.65; color:#52604f; }
+.explore-visual figure { margin:0; }
+.explore-step-label { display:flex; justify-content:space-between; gap:16px; margin:13px 0 0; font-size:13px; line-height:1.6; }
+.explore-step-label span { flex:1; }
+.explore-step-label span:last-child { text-align:right; }
+.explore-try { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+.explore-reading { border-left:1px solid #c9c1a6; display:flex; flex-direction:column; min-width:0; min-height:0; overflow:auto; }
+.explore-tabs { position:sticky; top:0; z-index:2; background:#f3ead5; display:flex; flex-wrap:wrap; gap:0; padding:12px 18px 0; border-bottom:1px solid #c9c1a6; }
+#explore-panel .explore-tabs button { font-size:13px; padding:10px 8px; border:0; border-radius:0; border-bottom:2px solid transparent; }
+#explore-panel .explore-tabs [aria-selected=true] { border-bottom-color:#2b503b; font-weight:700; }
+.explore-copy { padding:20px 24px; font-size:14px; line-height:1.85; flex:1; scroll-margin-top:60px; }
+.explore-copy h3 { font:23px/1.4 SimSun,serif; margin:0 0 12px; }
+.explore-copy h4 { font-size:15px; margin:23px 0 6px; }
+.explore-copy p { margin:0 0 13px; }
+.explore-copy ul { padding-left:20px; margin:8px 0 16px; }
+.explore-copy .explore-muted { color:#52604f; font-size:12px; }
+.explore-differences { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 17px; }
+#explore-panel .explore-differences button { padding:7px 10px; min-height:38px; font-size:13px; }
+#explore-panel .explore-differences [aria-pressed=true] { color:#f9f1dd; background:#2b503b; border-color:#2b503b; }
+.explore-questions { border-top:1px solid #c9c1a6; margin-top:22px; padding-top:16px; }
+.explore-questions label { display:block; font-weight:600; margin-bottom:8px; }
+.explore-question-row { display:flex; gap:8px; }
+.explore-question-row input { min-width:0; width:100%; border:1px solid #9dA58d; padding:9px; background:#fff9ea; color:#26362d; border-radius:2px; font-size:14px; }
+.explore-question-row input::placeholder { color:#64705e; }
+#explore-panel .explore-question-row button { white-space:nowrap; padding:8px 11px; font-size:13px; }
+.explore-foot { border-top:1px solid #c9c1a6; padding:12px 26px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.explore-foot p { margin:0; font-size:12px; line-height:1.6; }
+#explore-panel .explore-primary { color:#f9f1dd; background:#2b503b; border-color:#2b503b; }
+#explore-panel .explore-primary:hover { background:#3c6249; }
+.explore-notes { padding:0; list-style:none; }
+.explore-notes li { padding:12px 0; border-bottom:1px solid #c9c1a6; overflow-wrap:anywhere; }
+.explore-notes small { display:block; color:#52604f; }
+#explore-record-text label { display:block; margin:14px 0 6px; font-size:13px; }
+#explore-record { display:block; width:100%; resize:vertical; padding:10px; border:1px solid #9da58d; background:#fff9ea; color:#26362d; font:13px/1.7 "Microsoft YaHei",sans-serif; }
+#explore-panel ::-webkit-scrollbar { width:8px; height:8px; }
+#explore-panel ::-webkit-scrollbar-thumb { background:#9ca88e; }
+@media(max-width:800px) {
+  #explore-panel { inset:8px; }
+  .explore-head { padding:14px 16px; gap:10px; }
+  .explore-head button { flex-shrink:0; }
+  .explore-body { display:block; overflow:auto; }
+  .explore-visual { padding:16px; overflow:visible; }
+  .explore-reading { border-left:0; border-top:1px solid #c9c1a6; overflow:visible; }
+  .explore-copy { padding:18px 16px; }
+  .explore-tabs { padding:6px 8px 0; }
+  .explore-foot { padding:10px 14px; gap:8px; }
+  .explore-foot p { max-width:56%; }
+  .explore-mode-labels { font-size:14px; }
+  .explore-stage { height:auto; aspect-ratio:16/11; }
+}

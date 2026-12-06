@@ -1,0 +1,97 @@
+{
+  "fiveIndependentPositions": true,
+  "noBasketsOverPlates": true,
+  "basketOnlyStacks": true,
+  "menuStaysOffTable": true,
+  "menuCanBeHeldAgain": true,
+  "capacityDoesNotLoseFoodOrStock": true,
+  "withinTableEdge": true,
+  "separateFootprints": true,
+  "dishes": [
+    {
+      "index": 7,
+      "id": "73707a7f-9127-4875-a9ac-e264c4b5515b",
+      "source": "trolley",
+      "container": "plate",
+      "height": 0.049098558723926544,
+      "slot": 0,
+      "level": 0,
+      "position": [
+        -0.030000004917383194,
+        0.7769970893859863,
+        0.6700000166893005
+      ]
+    },
+    {
+      "index": 0,
+      "id": "ab0339e0-0f6d-4696-8768-0a770420373a",
+      "source": "trolley",
+      "container": "steamer",
+      "height": 0.095,
+      "slot": 1,
+      "level": 0,
+      "position": [
+        0.23999999463558197,
+        0.7769970893859863,
+        0.75
+      ]
+    },
+    {
+      "index": 0,
+      "id": "47e96229-d8e7-4cbb-91c2-a93f78a42e7d",
+      "source": "trolley",
+      "container": "steamer",
+      "height": 0.095,
+      "slot": 2,
+      "level": 0,
+      "position": [
+        0.5099999904632568,
+        0.7769970893859863,
+        0.6700000166893005
+      ]
+    },
+    {
+      "index": 0,
+      "id": "c766cf2b-6b82-44b7-94ad-b862fd40a2b0",
+      "source": "trolley",
+      "container": "steamer",
+      "height": 0.095,
+      "slot": 3,
+      "level": 0,
+      "position": [
+        -0.06000000610947609,
+        0.7769970893859863,
+        0.3700000047683716
+      ]
+    },
+    {
+      "index": 0,
+      "id": "db347fb6-63b7-46a4-bc2c-c48225b81174",
+      "source": "trolley",
+      "container": "steamer",
+      "height": 0.095,
+      "slot": 4,
+      "level": 0,
+      "position": [
+        0.5400000214576721,
+        0.7769970893859863,
+        0.3700000047683716
+      ]
+    },
+    {
+      "index": 0,
+      "id": "6f5c992c-6461-4051-ad99-347d31704caa",
+      "source": "trolley",
+      "container": "steamer",
+      "height": 0.095,
+      "slot": 1,
+      "level": 1,
+      "position": [
+        0.23999999463558197,
+        0.8759970664978027,
+        0.75
+      ]
+    }
+  ],
+  "errors": []
+}

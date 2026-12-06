@@ -1,0 +1,19 @@
+{
+  "floorCount": 1,
+  "node": "architecture_floor",
+  "size": [
+    7.100000142999999,
+    8.900000095
+  ],
+  "tiling": [
+    5,
+    5
+  ],
+  "texture": true,
+  "chairMarkers": 1,
+  "tableMarkers": 1,
+  "unseen": 0,
+  "errors": [],
+  "walkPass": true,
+  "knowledgePass": true
+}

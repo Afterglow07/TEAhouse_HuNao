@@ -1,0 +1,68 @@
+{
+  "design": {
+    "windowBays": 3,
+    "windowLeaves": 6,
+    "width": 6,
+    "depth": 4,
+    "signFace": "+Z",
+    "status": "结构校准稿"
+  },
+  "views": [
+    {
+      "view": "full",
+      "windowLeaves": 6,
+      "windowBays": 3,
+      "signFace": "+Z",
+      "camera": [
+        8,
+        6.2,
+        9
+      ]
+    },
+    {
+      "view": "front",
+      "windowLeaves": 6,
+      "windowBays": 3,
+      "signFace": "+Z",
+      "camera": [
+        0,
+        1.48,
+        12
+      ]
+    },
+    {
+      "view": "back",
+      "windowLeaves": 6,
+      "windowBays": 3,
+      "signFace": "+Z",
+      "camera": [
+        0,
+        1.48,
+        -12
+      ]
+    },
+    {
+      "view": "left",
+      "windowLeaves": 6,
+      "windowBays": 3,
+      "signFace": "+Z",
+      "camera": [
+        -12,
+        1.48,
+        0
+      ]
+    },
+    {
+      "view": "right",
+      "windowLeaves": 6,
+      "windowBays": 3,
+      "signFace": "+Z",
+      "camera": [
+        12,
+        1.48,
+        0
+      ]
+    }
+  ],
+  "errors": []
+}

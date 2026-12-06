@@ -1,0 +1,21 @@
+{
+  "model": "Qwen3-TTS-12Hz-0.6B-Base",
+  "kind": "clone",
+  "text": "还想聊？留给下一位茶客。",
+  "instruct": null,
+  "reference_audio": "D:\\交大\\传播 大一\\知乎黑客松\\output\\teahouse-promo-v1\\audio\\voice-reference.wav",
+  "reference_text": "第一次来广东饮早茶。今天，体验一下本地人的生活。",
+  "seed": 20261206,
+  "max_new_tokens": 450,
+  "audio_path": "D:\\交大\\传播 大一\\知乎黑客松\\output\\teahouse-promo-v1\\audio\\voice-17.wav",
+  "sample_rate": 24000,
+  "duration_seconds": 2.64,
+  "elapsed_seconds_including_load": 10.5,
+  "peak": 0.28515625,
+  "rms": 0.05031513422727585,
+  "gpu_peak_allocated_mib": 4161.5,
+  "device": "cuda:0",
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "quality_status": "generated_for_listening; not human-approved or ASR-verified"
+}

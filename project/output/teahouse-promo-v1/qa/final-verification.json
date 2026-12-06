@@ -1,0 +1,27 @@
+{
+  "file": "D:\\交大\\传播 大一\\知乎黑客松\\output\\teahouse-promo-v1\\胡闹茶楼_60秒宣传片_v1.mp4",
+  "bytes": 13628978,
+  "duration": 60.0,
+  "video_frames_decoded": 1800,
+  "last_video_pts": 59.96666666666667,
+  "width": 1920,
+  "height": 1080,
+  "audio_codec": "aac",
+  "audio_rate": 48000,
+  "audio_samples_decoded": 2880000,
+  "black_sample_times": [],
+  "sha256": "aa54ff29a45e1cd803f6ee718dd5654b458f02b95aab9d0a16366fd2a1028e43",
+  "visual_review": "23 representative time points viewed; revised scenery crops and missing glyph checked. Full playback is not inferred from contact sheets.",
+  "audio_review": "ASR transcript checked; subjective listening not completed by assistant.",
+  "browser_playback": {
+    "media_error": false,
+    "readyState": 4,
+    "videoWidth": 1920,
+    "subjective_listening": false,
+    "beginning_played": true,
+    "middle_played": true,
+    "ended": true,
+    "end_played": true,
+    "duration": 60
+  }
+}

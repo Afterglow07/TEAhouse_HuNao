@@ -1,0 +1,104 @@
+[
+  {
+    "id": "har-gow",
+    "name": "水晶虾饺",
+    "file": "水晶虾饺-单件建模参考-v1.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentPixels": 1097239,
+    "opaquePixels": 463083,
+    "source": "<USER_HOME>\\.codex\\generated_images\\01a226c6-a626-79c2-b7fd-b4a0ef89acb7\\exec-e2a9d4ba-caaf-401a-928c-7d712bbae29a.png"
+  },
+  {
+    "id": "siu-mai",
+    "name": "干蒸烧卖",
+    "file": "干蒸烧卖-单件建模参考-v1.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentPixels": 1044038,
+    "opaquePixels": 515166,
+    "source": "<USER_HOME>\\.codex\\generated_images\\01a226c6-a626-79c2-b7fd-b4a0ef89acb7\\exec-35479c53-4793-46a9-9a16-16a5fa84b461.png"
+  },
+  {
+    "id": "char-siu-bao",
+    "name": "蜜汁叉烧包",
+    "file": "蜜汁叉烧包-单件建模参考-v1.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentPixels": 927583,
+    "opaquePixels": 628451,
+    "source": "<USER_HOME>\\.codex\\generated_images\\01a226c6-a626-79c2-b7fd-b4a0ef89acb7\\exec-4f443acc-ad2c-4f20-a462-98bd8390a3a6.png"
+  },
+  {
+    "id": "cheung-fun",
+    "name": "鲜虾肠粉",
+    "file": "鲜虾肠粉-单件建模参考-v1.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentPixels": 1002018,
+    "opaquePixels": 556754,
+    "source": "<USER_HOME>\\.codex\\generated_images\\01a226c6-a626-79c2-b7fd-b4a0ef89acb7\\exec-0a5555e0-060b-49a2-9793-9e59cd34c133.png"
+  },
+  {
+    "id": "turnip-cake",
+    "name": "香煎萝卜糕",
+    "file": "香煎萝卜糕-单件建模参考-v1.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentPixels": 976628,
+    "opaquePixels": 576822,
+    "source": "<USER_HOME>\\.codex\\generated_images\\01a226c6-a626-79c2-b7fd-b4a0ef89acb7\\exec-5345c6df-8097-43b1-812a-a3f20e21cd37.png"
+  },
+  {
+    "id": "egg-tart",
+    "name": "酥皮蛋挞",
+    "file": "酥皮蛋挞-单件建模参考-v1.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentPixels": 862763,
+    "opaquePixels": 693488,
+    "source": "<USER_HOME>\\.codex\\generated_images\\01a226c6-a626-79c2-b7fd-b4a0ef89acb7\\exec-1418511e-de8d-4be0-bff1-7db70515d3b0.png"
+  }
+]

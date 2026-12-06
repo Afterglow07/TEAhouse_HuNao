@@ -1,0 +1,33 @@
+#menu-panel { background:none; padding:0; pointer-events:none; perspective:none; }
+#menu-panel.show { display:block; }
+#game-book-toolbar { position:absolute; left:50%; bottom:20px; transform:translateX(-50%); width:max-content; max-width:calc(100vw - 32px); display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px; padding:10px 12px; background:#203528eb; color:#f4e7c7; border-radius:4px; pointer-events:auto; }
+#game-book-toolbar button { background:#efe2c4; border:0; color:#263d30; padding:9px 12px; border-radius:2px; font-size:13px; }
+#game-book-toolbar button:disabled { opacity:.4; cursor:default; }
+#game-book-toolbar button[hidden] { display:none; }
+#book-order { background:#f6dc9b !important; font-weight:600; box-shadow:0 0 0 1px #e4be67; }
+#order-experience { position:fixed; bottom:26px; left:50%; transform:translateX(-50%); z-index:16; width:min(640px,calc(100vw - 32px)); background:#f2e9d3; color:#2b3e2e; box-shadow:0 12px 32px #0c160f55; padding:18px 22px; border-radius:4px; }
+#order-experience[hidden] { display:none; }
+#order-experience h2 { margin:0 0 6px; font:24px/1.4 SimSun,serif; }
+#order-experience p { font-size:13px; line-height:1.7; margin:4px 0 12px; }
+#order-experience .trolley-buttons { display:flex; flex-wrap:wrap; gap:9px; }
+#order-experience .trolley-buttons button[hidden] { display:none; }
+#trolley-choices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:12px 0 16px; }
+#trolley-choices[hidden] { display:none; }
+#trolley-choices button { min-width:0; background:transparent; color:#263d30; border:1px solid #b1aa8f; border-radius:3px; padding:7px; font-size:13px; }
+#trolley-choices button[aria-pressed="true"] { background:#d7dec6; border-color:#315c3b; box-shadow:inset 0 0 0 1px #315c3b; }
+#trolley-choices button small { display:block; margin-top:5px; opacity:.7; }
+#trolley-choices button:disabled { opacity:.4; cursor:default; }
+#trolley-experience .trolley-buttons button[hidden] { display:none; }
+#trolley-choices .food-photo { width:100%; max-width:100px; margin:0 auto 5px; }
+#trolley-experience.picking { left:auto; right:18px; bottom:18px; transform:none; width:350px; max-height:90vh; overflow:auto; padding:16px; }
+@media(max-width:700px) { #trolley-experience.picking { left:12px; right:12px; width:auto; max-height:43vh; bottom:12px; } #trolley-choices .food-photo { max-width:72px; } }
+#game-book-status { width:100%; text-align:center; font:15px SimSun,serif; }
+#game-book-hint { position:absolute; top:20px; left:50%; transform:translateX(-50%); margin:0; padding:8px 14px; width:max-content; max-width:calc(100vw - 32px); background:#203528df; color:#f4e7c7; font-size:12px; text-align:center; line-height:1.6; }
+#game-book-source { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:min(440px,90vw); max-height:80vh; overflow:auto; background:#f0e5ca; color:#263d30; padding:24px; box-shadow:0 14px 34px #14241866; pointer-events:auto; border-radius:3px; }
+#game-book-source[hidden] { display:none; }
+#game-book-source h2 { font:25px/1.4 SimSun,serif; margin:0 0 16px; }
+#game-book-source p { font-size:14px; line-height:1.8; }
+#game-book-source a { color:#31583a; text-underline-offset:3px; }
+#game-book-source .source-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+#game-book-source button { background:#2c5038; color:#fff2d6; border:0; padding:10px 12px; border-radius:2px; }
+@media(max-width:600px) { #game-book-toolbar { bottom:12px; gap:7px; } #game-book-hint { top:12px; } #game-book-toolbar button { padding:10px; } }

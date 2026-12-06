@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "home cover remains until explicitly entered",
+    "cover has gentle initial arrival",
+    "title has an entrance animation",
+    "cover settles and stops moving",
+    "click starts distinct loading animation",
+    "loading camera actually moves through room",
+    "entry starts slowly instead of rushing",
+    "entry duration increased to 6.8 seconds",
+    "animation never records discoveries",
+    "animation finishes into normal experience",
+    "walking resumes after loading",
+    "history choice waits behind cover",
+    "skip leads to history choice",
+    "old discovery preserved",
+    "mobile loading and skip fit",
+    "mobile skip restores main guide",
+    "reduced motion can enter without camera animation",
+    "early click shows loader before assets ready",
+    "early click waits for actual scene then enters",
+    "no browser script errors"
+  ],
+  "errors": []
+}

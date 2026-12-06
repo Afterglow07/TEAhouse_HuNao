@@ -1,0 +1,191 @@
+[
+  {
+    "radius": 0.72,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 258
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 207
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 485
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 428
+      }
+    ]
+  },
+  {
+    "radius": 0.76,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 25
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 51
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 138
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 114
+      }
+    ]
+  },
+  {
+    "radius": 0.78,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  },
+  {
+    "radius": 0.8,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  },
+  {
+    "radius": 0.81,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  },
+  {
+    "radius": 0.82,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  },
+  {
+    "radius": 0.83,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  },
+  {
+    "radius": 0.84,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  },
+  {
+    "radius": 0.86,
+    "hits": [
+      {
+        "chair": "chair_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.001_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.002_set_1",
+        "crossingTriangles": 0
+      },
+      {
+        "chair": "chair.003_set_1",
+        "crossingTriangles": 0
+      }
+    ]
+  }
+]

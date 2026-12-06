@@ -1,0 +1,40 @@
+# Local credentials and runtime state
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.pyc
+*.log
+*.sqlite*
+*.db
+**/node_modules/
+**/.next/
+**/.git/
+.venv/
+downloads/
+hunao-assets-*.zip
+# Historical binary assets are restored locally; avoid accidental multi-GB commits.
+*.glb
+*.gltf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.pdf
+*.docx
+*.blend
+!project/output/tea-card-watercolor-v25/deploy-public-v1/**
+
+# These never belong in Git, including inside the runnable snapshot.
+**/__pycache__/
+*.pyc
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+!.env.example

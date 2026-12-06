@@ -1,0 +1,29 @@
+{
+  "source": "D:\\交大\\传播 大一\\知乎黑客松\\Hi3D鸟笼模型.glb",
+  "source_sha256": "4c0c2762fd1a26b3cb57b2c23940384fc5820d41d256d30af74439e338a124a4",
+  "vertices": 1060437,
+  "triangles": 1951754,
+  "meshes": 1,
+  "image_mode": "RGB",
+  "image_size": [
+    8192,
+    8192
+  ],
+  "material_alpha_mode": "OPAQUE",
+  "variants": [
+    {
+      "file": "D:\\交大\\传播 大一\\知乎黑客松\\output\\bird-model-inspection\\鸟笼-黑面清理试修-40.glb",
+      "threshold": 40,
+      "removed_triangles": 133234,
+      "retained_triangles": 1818520,
+      "status": "experimental, needs visual verification; may remove shadowed geometry"
+    },
+    {
+      "file": "D:\\交大\\传播 大一\\知乎黑客松\\output\\bird-model-inspection\\鸟笼-黑面清理试修-65.glb",
+      "threshold": 65,
+      "removed_triangles": 157990,
+      "retained_triangles": 1793764,
+      "status": "experimental, needs visual verification; may remove shadowed geometry"
+    }
+  ]
+}

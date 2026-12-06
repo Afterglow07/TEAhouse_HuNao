@@ -1,0 +1,14 @@
+{
+  "stories": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "tea_questions": {
+    "count": 1,
+    "sha256": "57d05973232019e24945f5bdcf701c9c8a0b1527b5daafc21db0a510c573935d"
+  },
+  "tea_answers": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>胡闹茶楼 · 换张桌子点菜</title>
+<style>
+  :root { --ink:#26362d; --paper:#f3ead5; --green:#2b503b; --line:#c9c1a6; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; overflow:hidden; background:#dfe3df; font-family:"Microsoft YaHei",sans-serif; color:var(--ink); }
+  #app-canvas { display:block; width:100vw; height:100vh; touch-action:none; }
+  #hud { position:fixed; top:18px; left:20px; z-index:10; background:rgba(248,249,246,.9); border:1px solid rgba(43,80,59,.18);
+         border-radius:8px; padding:14px 16px; box-shadow:0 8px 30px rgba(20,35,25,.12); max-width:360px; }
+  #hud h1 { margin:0 0 4px; font:22px/1.2 SimSun,serif; letter-spacing:.08em; }
+  #hud p { margin:0 0 8px; font-size:12px; color:#5a685d; }
+  #status { display:inline-block; font-size:11px; padding:2px 8px; border-radius:10px; background:#e7ece7; color:#4a5a4f; }
+  #status.ok { background:#dcebdc; color:#2d5a36; }
+  #stats { display:block; font-size:11px; margin-top:6px; color:#6c776e; }
+  .btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  button { font:inherit; cursor:pointer; }
+  .btns button { border:1px solid var(--green); background:#fff; color:var(--green); border-radius:5px; padding:6px 11px; font-size:12px; }
+  .btns button:hover { background:var(--green); color:#fff; }
+  .btns button:disabled { opacity:.55; cursor:wait; }
+  #menu-approach { background:var(--green); color:#fff; }
+  #menu-guide { margin:10px 0 0 !important; line-height:1.6; }
+  button:focus-visible, input:focus-visible { outline:3px solid #9a5c22; outline-offset:3px; }
+  #hint { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); z-index:10; background:rgba(31,45,36,.88); color:#f5efdd;
+          padding:8px 16px; border-radius:5px; font-size:12px; white-space:nowrap; letter-spacing:.02em; }
+  #hotspot { position:fixed; left:50%; bottom:74px; transform:translateX(-50%); z-index:12; display:none;
+             border:1px solid var(--green); background:var(--paper); color:var(--green); border-radius:5px; padding:8px 14px; font-size:13px;
+             box-shadow:0 4px 18px rgba(0,0,0,.18); }
+  #menu-panel { position:fixed; inset:0; z-index:20; display:none; align-items:center; justify-content:center;
+                background:rgba(20,34,25,.55); padding:18px; }
+  #menu-panel.show { display:flex; }
+  @media (max-width:600px) {
+    #hud { top:10px; left:10px; right:10px; max-width:none; padding:10px 12px; }
+    #stats { display:none; }
+    #hint { width:calc(100% - 20px); white-space:normal; text-align:center; line-height:1.5; bottom:10px; }
+    #hotspot { bottom:82px; width:max-content; max-width:94vw; }
+  }
+</style>
+<link rel="stylesheet" href="menu-book.css?v=decor-9">
+<link rel="stylesheet" href="menu-game.css?v=decor-9">
+<link rel="stylesheet" href="menu-exploration.css?v=decor-9">
+<link rel="stylesheet" href="table-visit.css?v=decor-9">
+<link rel="stylesheet" href="food-knowledge.css?v=decor-9">
+<link rel="stylesheet" href="decor-exploration.css">
+<link rel="stylesheet" href="tea-opening.css">
+</head>
+<body>
+<canvas id="app-canvas"></canvas>
+
+<div id="hud">
+  <h1>胡闹茶楼</h1>
+  <p>试试两种点法，再看看它们有什么不同。</p>
+  <span id="status">正在载入茶楼…</span>
+  <span id="stats"></span>
+  <div class="btns">
+    <button id="menu-approach" disabled>切到菜单桌边</button>
+    <button id="cart-call" disabled>看看点心车</button>
+    <button id="explore-launch" disabled>对照两种点法</button>
+    <button id="explore-notebook" disabled>我的发现</button>
+    <button id="reset">回到入口</button>
+    <button id="shadow-toggle">关闭光影</button>
+    <button id="export">下载美术版模型</button>
+  </div>
+  <p id="menu-guide" role="status" aria-live="polite">场景加载后，可直接切到桌边；E 键用于拿起菜单。</p>
+</div>
+
+<div id="hint">WASD / 方向键行走 · 拖动环顾 · 找不到菜单？点“切到菜单桌边” · E 拿起菜单</div>
+<button id="hotspot">翻开桌上菜单 · 点击 / E</button>
+
+<div id="menu-panel" role="dialog" aria-modal="true" aria-labelledby="game-book-status" aria-hidden="true">
+  <p id="game-book-hint"></p>
+  <div id="game-book-toolbar">
+    <span id="game-book-status" role="status">胡闹茶楼 · 实体菜单</span>
+    <button id="book-previous">往前翻</button><button id="book-next">往后翻</button>
+    <button id="book-catalog" hidden>回到菜单</button><button id="book-order" hidden>记下一份</button>
+    <button id="book-trolley" hidden>到推车边挑点心</button><button id="book-evidence">线索与依据</button>
+    <button id="menu-close">放下菜单 · Esc</button><button id="menu-return" hidden>返回茶楼</button>
+  </div>
+  <section id="game-book-source" hidden>
+    <h2>推车点心，还在今天</h2>
+    <p>香港旅发局介绍：大会堂美心皇宫平日提供单点菜单，周末还有推车点心。两种点法今天仍可并存。</p>
+    <p>本体验据此比较选择方式，没有把它写成所有茶楼共同经历的年代史。菜单与动作是体验重建，点心图片为 AI 示意。</p>
+    <a href="https://www.discoverhongkong.com/tc/place-to-go/travel.guide-maxim-s-palace.html" target="_blank" rel="noopener noreferrer">打开香港旅发局原文 ↗</a>
+    <div class="source-actions"><button id="book-source-in-book">把线索翻进书里</button><button id="book-source-close">继续看菜单</button></div>
+  </section>
+</div>
+
+<aside id="order-experience" hidden aria-label="菜单点单结果">
+  <h2 id="order-title">等点心上桌</h2>
+  <p id="order-text" role="status"></p>
+  <div class="trolley-buttons">
+    <button class="book-action" id="order-compare" hidden>到推车再选一份</button>
+    <button class="book-action secondary" id="order-more" hidden>继续点餐</button>
+    <button class="book-action secondary" id="order-explore" hidden>对照刚才的点法</button>
+    <button class="book-action secondary" id="order-return">返回茶楼</button>
+  </div>
+</aside>
+
+<aside id="trolley-experience" hidden aria-label="推车点心体验">
+  <h2 id="trolley-title">点心车到桌边了</h2>
+  <p id="trolley-text" role="status">等推车停稳，打开笼盖看看。</p>
+  <div id="trolley-choices" hidden aria-label="推车里的点心"></div>
+  <div class="trolley-buttons">
+    <button class="book-action" id="trolley-take" disabled>打开笼盖</button>
+    <button class="book-action secondary" id="trolley-another" hidden>继续选一份</button>
+    <button class="book-action secondary" id="trolley-evidence" hidden>回看两种点法的依据</button>
+    <button class="book-action secondary" id="trolley-explore" hidden>对照刚才的点法</button>
+    <button class="book-action secondary" id="trolley-switch" hidden>请下一辆点心车</button>
+    <button class="book-action secondary" id="trolley-return">回到茶楼</button>
+  </div>
+</aside>
+
+<script src="vendor/playcanvas.min.js"></script>
+<script src="textures.js"></script>
+<script src="geometry.js"></script>
+<script src="model.js"></script>
+<script src="gltf-export.js"></script>
+<script src="scene-layout.js?v=decor-9"></script>
+<script src="food-catalog.js?v=decor-9"></script>
+<script src="food-models.js?v=decor-9"></script>
+<script src="food-model-props.js?v=decor-9"></script>
+<script src="menu-book-3d.js?v=decor-9"></script>
+<script src="experience-record.js?v=decor-9"></script>
+<script src="food-knowledge-data.js?v=decor-9"></script>
+<script src="food-knowledge.js?v=decor-9"></script>
+<script src="menu-exploration.js?v=decor-9"></script>
+<script src="table-visit.js?v=decor-9"></script>
+<script src="decor-content.js"></script>
+<script src="decor-exploration.js"></script>
+<script src="decor-assets.js"></script>
+<script src="record-choice.js"></script>
+<script src="tea-opening.js"></script>
+<script src="viewer.js?v=decor-9"></script>
+</body>
+</html>

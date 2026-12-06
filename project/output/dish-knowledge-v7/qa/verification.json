@@ -1,0 +1,65 @@
+{
+  "restoredOpening": true,
+  "twelveMenuDishesPreviewed": {
+    "0": [
+      "https://www.zhihu.com/question/629347378/answer/3282214854",
+      "https://www.zhihu.com/question/629347378/answer/3284812207"
+    ],
+    "1": [
+      "https://zhuanlan.zhihu.com/p/26353544",
+      "https://www.zhihu.com/question/20901027/answer/256785079"
+    ],
+    "2": [
+      "https://www.zhihu.com/question/310548588/answer/2107894317939480007"
+    ],
+    "3": [
+      "https://zhuanlan.zhihu.com/p/500581971",
+      "https://zhuanlan.zhihu.com/p/2081798800822252070"
+    ],
+    "4": [
+      "https://www.zhihu.com/question/359990654/answer/931017910"
+    ],
+    "5": [
+      "https://www.zhihu.com/question/24468142/answer/647667005",
+      "https://www.zhihu.com/question/24468142/answer/2645290222"
+    ],
+    "6": [
+      "https://www.zhihu.com/question/639929342/answer/82529628899",
+      "https://www.zhihu.com/question/639792018/answer/3399903810"
+    ],
+    "7": [
+      "https://zhuanlan.zhihu.com/p/63257674",
+      "https://www.zhihu.com/question/34490046/answer/436228498"
+    ],
+    "8": [
+      "https://zhuanlan.zhihu.com/p/366865478"
+    ],
+    "9": [
+      "https://www.zhihu.com/question/1911217479050559656/answer/2095828098579281009",
+      "https://www.zhihu.com/question/1920007425139930271/answer/1970455682781278647"
+    ],
+    "10": [
+      "https://zhuanlan.zhihu.com/p/513417529",
+      "https://www.zhihu.com/question/1920007425139930271/answer/1970053117367256645"
+    ],
+    "11": [
+      "https://zhuanlan.zhihu.com/p/682982441"
+    ]
+  },
+  "previewNotCountedAsOrder": true,
+  "realMenuOrders": 2,
+  "realCartOrders": 2,
+  "duplicatesMerged": true,
+  "onlyActualDishesPersonalized": true,
+  "oldDishesRetained": true,
+  "sourceMatchedToDish": true,
+  "keyboardFocusTrapped": true,
+  "originalComparisonFlowPassed": true,
+  "savedNotesSurviveReloadButOrdersDoNot": true,
+  "viewports": [
+    1440,
+    768,
+    390
+  ],
+  "errors": []
+}

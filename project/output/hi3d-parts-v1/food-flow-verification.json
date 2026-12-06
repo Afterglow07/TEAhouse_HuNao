@@ -1,0 +1,48 @@
+{
+  "sixMenuChoices": [
+    {
+      "index": 0,
+      "selection": "虾饺一笼",
+      "served": [
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "selection": "烧卖一笼",
+      "served": [
+        1
+      ]
+    },
+    {
+      "index": 2,
+      "selection": "叉烧包一笼",
+      "served": [
+        2
+      ]
+    },
+    {
+      "index": 3,
+      "selection": "肠粉一碟",
+      "served": [
+        3
+      ]
+    },
+    {
+      "index": 4,
+      "selection": "萝卜糕一碟",
+      "served": [
+        4
+      ]
+    },
+    {
+      "index": 5,
+      "selection": "蛋挞一碟",
+      "served": [
+        5
+      ]
+    }
+  ],
+  "browserErrors": "",
+  "scope": "Real desktop mouse/book/confirm/delivery; food geometry remains temporary image surfaces."
+}

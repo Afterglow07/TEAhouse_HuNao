@@ -1,0 +1,42 @@
+[
+  {
+    "file": "chair-edited.glb",
+    "bytes": 10148460,
+    "meshes": 1,
+    "mesh_nodes": 1,
+    "unique_triangles": 239999,
+    "valid": true
+  },
+  {
+    "file": "menu-edited.glb",
+    "bytes": 2574128,
+    "meshes": 1,
+    "mesh_nodes": 1,
+    "unique_triangles": 45000,
+    "valid": true
+  },
+  {
+    "file": "shell-edited.glb",
+    "bytes": 27086376,
+    "meshes": 2,
+    "mesh_nodes": 2,
+    "unique_triangles": 499992,
+    "valid": true
+  },
+  {
+    "file": "table-edited.glb",
+    "bytes": 6621316,
+    "meshes": 1,
+    "mesh_nodes": 1,
+    "unique_triangles": 150000,
+    "valid": true
+  },
+  {
+    "file": "茶楼-独立资产组合-v1.glb",
+    "bytes": 46430464,
+    "meshes": 5,
+    "mesh_nodes": 8,
+    "unique_triangles": 934991,
+    "valid": true
+  }
+]
