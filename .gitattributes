@@ -1,4 +1,7 @@
 * text=auto
+# The deployed snapshot is hash-pinned: config.json records each file's size and MD5.
+# Keep this subtree out of end-of-line conversion so a fresh clone matches those hashes.
+project/output/tea-card-watercolor-v25/deploy-public-v1/** -text
 *.glb binary
 *.png binary
 *.jpg binary
